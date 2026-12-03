@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://viinx.vercel.app/sitemap-index.xml
+Sitemap: https://viinx-fan.vercel.app/sitemap-index.xml

@@ -3,7 +3,7 @@
 เว็บรวมข้อมูลวง **VIINX (ヴィンス · วิ้งซ์)** จาก A Lot Of Tone: สมาชิก รูป เพลงและเนื้อเพลง ตารางงาน อัปเดตจาก X และหน้าค้นหา
 เว็บนี้เป็น **แฟนเมด ไม่ใช่ช่องทางทางการของวง**
 
-- เว็บจริง: https://viinx.vercel.app
+- เว็บจริง: https://viinx-fan.vercel.app
 - Stack: [Astro 7](https://docs.astro.build) (static site) แล้ว deploy บน Vercel
 
 ## สิ่งที่ต้องมีก่อนเริ่ม (Requirements)
