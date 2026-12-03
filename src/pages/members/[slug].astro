@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getSite, members, SOCIAL_LABELS } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return members.map((m) => ({ params: { slug: m.slug } }));
+}
+const site = await getSite();
+const m = site.members.find((x) => x.slug === Astro.params.slug);
+const others = site.members.filter((x) => x.slug !== m.slug);
+const social = Object.entries(m.social).filter(([, url]) => url);
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'Person',
+  name: m.name, alternateName: m.nameTh, image: m.photos[0].src,
+  memberOf: { '@type': 'MusicGroup', name: 'VIINX' },
+  sameAs: social.map(([, url]) => url),
+};
+---
+<Base title={`${m.name} (${m.nameTh})`} description={`${m.name} ${m.nameTh} สมาชิกวง VIINX: รูปทางการ ช่องทางติดตาม X/IG/TikTok`} image={m.photos[0].src} jsonLd={jsonLd}>
+  <p><a href="/members/">← สมาชิกทั้งหมด</a></p>
+  <div class="grid two" style="align-items:start">
+    <div class="photo"><img src={m.photos[0].src} alt={`${m.name} VIINX`} referrerpolicy="no-referrer" /></div>
+    <div>
+      <h1>{m.name} <span class="muted" style="font-size:.6em">{m.nameTh}</span></h1>
+      <p class="muted">สมาชิกวง VIINX · A Lot Of Tone</p>
+      <ul class="chips">
+        {social.map(([k, url]) => <li><a class="chip" href={url} rel="noopener">{SOCIAL_LABELS[k] || k}</a></li>)}
+      </ul>
+      <p class="small muted">แฮชแท็ก: <a href={`https://x.com/hashtag/${m.name.replace('-', '')}VIINX`}>#{m.name.replace('-', '')}VIINX</a></p>
+      <p><a class="btn ghost" href={`https://idoltrack.thaicyberpoint.com/artist/${m.idoltrackId}/feed`.replace('https://', 'webcal://')}>📅 ปฏิทินงานของ {m.name}</a></p>
+    </div>
+  </div>
+
+  <h2 style="margin-top:2rem">แกลเลอรี ({m.photos.length})</h2>
+  <div class="grid photos">
+    {m.photos.map((p) => (
+      <a class="photo" href={p.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
+        <img src={p.src.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${p.date}`} loading="lazy" referrerpolicy="no-referrer" />
+        <span>{p.date}</span>
+      </a>
+    ))}
+  </div>
+  <p class="muted small">รูปจาก <a href={`https://x.com/VIINX_Thailand`}>@VIINX_Thailand</a> กดรูปเพื่อเปิดโพสต์ต้นทาง</p>
+
+  <h2 style="margin-top:2rem">สมาชิกคนอื่น</h2>
+  <ul class="chips">{others.map((o) => <li><a class="chip" href={`/members/${o.slug}/`}>{o.name}</a></li>)}</ul>
+</Base>

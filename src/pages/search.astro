@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import { getSite, songs } from '../lib/data.js';
+import { thaiDate } from '../lib/idoltrack.js';
+const site = await getSite();
+
+// Compact client-side index: everything is small enough to ship in one JSON blob.
+const index = [
+  ...site.members.map((m) => ({
+    t: 'member', title: `${m.name} (${m.nameTh})`, url: `/members/${m.slug}/`,
+    text: `${m.name} ${m.nameTh} @${m.x} ${Object.values(m.social).join(' ')}`, img: m.photos[0].src.replace('name=large', 'name=small'),
+  })),
+  ...site.members.flatMap((m) => m.photos.map((p) => ({
+    t: 'photo', title: `${m.name} · ${p.date}`, url: p.post,
+    text: `${m.name} ${m.nameTh} ${p.date} รูป photo`, img: p.src.replace('name=large', 'name=small'), date: p.date,
+  }))),
+  ...songs.map((s) => ({ t: 'song', title: s.title, url: `/songs/${s.slug}/`, text: `${s.title} ${s.credits.join(' ')}`, lyrics: s.lyrics })),
+  ...site.programs.map((p) => ({
+    t: 'event', title: p.event_name, url: '/schedule/',
+    text: `${p.event_name} ${p.venue} ${p.local_date} ${thaiDate(p.local_date)} ${p.type}`,
+    sub: `${thaiDate(p.local_date)} ${p.local_time} · ${p.type} · ${p.venue}`,
+  })),
+];
+---
+<Base title="ค้นหา" description="ค้นหารูปสมาชิก เนื้อเพลง ตารางงาน และข้อมูล VIINX">
+  <h1>ค้นหา</h1>
+  <input type="search" id="q" placeholder="พิมพ์ชื่อสมาชิก, ท่อนเพลง, ชื่องาน, สถานที่, วันที่ (เช่น 2026-12)…" autofocus aria-label="ค้นหา" />
+  <div class="chips" role="group" aria-label="ตัวกรอง" style="margin:.8rem 0 1.2rem">
+    <button class="chip" data-f="all" aria-pressed="true">ทั้งหมด</button>
+    <button class="chip" data-f="member" aria-pressed="false">สมาชิก</button>
+    <button class="chip" data-f="photo" aria-pressed="false">รูป</button>
+    <button class="chip" data-f="song" aria-pressed="false">เพลง/เนื้อเพลง</button>
+    <button class="chip" data-f="event" aria-pressed="false">ตารางงาน</button>
+  </div>
+  <p class="muted small" id="count"></p>
+  <div id="photos" class="grid photos"></div>
+  <div id="results" class="grid" style="margin-top:1rem"></div>
+
+  <script id="search-data" type="application/json" set:html={JSON.stringify(index)} />
+  <script>
+    const data = JSON.parse(document.getElementById('search-data').textContent);
+    const q = document.getElementById('q');
+    const photosEl = document.getElementById('photos');
+    const resultsEl = document.getElementById('results');
+    const countEl = document.getElementById('count');
+    const LABEL = { member: 'สมาชิก', song: 'เพลง', event: 'ตารางงาน', photo: 'รูป' };
+    let filter = 'all';
+
+    const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const norm = (s) => s.toLowerCase().normalize('NFC');
+    const hl = (s, terms) => {
+      let out = esc(s);
+      for (const t of terms) if (t) out = out.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), (m) => `<mark>${m}</mark>`);
+      return out;
+    };
+
+    function run() {
+      const terms = norm(q.value.trim()).split(/\s+/).filter(Boolean);
+      const hits = data.filter((d) => {
+        if (filter !== 'all' && d.t !== filter) return false;
+        if (!terms.length) return d.t === 'photo' || filter !== 'all';
+        const hay = norm(`${d.title} ${d.text} ${d.lyrics || ''}`);
+        return terms.every((t) => hay.includes(t));
+      });
+      const photos = hits.filter((d) => d.t === 'photo').sort((a, b) => b.date.localeCompare(a.date));
+      const rest = hits.filter((d) => d.t !== 'photo');
+      countEl.textContent = terms.length || filter !== 'all' ? `พบ ${hits.length} รายการ` : `รูปทั้งหมด ${photos.length} รูป · พิมพ์เพื่อค้นหา`;
+
+      photosEl.innerHTML = photos.map((p) => `
+        <a class="photo" href="${p.url}" target="_blank" rel="noopener"><img src="${p.img}" alt="${esc(p.title)}" loading="lazy" referrerpolicy="no-referrer"><span>${esc(p.title)}</span></a>`).join('');
+
+      resultsEl.innerHTML = rest.map((d) => {
+        let snippet = d.sub ? esc(d.sub) : '';
+        if (d.lyrics && terms.length) {
+          const lines = d.lyrics.split('\n').filter((l) => terms.some((t) => norm(l).includes(t))).slice(0, 4);
+          snippet = lines.map((l) => hl(l, terms)).join('<br>');
+        }
+        return `<a class="card" href="${d.url}" style="text-decoration:none;color:inherit;display:flex;gap:1rem;align-items:center">
+          ${d.img ? `<img src="${d.img}" alt="" referrerpolicy="no-referrer" style="width:56px;height:56px;object-fit:cover;border-radius:50%">` : ''}
+          <div><span class="chip small">${LABEL[d.t]}</span> <strong>${hl(d.title, terms)}</strong>
+          ${snippet ? `<div class="muted small" style="margin-top:.3rem">${snippet}</div>` : ''}</div></a>`;
+      }).join('');
+    }
+
+    document.querySelectorAll('[data-f]').forEach((b) => b.addEventListener('click', () => {
+      filter = b.dataset.f;
+      document.querySelectorAll('[data-f]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      run();
+    }));
+    q.addEventListener('input', run);
+    const initial = new URLSearchParams(location.search).get('q');
+    if (initial) q.value = initial;
+    run();
+  </script>
+</Base>

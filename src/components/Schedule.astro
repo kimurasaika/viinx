@@ -1,0 +1,26 @@
+---
+import { groupPrograms, thaiDate } from '../lib/idoltrack.js';
+interface Props { programs: any[]; limitDays?: number }
+const { programs, limitDays } = Astro.props;
+let days = groupPrograms(programs);
+if (limitDays) days = days.slice(0, limitDays);
+---
+{days.length === 0 && <p class="muted">ยังไม่มีงานที่ประกาศในช่วงนี้</p>}
+{days.map((d) => (
+  <section class="day">
+    <h2><time datetime={d.date}>{thaiDate(d.date)}</time></h2>
+    {d.events.map((e) => (
+      <div class="event card">
+        <h3><a href={`https://idoltrack.thaicyberpoint.com/event/${e.slug}`} rel="noopener">{e.name}</a></h3>
+        <p class="muted small">📍 {e.venue}</p>
+        {e.items.map((p) => (
+          <div class={`slot ${p.cancelled ? 'cancelled' : ''}`}>
+            <time datetime={p.start}>{p.local_time}</time>
+            <span class={`chip ${p.type === 'Stage' ? 'stage' : p.type === 'Booth' ? 'booth' : ''}`}>{p.type === 'Booth' ? 'Booth / Cheki' : p.type}</span>
+            {p.cancelled && <span class="small">ยกเลิก{p.cancelled_note ? `: ${p.cancelled_note}` : ''}</span>}
+          </div>
+        ))}
+      </div>
+    ))}
+  </section>
+))}

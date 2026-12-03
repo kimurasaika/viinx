@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  jsonLd?: object;
+}
+const SITE_NAME = 'VIINX Fan Hub';
+const {
+  title,
+  description = 'รวมข้อมูล VIINX (ヴィンス) วงไอดอลจาก A Lot Of Tone: สมาชิก เพลงและเนื้อเพลง ตารางงานล่าสุด และอัปเดตจาก X ในที่เดียว',
+  image,
+  jsonLd,
+} = Astro.props;
+const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME}: สมาชิก เนื้อเพลง ตารางงาน VIINX`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const nav = [
+  ['/', 'หน้าแรก'],
+  ['/schedule/', 'ตารางงาน'],
+  ['/members/', 'สมาชิก'],
+  ['/songs/', 'เพลง'],
+  ['/x/', 'X'],
+  ['/search/', 'ค้นหา'],
+];
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {image && <meta property="og:image" content={image} />}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">VIINX<span>ヴィンス</span></a>
+      <nav aria-label="เมนูหลัก">
+        {nav.map(([href, label]) => (
+          <a href={href} aria-current={(href === '/' ? path === '/' : path.startsWith(href)) ? 'page' : undefined}>{label}</a>
+        ))}
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer class="site-footer">
+      <p>เว็บแฟนเมด ไม่เป็นทางการ · ไม่มีส่วนเกี่ยวข้องกับ A Lot Of Tone</p>
+      <p>
+        ตารางงานจาก <a href="https://idoltrack.thaicyberpoint.com/artist/1096" rel="noopener">Idol Track</a> ·
+        รูปภาพและเนื้อเพลงเป็นลิขสิทธิ์ของ VIINX / A Lot Of Tone นำมาจาก
+        <a href="https://x.com/VIINX_Thailand" rel="noopener">X</a> และ
+        <a href="https://www.youtube.com/@VIINX.Thailand" rel="noopener">YouTube</a> ทางการ ทุกรูปลิงก์กลับไปยังโพสต์ต้นทาง
+      </p>
+    </footer>
+  </body>
+</html>

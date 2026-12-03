@@ -1,0 +1,13 @@
+# Rebuilds the site on Vercel twice a day so the schedule from Idol Track stays fresh.
+# Setup: Vercel → Project → Settings → Git → Deploy Hooks → create hook,
+# then add its URL as the GitHub secret VERCEL_DEPLOY_HOOK.
+name: daily-rebuild
+on:
+  schedule:
+    - cron: '0 23,11 * * *'   # 06:00 and 18:00 Asia/Bangkok
+  workflow_dispatch:
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"

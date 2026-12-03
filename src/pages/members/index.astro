@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getSite } from '../../lib/data.js';
+const site = await getSite();
+---
+<Base title="สมาชิก" description="สมาชิก VIINX ทั้ง 8 คน: Ao, Kamii, Kaori, Kwankaw, Love, Queen, Tanoon, Yu-Chan พร้อมรูปและช่องทางติดตาม">
+  <h1>สมาชิก VIINX</h1>
+  <p class="lead">ไลน์อัปปัจจุบัน 8 คน กดที่การ์ดเพื่อดูแกลเลอรีรูปทางการและช่องทางติดตามของแต่ละคน</p>
+  <div class="grid members">
+    {site.members.map((m) => (
+      <a class="card member-card" href={`/members/${m.slug}/`}>
+        <img src={m.photos[0].src.replace('name=large', 'name=small')} alt={`${m.name} VIINX`} loading="lazy" referrerpolicy="no-referrer" />
+        <div class="meta"><strong>{m.name}</strong><span class="muted small">{m.nameTh} · @{m.x}</span></div>
+      </a>
+    ))}
+  </div>
+  <p class="muted small" style="margin-top:2rem">รุ่นแรกของวงใช้ชื่อ V!NX (Bam, Bew, Claire, Khem, Pie, Sai, Tatah) ตามเครดิตใน MV ปี 2025 ส่วนรายชื่อด้านบนเป็นไลน์อัปปัจจุบันตาม X ทางการและ Idol Track</p>
+</Base>

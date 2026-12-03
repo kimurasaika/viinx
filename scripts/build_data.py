@@ -1,0 +1,169 @@
+"""Builds src/data/members.json and src/data/songs.json from research notes.
+
+Member photos: official @VIINX_Thailand posts (hotlinked from pbs.twimg.com, each linked
+back to its source post). Lyrics: official MV descriptions on youtube.com/@VIINX.Thailand.
+Run: python -I scripts/build_data.py  (from the project root)
+"""
+import json
+import pathlib
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RES = ROOT / "_research"
+OUT = ROOT / "src" / "data"
+OUT.mkdir(parents=True, exist_ok=True)
+
+P = "https://pbs.twimg.com/media/{}?format=jpg&name=large"
+S = "https://x.com/VIINX_Thailand/status/{}"
+
+# (media id, status id, date)
+PHOTOS = {
+    "ao": [("HXe6ntmbkAAVgqg", "2123712956810883375", "2026-11-20"),
+           ("HWcmlfhaQAASVd6", "2118704619568431491", "2026-11-06"),
+           ("HVNmpeYbYAAjMvq", "2113222834537500968", "2026-10-22"),
+           ("HUptWJAbYAA-ftO", "2112408720412176890", "2026-10-20"),
+           ("HUpr2n1bUAAmTlX", "2110731418141966415", "2026-10-15"),
+           ("HUGie8QasAE60yr", "2109509369503093230", "2026-10-12"),
+           ("HUGhe_6bwAAgY8b", "2108928036670189900", "2026-10-10"),
+           ("HUFk_RWbkAAZqrM", "2108507765958181287", "2026-10-09"),
+           ("HUFOjKBbYAAR8ow", "2108135315990810812", "2026-10-08")],
+    "kamii": [("HYm9L6TakAE7_v5", "2128440329569530117", "2026-12-03"),
+              ("HX-kGp8acAAjdMT", "2127719358487048240", "2026-12-01"),
+              ("HX-gPc4aMAEcrWw", "2127281480103555467", "2026-11-30"),
+              ("HX9WVJKbYAAO5zV", "2126267287829115193", "2026-11-27"),
+              ("HWcmtW5boAAyGlj", "2118704758643216701", "2026-11-06"),
+              ("HV1ekYBakAAqYqm", "2117556389501354017", "2026-11-03"),
+              ("HV1cSOvbEAA5i_X", "2117210128483016842", "2026-11-02"),
+              ("HVz0Qe-a4AAapEt", "2116117911039529002", "2026-10-30"),
+              ("HVNmdYdaMAAZkq2", "2113221828143452657", "2026-10-22"),
+              ("HUptdMaa8AAjvjq", "2112453769011044781", "2026-10-20")],
+    "kaori": [("HXe6gqtaYAARW3-", "2123711698486132774", "2026-11-20"),
+              ("HWcmdQraMAAhdfc", "2118704464035266590", "2026-11-06"),
+              ("HV1fTrxbMAEq3Ho", "2117557144501534757", "2026-11-03"),
+              ("HV1couFaEAAhMin", "2117149711044059181", "2026-11-02"),
+              ("HVz0lxRaIAAFnkm", "2116121685833170997", "2026-10-30"),
+              ("HVNmjLuacAA8Xt3", "2113222331346944213", "2026-10-22"),
+              ("HUptynLboAAzU8C", "2112499068672847876", "2026-10-20"),
+              ("HUprUJnbMAAC1_M", "2110730160274116853", "2026-10-15"),
+              ("HUGj8G_a4AAf7qt", "2109917058893013282", "2026-10-13")],
+    "kwankaw": [("HXe6udSa0AIKtue", "2123714215307628687", "2026-11-20"),
+                ("HVNnAANbsAE5khq", "2113223337992155352", "2026-10-22"),
+                ("HUpsfGzaAAAfh-k", "2112091631025573951", "2026-10-19"),
+                ("HUprva-boAEdgpd", "2110731166798029092", "2026-10-15"),
+                ("HUGixgkbMAAcKq-", "2109554667390702018", "2026-10-12"),
+                ("HUFk5nta0AAhIxZ", "2108506507801424143", "2026-10-09"),
+                ("HS5SU6Jb0AAojpL", "2104828526323188132", "2026-09-29"),
+                ("HS5O7BTagAAP5Bk", "2103079497817801116", "2026-09-24"),
+                ("HSUkWTqaIAAKMQy", "2102382420850819403", "2026-09-22")],
+    "love": [("HXe6XgIa8AAFt8g", "2123710440991531180", "2026-11-20"),
+             ("HWcmgsGagAEheyA", "2118704529944567998", "2026-11-06"),
+             ("HV1a5U1aoAAgbKt", "2117195009451491712", "2026-11-02"),
+             ("HVz0f2qa0AE2z0c", "2116120428053737609", "2026-10-30"),
+             ("HVNm4ydaoAAdaUT", "2113223086354882744", "2026-10-22"),
+             ("HUps8dca8AApT6G", "2112181976962682981", "2026-10-19"),
+             ("HUprG9EboAAg-R7", "2110729908993360254", "2026-10-15")],
+    "queen": [("HXe7JEVasAAoBLt", "2123716731705168171", "2026-11-20"),
+              ("HWcmpnwbkAE7vul", "2118704684026454028", "2026-11-06"),
+              ("HV1faIoagAA6oHi", "2117557402052497885", "2026-11-03"),
+              ("HV1ZcbQasAA2SyN", "2117119516878483544", "2026-11-02"),
+              ("HVz0W9pboAAh-xS", "2116119169230086650", "2026-10-30"),
+              ("HVNnF74bwAArZWZ", "2113223589998604642", "2026-10-22"),
+              ("HUpsIiSboAA3elJ", "2112046332609253730", "2026-10-19"),
+              ("HUprfZ9boAAY2vx", "2110730411374747693", "2026-10-15"),
+              ("HUGkAQ5bEAAeFzI", "2109962365299224729", "2026-10-13")],
+    "tanoon": [("HXe7OkbaQAAY8kw", "2123718005041385588", "2026-11-20"),
+               ("HWcm1-qbkAAGP07", "2118704901190750321", "2026-11-06"),
+               ("HV1fl4iaIAALjqa", "2117556641109594508", "2026-11-03"),
+               ("HV1a0_naYAAos-s", "2117179910586577190", "2026-11-02"),
+               ("HVz0IJ2aEAA64eC", "2116116652865761524", "2026-10-30"),
+               ("HVNmaG1awAARETj", "2113221576422465906", "2026-10-22"),
+               ("HUpt5cwbAAExq3a", "2112544368347554081", "2026-10-20")],
+    "yu-chan": [("HXe7AObbIAEnaEr", "2123715473489698973", "2026-11-20")],
+}
+
+# Full scrape of @VIINX_Thailand image posts (X search, from 2026-07-05 = current lineup's
+# #MemberIntroduce). Format: {status_id: [date, "<Tag>" from #<Tag>VIINX, [media ids]]}.
+# Only single-member posts are kept as that member's photos.
+_raw = RES / "x_posts_raw.json"
+if _raw.exists():
+    _tag2slug = {"YuChan": "yu-chan"}
+    for sid, (d, tags, media) in json.loads(_raw.read_text(encoding="utf-8")).items():
+        tags = [t for t in tags.split(",") if t]
+        if len(tags) != 1 or not media:
+            continue
+        slug = _tag2slug.get(tags[0], tags[0].lower())
+        if slug not in PHOTOS:
+            continue
+        have = {m for m, _, _ in PHOTOS[slug]}
+        PHOTOS[slug] += [(m, sid, d) for m in media if m not in have]
+    for slug in PHOTOS:
+        PHOTOS[slug].sort(key=lambda x: (x[2], x[1]), reverse=True)
+
+MEMBERS = [
+    ("ao", "Ao", "อาโอะ", "ao_viinx", 1244),
+    ("kamii", "Kamii", "คามิ", "Kamii_viinx", 1245),
+    ("kaori", "Kaori", "คาโอริ", "Kaori_viinx", 1246),
+    ("kwankaw", "Kwankaw", "ขวัญข้าว", "Kwankaw_viinx", 1247),
+    ("love", "Love", "เลิฟ", "Love_viinx", 1248),
+    ("queen", "Queen", "ควีน", "Queen_viinx", 1249),
+    ("tanoon", "Tanoon", "ตะหนุน", "tanoon_viinx", 1250),
+    ("yu-chan", "Yu-Chan", "ยูจัง", "yuchan_viinx", 1251),
+]
+
+members = [
+    {
+        "slug": slug, "name": name, "nameTh": th, "x": handle, "idoltrackId": itid,
+        "photos": [{"src": P.format(m), "post": S.format(s), "date": d} for m, s, d in PHOTOS[slug]],
+    }
+    for slug, name, th, handle, itid in MEMBERS
+]
+(OUT / "members.json").write_text(json.dumps(members, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def lyrics(desc: str, start_marker: str) -> str:
+    i = desc.find(start_marker)
+    body = desc[i + len(start_marker):]
+    end = re.search(r"\n[─\-]{6,}|\n───ཐ", body)
+    if end:
+        body = body[:end.start()]
+    return re.sub(r"\n{3,}", "\n\n", body.strip("\n ")).strip()
+
+
+def credits(desc: str, header_kw: str) -> list[str]:
+    # lines "Role : Name" inside the song's music-team block
+    m = re.search(rf"[^\n]*{re.escape(header_kw)}[^\n]*\n(.*?)\n\s*\n", desc, re.S)
+    if not m:
+        return []
+    return [ln.strip() for ln in m.group(1).splitlines() if ":" in ln]
+
+
+d_aiyaa = (RES / "desc_KdioSeXYGug.txt").read_text(encoding="utf-8")
+d_altair = (RES / "desc_DBaxJFHt7LM.txt").read_text(encoding="utf-8")
+d_101 = (RES / "desc_vvt9fJBGF1Q.txt").read_text(encoding="utf-8")
+
+songs = [
+    {
+        "slug": "aiyaa", "title": "Aiyaa (อายอะ)", "released": "2025-06-01",
+        "youtube": "KdioSeXYGug", "extra": [["Dance Practice", "MAorYdFz9pA"], ["Dance Performance Cut", "w-Yo7Qgoj4I"]],
+        "credits": credits(d_aiyaa, "Aiyaa ( อายอะ ) Music Team"),
+        "lyrics": lyrics(d_aiyaa, ": : Lyric : :"),
+    },
+    {
+        "slug": "altair", "title": "Altair", "released": "2025-08-01",
+        "youtube": "DBaxJFHt7LM", "extra": [["Dance Practice", "pHtLYe0_Elc"], ["Official Encore Version", "q69MPuUdFXA"]],
+        "credits": credits(d_altair, "Altair Music Production Credit"),
+        "lyrics": lyrics(d_altair, "Altair Lyric ໒꒱───"),
+    },
+    {
+        "slug": "vinx101", "title": "V!NX101", "released": "2025-06-19",
+        "youtube": "vvt9fJBGF1Q", "extra": [],
+        "credits": credits(d_101, "V!NX101 Music Team"),
+        "lyrics": lyrics(d_101, ": : Lyric : :"),
+        "note": "เพลงแนะนำตัวสมาชิกรุ่นแรก (V!NX) เนื้อเพลงจึงมีชื่อสมาชิกรุ่นนั้น",
+    },
+]
+for s in songs:
+    assert s["lyrics"] and len(s["lyrics"]) > 200, s["slug"]
+(OUT / "songs.json").write_text(json.dumps(songs, ensure_ascii=False, indent=2), encoding="utf-8")
+print("members", len(members), "photos", sum(len(m["photos"]) for m in members))
+print({s["slug"]: (len(s["lyrics"]), len(s["credits"])) for s in songs})

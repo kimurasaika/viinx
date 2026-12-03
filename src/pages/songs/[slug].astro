@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import { songs } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return songs.map((s) => ({ params: { slug: s.slug } }));
+}
+const s = songs.find((x) => x.slug === Astro.params.slug);
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'MusicComposition',
+  name: s.title, datePublished: s.released,
+  recordedAs: { '@type': 'MusicRecording', name: s.title, byArtist: { '@type': 'MusicGroup', name: 'VIINX' } },
+  lyrics: { '@type': 'CreativeWork', text: s.lyrics },
+};
+---
+<Base title={`${s.title} เนื้อเพลง`} description={`เนื้อเพลง ${s.title} - VIINX (V!NX) พร้อม MV และเครดิตทางการ`} image={`https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`} jsonLd={jsonLd}>
+  <p><a href="/songs/">← เพลงทั้งหมด</a></p>
+  <h1>{s.title} <span class="muted" style="font-size:.55em">VIINX</span></h1>
+  <iframe class="video" src={`https://www.youtube-nocookie.com/embed/${s.youtube}`} title={`${s.title} MV`} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  {s.extra.length > 0 && (
+    <ul class="chips" style="margin-top:.8rem">
+      {s.extra.map(([label, id]) => <li><a class="chip" href={`https://www.youtube.com/watch?v=${id}`} rel="noopener">▶ {label}</a></li>)}
+    </ul>
+  )}
+  {s.note && <p class="muted small">{s.note}</p>}
+
+  <div class="grid two" style="margin-top:1.5rem;align-items:start">
+    <section>
+      <h2>เนื้อเพลง</h2>
+      <div class="lyrics-tools">
+        <button class="chip" data-size="-1">A−</button>
+        <button class="chip" data-size="1">A+</button>
+        <button class="chip" id="copy">คัดลอก</button>
+      </div>
+      <div class="lyrics" id="lyrics">{s.lyrics}</div>
+      <p class="muted small">ที่มา: คำอธิบายใต้ <a href={`https://www.youtube.com/watch?v=${s.youtube}`}>MV ทางการ</a></p>
+    </section>
+    <section class="card">
+      <h2>เครดิต</h2>
+      <ul class="small" style="padding-left:1.1rem">{s.credits.map((c) => <li>{c}</li>)}</ul>
+    </section>
+  </div>
+  <script>
+    const el = document.getElementById('lyrics');
+    let size = 1.05;
+    document.querySelectorAll('[data-size]').forEach((b) => b.addEventListener('click', () => {
+      size = Math.min(1.8, Math.max(0.85, size + Number(b.dataset.size) * 0.1));
+      el.style.fontSize = size + 'rem';
+    }));
+    document.getElementById('copy').addEventListener('click', async (e) => {
+      await navigator.clipboard.writeText(el.innerText);
+      e.target.textContent = 'คัดลอกแล้ว ✓';
+      setTimeout(() => (e.target.textContent = 'คัดลอก'), 1500);
+    });
+  </script>
+</Base>

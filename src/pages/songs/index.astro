@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { songs } from '../../lib/data.js';
+---
+<Base title="เพลงและเนื้อเพลง" description="รวมเพลง VIINX พร้อมเนื้อเพลงทางการ MV และเครดิต: Aiyaa (อายอะ), Altair, V!NX101">
+  <h1>เพลงและเนื้อเพลง</h1>
+  <p class="lead">เพลงที่มี MV และเนื้อเพลงทางการจากช่อง YouTube ของวง</p>
+  <div class="grid two">
+    {songs.map((s) => (
+      <a class="card member-card" href={`/songs/${s.slug}/`}>
+        <img src={`https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`} alt={`${s.title} MV`} loading="lazy" style="aspect-ratio:16/9" />
+        <div class="meta"><strong>{s.title}</strong><span class="muted small">ปล่อย {s.released}</span></div>
+      </a>
+    ))}
+  </div>
+  <p class="muted small" style="margin-top:2rem">เพลงใหม่ Vacation ที่วงร้องบนเวทียังไม่ได้ปล่อยอย่างเป็นทางการ จะเพิ่มเนื้อเพลงเมื่อวงเผยแพร่</p>
+</Base>

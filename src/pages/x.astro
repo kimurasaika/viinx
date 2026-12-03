@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { members } from '../lib/data.js';
+// Newest official photo posts across all members, embedded as X posts.
+const latest = members
+  .flatMap((m) => m.photos.map((p) => ({ ...p, member: m.name })))
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .slice(0, 8);
+---
+<Base title="อัปเดตจาก X" description="อัปเดตล่าสุดจาก X ทางการของ VIINX (@VIINX_Thailand) และบัญชีของสมาชิก">
+  <h1>อัปเดตจาก X</h1>
+  <p class="lead">โพสต์ล่าสุดจาก <a href="https://x.com/VIINX_Thailand">@VIINX_Thailand</a> ดูโพสต์ทั้งหมดได้จากปุ่มด้านล่าง</p>
+  <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+    <a class="btn" href="https://x.com/VIINX_Thailand" rel="noopener">เปิด @VIINX_Thailand</a>
+    <a class="btn ghost" href="https://x.com/search?q=%23VIINX&f=live" rel="noopener">#VIINX ล่าสุด</a>
+  </p>
+
+  <h2>บัญชีสมาชิก</h2>
+  <ul class="chips">
+    {members.map((m) => <li><a class="chip" href={`https://x.com/${m.x}`} rel="noopener">{m.name} @{m.x}</a></li>)}
+  </ul>
+
+  <h2 style="margin-top:1.5rem">โพสต์ล่าสุดของสมาชิก</h2>
+  <div class="grid two" style="align-items:start">
+    {latest.map((p) => (
+      <blockquote class="twitter-tweet" data-theme="dark" data-conversation="none">
+        <a href={p.post.replace('x.com', 'twitter.com')}>{p.member} · {p.date}</a>
+      </blockquote>
+    ))}
+  </div>
+  <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</Base>

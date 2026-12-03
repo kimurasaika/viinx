@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Schedule from '../components/Schedule.astro';
+import { getSite, songs } from '../lib/data.js';
+const site = await getSite();
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'MusicGroup',
+  name: 'VIINX',
+  alternateName: ['ヴィンス', 'V!NX', 'วิ้งซ์'],
+  genre: 'Idol',
+  recordLabel: { '@type': 'Organization', name: 'A Lot Of Tone' },
+  member: site.members.map((m) => ({ '@type': 'Person', name: m.name, alternateName: m.nameTh })),
+  sameAs: Object.values(site.groupSocial),
+};
+---
+<Base jsonLd={jsonLd} image={site.members[1].photos[0].src}>
+  <section>
+    <h1>VIINX <span class="muted" style="font-size:.55em">ヴィンス · วิ้งซ์</span></h1>
+    <p class="lead">วงไอดอลหญิงจาก A Lot Of Tone ที่เดบิวต์ 2 มิ.ย. 2025 เว็บนี้รวมสมาชิก เพลงและเนื้อเพลง ตารางงาน และอัปเดตจาก X ไว้ในที่เดียว</p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+      <a class="btn" href="/schedule/">ดูตารางงาน</a>
+      <a class="btn ghost" href="/search/">ค้นหารูป / ข้อมูล</a>
+    </p>
+  </section>
+
+  <h2>สมาชิก</h2>
+  <div class="grid members">
+    {site.members.map((m) => (
+      <a class="card member-card" href={`/members/${m.slug}/`}>
+        <img src={m.photos[0].src.replace('name=large', 'name=small')} alt={`${m.name} VIINX`} loading="lazy" referrerpolicy="no-referrer" />
+        <div class="meta"><strong>{m.name}</strong><span class="muted small">{m.nameTh}</span></div>
+      </a>
+    ))}
+  </div>
+
+  <h2 style="margin-top:2.5rem">งานที่จะถึง</h2>
+  <Schedule programs={site.programs} limitDays={3} />
+  <p><a href="/schedule/">ดูตารางทั้งหมด →</a></p>
+
+  <h2 style="margin-top:2.5rem">เพลง</h2>
+  <ul class="chips">
+    {songs.map((s) => <li><a class="chip" href={`/songs/${s.slug}/`}>{s.title}</a></li>)}
+  </ul>
+</Base>

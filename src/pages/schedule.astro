@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Schedule from '../components/Schedule.astro';
+import { getSite, ICS_FEED } from '../lib/data.js';
+const site = await getSite();
+const updated = new Date(site.fetchedAt).toLocaleString('th-TH-u-ca-gregory', { timeZone: 'Asia/Bangkok', dateStyle: 'medium', timeStyle: 'short' });
+const events = [...new Map(site.programs.map((p) => [p.event_slug, p])).values()];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': events.map((p) => ({
+    '@type': 'MusicEvent',
+    name: p.event_name,
+    startDate: p.start,
+    location: { '@type': 'Place', name: p.venue, address: p.venue },
+    performer: { '@type': 'MusicGroup', name: 'VIINX' },
+    eventStatus: p.cancelled ? 'https://schema.org/EventCancelled' : 'https://schema.org/EventScheduled',
+    url: `https://idoltrack.thaicyberpoint.com/event/${p.event_slug}`,
+  })),
+};
+---
+<Base title="ตารางงาน" description="ตารางงาน VIINX ล่าสุด: วัน เวลา เวที และรอบ Booth/Cheki อัปเดตทุกวันจาก Idol Track" jsonLd={jsonLd}>
+  <h1>ตารางงาน VIINX</h1>
+  <p class="lead">อัปเดตล่าสุด {updated}{site.stale && ' (ดึงข้อมูลใหม่ไม่สำเร็จ ข้อมูลนี้อาจไม่ล่าสุด)'} เวลาทั้งหมดเป็นเวลาไทย</p>
+  <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+    <a class="btn" href={ICS_FEED.replace('https://', 'webcal://')}>📅 เพิ่มลงปฏิทิน (subscribe)</a>
+    <a class="btn ghost" href={`https://calendar.google.com/calendar/r?cid=${encodeURIComponent(ICS_FEED.replace('https://', 'webcal://'))}`} rel="noopener">Google Calendar</a>
+  </p>
+  <Schedule programs={site.programs} />
+  <p class="muted small">ข้อมูลจาก <a href="https://idoltrack.thaicyberpoint.com/artist/1096">Idol Track</a> ควรเช็กประกาศทางการบน <a href="https://x.com/VIINX_Thailand">X ของวง</a> อีกครั้งก่อนเดินทาง</p>
+</Base>
