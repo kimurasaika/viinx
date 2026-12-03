@@ -49,10 +49,12 @@ _research/        ข้อมูลดิบ: x_posts_raw.json (โพสต์
 - **เนื้อเพลง / เครดิต**: มาจากคำอธิบายใต้ MV ทางการบน YouTube ([@VIINX.Thailand](https://www.youtube.com/@VIINX.Thailand))
 - **ตารางงาน**: มาจาก [Idol Track](https://idoltrack.thaicyberpoint.com) ผ่าน MCP endpoint สาธารณะ (artist id กลุ่ม `1096` สมาชิก `1244`–`1251`)
 
+- **จับคู่รูปกับงาน (คาดคะเน)**: `scripts/fetch_events.py` ดึงงานที่ VIINX ขึ้นมาจาก Idol Track เก็บไว้ที่ `_research/viinx_events.json` จากนั้น `build_data.py` จับคู่ด้วยหลักนี้: วงลงรูปในวันธรรมดาหลังงานสุดสัปดาห์ รูปจึงถูกจับคู่กับงานรอบล่าสุดที่จบก่อนวันลงรูป ปุ่ม fancam จะเปิดหน้าค้นหาใน YouTube ไม่ใช่คลิปที่คัดมาแล้ว
+
 ### เพิ่มรูปใหม่หรือแก้ข้อมูล
 
 1. เพิ่มโพสต์ใหม่ลงใน `_research/x_posts_raw.json` (ใช้ X search: `from:VIINX_Thailand filter:images since:YYYY-MM-DD`)
-2. รัน `python -I scripts/build_data.py` จาก root ของโปรเจกต์
+2. รัน `python -I scripts/fetch_events.py` (ถ้ามีงานใหม่ ใช้เวลาหลายนาทีเพราะ Idol Track จำกัดความถี่ และสคริปต์รอตาม Retry-After ให้เอง) แล้วรัน `python -I scripts/build_data.py` จาก root ของโปรเจกต์
 3. รัน `npm run build` เพื่อเช็กว่าผ่าน แล้วค่อย commit
 
 ถ้าเป็นเพลงใหม่ ให้เพิ่มรายการใน `songs` ของ `scripts/build_data.py` และวางคำอธิบาย MV ไว้ที่ `_research/desc_<youtubeId>.txt` เนื้อเพลงต้องเป็นฉบับทางการเท่านั้น

@@ -31,7 +31,30 @@ const jsonLd = {
     </div>
   </div>
 
-  <h2 style="margin-top:2rem">แกลเลอรี ({m.photos.length})</h2>
+  <h2 style="margin-top:2rem">รูปตามงาน ({m.eventSets.length})</h2>
+  <p class="muted small">วงไม่ได้บอกชื่องานไว้ในโพสต์ ระบบจึงเดาจากวันที่ลงรูปเทียบกับตารางงานใน Idol Track (รูปมักลงหลังงานสุดสัปดาห์) งานที่ระบุจึงเป็น<strong>การคาดคะเน</strong></p>
+  <div class="grid events">
+    {m.eventSets.map((c) => (
+      <article class="evcard">
+        <a class="photo" href={c.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
+          <img src={c.photo.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${c.date}`} loading="lazy" referrerpolicy="no-referrer" />
+        </a>
+        <div class="evbody">
+          {c.label ? <p class="evname">{c.label}</p> : c.events.map((e) => (
+            <p class="evname"><a href={e.url} rel="noopener">{e.name}</a><span class="muted small"> · {e.date}</span></p>
+          ))}
+          {!c.label && <p class="muted small">คาดว่าเป็นงานนี้ · ลงรูป {c.postDate}{c.more > 0 && ` · มีอีก ${c.more} รูปในรอบนี้`}</p>}
+          <p class="evlinks">
+            <a class="chip" href={c.post} rel="noopener">โพสต์ต้นทาง X</a>
+            {c.fancam && <a class="chip" href={c.fancam} rel="noopener">ค้นหา fancam</a>}
+          </p>
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <details style="margin-top:2rem">
+  <summary><h2 style="display:inline">รูปทั้งหมด ({m.photos.length})</h2></summary>
   <div class="grid photos">
     {m.photos.map((p) => (
       <a class="photo" href={p.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
@@ -40,6 +63,7 @@ const jsonLd = {
       </a>
     ))}
   </div>
+  </details>
   <p class="muted small">รูปจาก <a href={`https://x.com/VIINX_Thailand`}>@VIINX_Thailand</a> กดรูปเพื่อเปิดโพสต์ต้นทาง</p>
 
   <h2 style="margin-top:2rem">สมาชิกคนอื่น</h2>

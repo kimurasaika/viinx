@@ -110,10 +110,88 @@ MEMBERS = [
     ("yu-chan", "Yu-Chan", "ยูจัง", "yuchan_viinx", 1251),
 ]
 
+# ---- Photo -> event mapping (estimated) ----
+# The official account posts each member's photos on weekdays AFTER a weekend of events and
+# never names the event. So: cluster event days that are <= 1 day apart ("weekend"); a post
+# belongs to the latest cluster that ended strictly before the post date. Inside a cluster, a
+# member's posts in date order are matched to the cluster's event days in order when the
+# counts line up; otherwise the photo is linked to the whole cluster. Always shown as "คาดว่า".
+_ev_file = RES / "viinx_events.json"
+EVENTS = json.loads(_ev_file.read_text(encoding="utf-8")) if _ev_file.exists() else []
+IT_EVENT = "https://idoltrack.thaicyberpoint.com/event/{}"
+
+
+def _clusters(events):
+    days = {}
+    for e in events:
+        days.setdefault(e["date"], []).append(e)
+    out = []
+    for d in sorted(days):
+        if out:
+            prev = out[-1]["days"][-1]
+            from datetime import date
+            gap = (date.fromisoformat(d) - date.fromisoformat(prev)).days
+            if gap <= 1:
+                out[-1]["days"].append(d)
+                continue
+        out.append({"days": [d]})
+    for c in out:
+        c["events"] = {d: days[d] for d in c["days"]}
+    return out
+
+
+CLUSTERS = _clusters(EVENTS)
+
+
+def _fancam_url(member_name, ev_names):
+    import urllib.parse
+    q = f"VIINX {member_name} {ev_names[0]} fancam"
+    return "https://www.youtube.com/results?search_query=" + urllib.parse.quote(q)
+
+
+def event_sets(name, photos):
+    """photos: [(media, status, date)] newest first -> list of event cards, newest first."""
+    buckets = {}  # cluster index -> [photo]
+    for p in sorted(photos, key=lambda x: (x[2], x[1])):
+        idx = None
+        for i, c in enumerate(CLUSTERS):
+            if c["days"][-1] < p[2]:
+                idx = i
+        buckets.setdefault(idx, []).append(p)
+    cards = []
+    for idx, ps in buckets.items():
+        # one photo per post; keep first media of each post
+        posts, seen = [], set()
+        for m, s, d in ps:
+            if s not in seen:
+                seen.add(s)
+                posts.append((m, s, d))
+        if idx is None:
+            cards.append({"date": posts[0][2], "events": [], "label": "เปิดตัวสมาชิก (#MemberIntroduce)",
+                          "photo": P.format(posts[0][0]), "post": S.format(posts[0][1]),
+                          "postDate": posts[0][2], "more": len(posts) - 1, "fancam": None})
+            continue
+        c = CLUSTERS[idx]
+        groups = [[d] for d in c["days"]] if len(posts) == len(c["days"]) else [c["days"]]
+        per_group = [[p] for p in posts] if len(groups) == len(posts) else [posts]
+        for days, gp in zip(groups, per_group):
+            evs = [e for d in days for e in c["events"][d]]
+            names = [e["name"] for e in evs]
+            cards.append({
+                "date": days[0], "events": [{"name": e["name"], "date": e["date"], "venue": e["venue"],
+                                              "url": IT_EVENT.format(e["slug"])} for e in evs],
+                "label": None, "photo": P.format(gp[0][0]), "post": S.format(gp[0][1]),
+                "postDate": gp[0][2], "more": len(gp) - 1, "fancam": _fancam_url(name, names),
+            })
+    cards.sort(key=lambda c: c["date"], reverse=True)
+    return cards
+
+
 members = [
     {
         "slug": slug, "name": name, "nameTh": th, "x": handle, "idoltrackId": itid,
         "photos": [{"src": P.format(m), "post": S.format(s), "date": d} for m, s, d in PHOTOS[slug]],
+        "eventSets": event_sets(name, PHOTOS[slug]),
     }
     for slug, name, th, handle, itid in MEMBERS
 ]
