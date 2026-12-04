@@ -11,7 +11,7 @@ const SITE_NAME = 'VIINX Fan Hub';
 const {
   title,
   description = 'รวมข้อมูล VIINX (ヴィンス) วงไอดอลจาก A Lot Of Tone: สมาชิก เพลงและเนื้อเพลง ตารางงานล่าสุด และอัปเดตจาก X ในที่เดียว',
-  image = new URL('/og-group.jpg', Astro.site).href,  // default link preview: all 8 members
+  image = 'https://pbs.twimg.com/media/HYnH6lla4AAD-aF?format=jpg&name=large',  // default link preview: real 8-member group photo
   jsonLd,
 } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME}: เมมเบอร์ เนื้อเพลง ตารางงาน VIINX`;

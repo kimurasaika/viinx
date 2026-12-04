@@ -13,8 +13,21 @@ const jsonLd = {
   member: site.members.map((m) => ({ '@type': 'Person', name: m.name, alternateName: m.nameTh })),
   sameAs: Object.values(site.groupSocial),
 };
+// group photos (all 8 members) from @VIINX_Thailand posts, hotlinked; one is picked at random per visit
+const GROUP = [
+  ['HYnH6lla4AAD-aF', '2128851831900242169'], ['HYlub7gaUAAle8L', '2128354031101972921'],
+  ['HYiAuTVaMAAzWGE', '2128092582236569626'], ['HX9WgGxbYAAGx80', '2126330212010852631'],
+  ['HX8kp0RbgAAjXJJ', '2125458044830289932'], ['HXoKGpBbgAAMSfk', '2124021298447974475'],
+].map(([m, s]) => ({ src: `https://pbs.twimg.com/media/${m}?format=jpg&name=large`, post: `https://x.com/VIINX_Thailand/status/${s}` }));
 ---
-<Base jsonLd={jsonLd}>
+<Base jsonLd={jsonLd} image={GROUP[0].src}>
+  <a class="hero-group" id="hero-group" href={GROUP[0].post} rel="noopener" title="รูปรวม VIINX · เปิดโพสต์ต้นทางบน X" data-groups={JSON.stringify(GROUP)}>
+    <img src={GROUP[0].src} alt="VIINX ทั้ง 8 คน" fetchpriority="high" referrerpolicy="no-referrer" />
+  </a>
+  <script is:inline>
+    (() => { const a = document.getElementById('hero-group'); const g = JSON.parse(a.dataset.groups);
+      const x = g[Math.floor(Math.random() * g.length)]; a.querySelector('img').src = x.src; a.href = x.post; })();
+  </script>
   <section>
     <h1>VIINX <span class="muted" style="font-size:.55em">ヴィンス · วิ้งซ์</span></h1>
     <p class="slogan">VIINX — Bringing Positive Energy Everywhere. 🌟</p>
