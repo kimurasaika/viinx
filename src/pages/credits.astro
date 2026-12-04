@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { members } from '../lib/data.js';
+
+// Every fancam clip the site links to, deduped by url. Group clips are attached to every member, so dedupe matters.
+const clips = new Map();
+for (const m of members) {
+  for (const set of m.eventSets) {
+    for (const f of set.fancams ?? []) {
+      const prev = clips.get(f.url);
+      if (!prev || set.date > prev.date) clips.set(f.url, { ...f, uploader: f.uploader || 'ไม่ระบุชื่อ', date: set.date });
+    }
+  }
+}
+
+// Group by uploader. "latest" = clip from the most recent event date.
+const byUploader = new Map();
+for (const c of clips.values()) {
+  const u = byUploader.get(c.uploader) ?? { name: c.uploader, count: 0, platforms: new Set(), latest: null, tiktok: null };
+  u.count += 1;
+  u.platforms.add(c.platform);
+  if (!u.latest || c.date > u.latest.date) u.latest = c;
+  if (c.platform === 'tiktok') {
+    const handle = new URL(c.url).pathname.match(/\/@([^/]+)/)?.[1];
+    if (handle) u.tiktok = `https://www.tiktok.com/@${handle}`;
+  }
+  byUploader.set(c.uploader, u);
+}
+const creators = [...byUploader.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+const platformLabel = (p) => (p === 'tiktok' ? 'TikTok' : 'YouTube');
+---
+<Base title="เครดิต" description="ขอบคุณช่างภาพและคนถ่าย fancam ของ VIINX ทุกคน พร้อมลิงก์กลับไปยังผลงานต้นทาง">
+  <h1>ขอบคุณ</h1>
+  <p class="lead">เว็บนี้เป็นเพียงที่รวบรวมและลิงก์ไปหาผลงานของทีมงานทางการและแฟน ๆ อีกมากมาย รูปและคลิปทั้งหมดเป็นของเจ้าของผลงาน และทุกชิ้นลิงก์กลับไปยังต้นทางเสมอ ขอบคุณทุกคนที่ถ่ายและแชร์ช่วงเวลาของวงไว้ ❤️</p>
+
+  <h2 style="margin-top:2rem">ช่างภาพและคนถ่าย fancam</h2>
+  <p class="muted small">เรียงตามจำนวนคลิปที่ถูกนำมาใช้ในเว็บ</p>
+  <div class="grid two">
+    {creators.map((u) => (
+      <article class="card">
+        <p style="margin:0"><strong>{u.name}</strong></p>
+        <p class="muted small" style="margin:.2rem 0 .5rem">
+          {[...u.platforms].map(platformLabel).join(' · ')} · {u.count} คลิป
+        </p>
+        <p class="small" style="margin:0;display:flex;gap:.5rem;flex-wrap:wrap">
+          {u.tiktok && <a href={u.tiktok} rel="noopener">โปรไฟล์ TikTok</a>}
+          {u.latest && <a href={u.latest.url} rel="noopener">คลิปล่าสุด ({platformLabel(u.latest.platform)})</a>}
+        </p>
+      </article>
+    ))}
+  </div>
+
+  <h2 style="margin-top:2.5rem">แหล่งข้อมูล</h2>
+  <ul>
+    <li>ตารางงาน: <a href="https://idoltrack.thaicyberpoint.com/artist/1096" rel="noopener">Idol Track</a></li>
+    <li>ข่าวและข้อมูลวง: <a href="https://alotoftone.com/artists/viinx/" rel="noopener">A Lot Of Tone</a></li>
+    <li>รูปและ MV: <a href="https://x.com/VIINX_Thailand" rel="noopener">X @VIINX_Thailand</a> และ <a href="https://www.youtube.com/@VIINX.Thailand" rel="noopener">YouTube @VIINX.Thailand</a></li>
+  </ul>
+
+  <h2 style="margin-top:2.5rem">พบข้อมูลผิด หรืออยากให้ลบผลงาน</h2>
+  <p>ถ้าเป็นเจ้าของรูปหรือคลิปและอยากให้ลบ หรือพบข้อมูลไม่ถูกต้อง ทักมาได้ที่ X DM
+    {/* TODO: replace # with the account's DM link (https://x.com/messages/compose?recipient_id=...) */}
+    <a href="#">ส่งข้อความทาง X</a> เราจะตรวจสอบและดำเนินการโดยเร็ว
+  </p>
+</Base>

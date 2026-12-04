@@ -1,0 +1,54 @@
+﻿# Weekly VIINX fancam/photo update (run by Windows Task Scheduler, Fri 22:00).
+# Runs Claude Code headless with the project skill viinx-fancam-update, restricted tool permissions
+# (dontAsk = anything not allowed is refused), low CPU priority, then shows a Windows notification.
+# Never commits or deploys. Log: _research\fancam_work\logs\weekly_<date>.log
+
+$ErrorActionPreference = 'Continue'
+$root = 'E:\viinx'
+$logDir = Join-Path $root '_research\fancam_work\logs'
+New-Item -ItemType Directory -Force $logDir | Out-Null
+$stamp = Get-Date -Format 'yyyyMMdd_HHmm'
+$log = Join-Path $logDir "weekly_$stamp.log"
+$summary = Join-Path $logDir 'last_summary.txt'
+Set-Location $root
+
+# children inherit the priority class -> keep games smooth
+(Get-Process -Id $PID).PriorityClass = 'BelowNormal'
+
+$freeGB = [math]::Round((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1MB, 1)
+$photoRule = if ($freeGB -lt 5) { "Free RAM is only $freeGB GB: SKIP step 2 (X photos, needs neo) and step 5 this run." }
+             else { "Free RAM is $freeGB GB: step 2 (X photos via neo) is allowed; launch neo if it is not running and close it again at the end if you launched it." }
+
+$prompt = @"
+Weekly automated run (no human is present). Use the skill viinx-fancam-update and run it end to end up to and
+including step 6's page generation (fancam_finalize.py / photo_finalize.py) and step 7's build_data.py.
+Do NOT wait for Master's audit; leave the audit pages ready. $photoRule
+Never git commit, push, deploy, or touch Vercel. Never delete files. If a step fails, note it and continue with the rest.
+At the very end write a summary in Thai (max 6 lines: new events, new clips matched, new photos matched,
+items waiting for audit, anything that failed) to _research/fancam_work/logs/last_summary.txt.
+"@
+
+$allowed = @(
+  'Skill', 'Agent', 'Read', 'Write', 'Edit', 'Glob', 'Grep',
+  'Bash(python *)', 'Bash(python3 *)', 'Bash(npx astro *)', 'Bash(ls *)', 'Bash(mv *)', 'Bash(cp *)', 'Bash(mkdir *)',
+  'Bash(cat *)', 'Bash(head *)', 'Bash(tail *)', 'Bash(wc *)', 'Bash(grep *)', 'Bash(sort *)', 'Bash(split *)',
+  'PowerShell(Start-Process *)', 'PowerShell(Get-Process *)', 'PowerShell(Test-NetConnection *)',
+  'mcp__browseros-neo'
+)
+$denied = @('Bash(git *)', 'Bash(vercel *)', 'Bash(rm *)', 'PowerShell(Remove-Item *)', 'mcp__plugin_vercel_vercel')
+
+"[$(Get-Date)] start, free RAM $freeGB GB" | Out-File $log -Encoding utf8
+& claude -p $prompt --permission-mode dontAsk --allowedTools $allowed --disallowedTools $denied --output-format text *>> $log
+"[$(Get-Date)] exit $LASTEXITCODE" | Out-File $log -Append -Encoding utf8
+
+# Windows notification
+$text = if (Test-Path $summary) { (Get-Content $summary -Encoding utf8 -Raw).Trim() } else { "ไม่มีสรุป ดู log: $log" }
+try {
+  [Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime] | Out-Null
+  [Windows.Data.Xml.Dom.XmlDocument, Windows.Data.Xml.Dom.XmlDocument, ContentType = WindowsRuntime] | Out-Null
+  $esc = [Security.SecurityElement]::Escape($text)
+  $xml = New-Object Windows.Data.Xml.Dom.XmlDocument
+  $xml.LoadXml("<toast><visual><binding template='ToastGeneric'><text>VIINX อัปเดตประจำสัปดาห์เสร็จแล้ว</text><text>$esc</text></binding></visual></toast>")
+  $appId = '{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe'
+  [Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier($appId).Show([Windows.UI.Notifications.ToastNotification]::new($xml))
+} catch { "toast failed: $_" | Out-File $log -Append -Encoding utf8 }

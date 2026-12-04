@@ -14,21 +14,25 @@ const jsonLd = {
   sameAs: Object.values(site.groupSocial),
 };
 ---
-<Base jsonLd={jsonLd} image={site.members[1].photos[0].src}>
+<Base jsonLd={jsonLd} image={site.members[1].cover}>
   <section>
     <h1>VIINX <span class="muted" style="font-size:.55em">ヴィンス · วิ้งซ์</span></h1>
-    <p class="lead">วงไอดอลหญิงจาก A Lot Of Tone ที่เดบิวต์ 2 มิ.ย. 2025 เว็บนี้รวมสมาชิก เพลงและเนื้อเพลง ตารางงาน และอัปเดตจาก X ไว้ในที่เดียว</p>
+    <p class="slogan">VIINX — Bringing Positive Energy Everywhere. 🌟</p>
+    <p class="lead">วงไอดอลหญิงจาก A Lot Of Tone เดบิวต์ในชื่อ V!NX ปี 2025 และกลับมาในชื่อ VIINX ปี 2026 พร้อมสมาชิกชุดใหม่ทั้ง 8 คน เว็บนี้รวมสมาชิก เพลงและเนื้อเพลง ตารางงาน และอัปเดตจาก X ไว้ในที่เดียว</p>
     <p style="display:flex;gap:.6rem;flex-wrap:wrap">
       <a class="btn" href="/schedule/">ดูตารางงาน</a>
       <a class="btn ghost" href="/search/">ค้นหารูป / ข้อมูล</a>
     </p>
   </section>
 
-  <h2>สมาชิก</h2>
+  <div class="sec-head">
+    <h2>สมาชิก</h2>
+    <button type="button" class="chip shuffle" id="cover-shuffle" title="สุ่มชุดรูปปกใหม่">🔀 สุ่มชุด</button>
+  </div>
   <div class="grid members">
     {site.members.map((m) => (
       <a class="card member-card" href={`/members/${m.slug}/`}>
-        <img src={m.photos[0].src.replace('name=large', 'name=small')} alt={`${m.name} VIINX`} loading="lazy" referrerpolicy="no-referrer" />
+        <img data-covers={JSON.stringify(m.covers.map((u) => u.replace('name=large', 'name=small')))} src={m.cover.replace('name=large', 'name=small')} alt={`${m.name} VIINX`} loading="lazy" referrerpolicy="no-referrer" />
         <div class="meta"><strong>{m.name}</strong><span class="muted small">{m.nameTh}</span></div>
       </a>
     ))}
@@ -42,4 +46,9 @@ const jsonLd = {
   <ul class="chips">
     {songs.map((s) => <li><a class="chip" href={`/songs/${s.slug}/`}>{s.title}</a></li>)}
   </ul>
+
+  <blockquote class="quote">
+    <p>ทุกครั้งที่ได้พบกัน ควรเป็นช่วงเวลาที่ทำให้ใครสักคนยิ้มได้</p>
+    <footer>— <a href="https://alotoftone.com/artists/viinx/">A Lot Of Tone</a></footer>
+  </blockquote>
 </Base>

@@ -71,6 +71,8 @@ details summary { cursor: pointer; }
 
 .chips { display: flex; gap: .4rem; flex-wrap: wrap; padding: 0; list-style: none; }
 .chip { display: inline-block; padding: .15rem .65rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: .85rem; text-decoration: none; background: transparent; cursor: pointer; font: inherit; }
+.fancams { align-items: center; }
+.chip.fancam { font-size: .75rem; padding: .05rem .5rem; }
 .chip.stage { color: var(--bg); background: var(--accent); border-color: var(--accent); }
 .chip.booth { color: var(--bg); background: var(--accent-2); border-color: var(--accent-2); }
 button.chip[aria-pressed='true'] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
@@ -101,3 +103,52 @@ mark { background: var(--accent); color: var(--bg); border-radius: 3px; padding:
 
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; text-align: center; padding: 1.5rem 1rem 2.5rem; }
 .site-footer p { margin: .3rem auto; max-width: 70ch; }
+
+/* combined card for events on the same day: halves, hovered half expands to the full photo */
+.photo.split { display: flex; overflow: hidden; aspect-ratio: 3 / 4; }
+.photo.split a { flex: 1 1 0; min-width: 0; position: relative; transition: flex-grow .35s ease; }
+.photo.split a + a { border-left: 2px solid var(--bg); }
+.photo.split img { width: 100%; height: 100%; object-fit: cover; }
+@media (hover: hover) {
+  .photo.split:hover a { flex-grow: 0.0001; }
+  .photo.split a:hover { flex-grow: 1; }
+}
+/* touch: a tapped half (.active) expands, the others shrink; same transition as above */
+@media (hover: none) {
+  .photo.split a.active { flex-grow: 1; }
+  .photo.split:has(a.active) a:not(.active) { flex-grow: 0.0001; }
+}
+.photo.split span { position: absolute; left: 0; right: 0; bottom: 0; padding: .3rem .4rem; font-size: .7rem; line-height: 1.2;
+  background: linear-gradient(transparent, rgba(0,0,0,.8)); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.evsub { margin: .4rem 0 0 !important; font-weight: 600; }
+
+/* photo whose image failed to load: same 3/4 box as the photo, soft placeholder text */
+.img-missing { position: relative; background: linear-gradient(160deg, #2c2256, #1b1734); border-radius: inherit; }
+.img-missing::before { content: 'รูปนี้ถูกลบหรือโหลดไม่ได้'; display: flex; align-items: center; justify-content: center; text-align: center; aspect-ratio: 3 / 4; width: 100%; padding: 1rem; box-sizing: border-box; color: var(--muted); font-size: .8rem; }
+
+.slogan { color: var(--accent); font-weight: 600; font-size: clamp(1.05rem, 2.4vw, 1.3rem); margin: 0 0 .6rem; }
+.quote { margin: 3rem auto 1rem; max-width: 46ch; text-align: center; font-style: italic; color: var(--muted); border-left: 3px solid var(--accent); padding: .4rem 1.2rem; }
+.quote p { margin: 0 0 .4rem; }
+.quote footer { font-style: normal; font-size: .9rem; }
+
+/* member page: event cards past the first 12 stay hidden (and their images do not download) until .show-all */
+.grid.events .evcard.is-extra { display: none; }
+.grid.events.show-all .evcard.is-extra { display: flex; }
+
+/* "+N" overflow for clip chips: inline, no JS */
+.more-clips { display: inline; }
+.more-clips > summary { display: inline-block; list-style: none; }
+.more-clips > summary::-webkit-details-marker { display: none; }
+.more-clips[open] > .chip { display: inline-block; }
+
+/* clip popup */
+dialog.clip-dialog { width: min(640px, 94vw); max-height: 92vh; overflow: auto; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem 1.1rem; }
+dialog.clip-dialog::backdrop { background: rgba(8, 6, 20, .75); }
+.clip-head { display: flex; gap: .8rem; align-items: flex-start; justify-content: space-between; }
+.clip-head h3 { margin: 0 0 .2rem; font-size: 1.05rem; line-height: 1.4; }
+.clip-box { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; margin: .6rem 0; }
+.clip-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.clip-box.vertical { width: min(100%, calc(80vh * 9 / 16)); aspect-ratio: 9 / 16; max-height: 80vh; margin: .6rem auto; }
+
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.chip.shuffle{cursor:pointer;font:inherit;font-size:.8rem;padding:.2rem .7rem;background:transparent}

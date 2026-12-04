@@ -5,6 +5,12 @@ import { songs } from '../../lib/data.js';
 <Base title="เพลงและเนื้อเพลง" description="รวมเพลง VIINX พร้อมเนื้อเพลงทางการ MV และเครดิต: Aiyaa (อายอะ), Altair, V!NX101">
   <h1>เพลงและเนื้อเพลง</h1>
   <p class="lead">เพลงที่มี MV และเนื้อเพลงทางการจากช่อง YouTube ของวง</p>
+  <p class="small muted" style="margin:.2rem 0 .4rem">ฟังเพลงบน</p>
+  <ul class="chips" style="margin-bottom:1.5rem">
+    <li><a class="chip" href="https://open.spotify.com/artist/0zxdXEO86NRT9GHLk4lWnp" rel="noopener">Spotify</a></li>
+    <li><a class="chip" href="https://music.apple.com/th/artist/v-nx/1816247402" rel="noopener">Apple Music</a></li>
+    <li><a class="chip" href="https://music.youtube.com/channel/UCgiWe2JxGiYBdiv5WuJK3AQ" rel="noopener">YouTube Music</a></li>
+  </ul>
   <div class="grid two">
     {songs.map((s) => (
       <a class="card member-card" href={`/songs/${s.slug}/`}>

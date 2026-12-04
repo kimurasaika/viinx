@@ -1,0 +1,2970 @@
+{
+ "ao:HMcbOn9aEAAT7Xo": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "kamii:HMcdf53bkAAfP6u": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "kaori:HMcfJ28acAAQdgp": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "kwankaw:HMcd2OcbcAAoDSI": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "love:HMcgJ1aboAARFHI": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "queen:HMcdDjDawAAfZNp": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "tanoon:HMcfrx7bUAA-eGg": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "yu-chan:HMcgexHaEAAp4Xc": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "Member profile/introduction graphic with VIINX logo"
+ },
+ "ao:HNLGuL1bIAAwYlh": {
+  "event": "ichiban-idol-vol22",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Hair/accessory: green-wall shoot; kaori twin tails with white fluffy scrunchies and kwankaw long loose hair with small white clips match the Vol.22 Kanpeki fancam (c071); 07-15 set differs. Same venue, so location can't separate them"
+ },
+ "kaori:HNLGPnibYAAUD7H": {
+  "event": "ichiban-idol-vol22",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Hair/accessory: green-wall shoot; kaori twin tails with white fluffy scrunchies and kwankaw long loose hair with small white clips match the Vol.22 Kanpeki fancam (c071); 07-15 set differs. Same venue, so location can't separate them"
+ },
+ "kwankaw:HNLGkaJbgAAFPPG": {
+  "event": "ichiban-idol-vol22",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Hair/accessory: green-wall shoot; kaori twin tails with white fluffy scrunchies and kwankaw long loose hair with small white clips match the Vol.22 Kanpeki fancam (c071); 07-15 set differs. Same venue, so location can't separate them"
+ },
+ "tanoon:HNLGcGZbsAA7ktM": {
+  "event": "ichiban-idol-vol22",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Hair/accessory: green-wall shoot; kaori twin tails with white fluffy scrunchies and kwankaw long loose hair with small white clips match the Vol.22 Kanpeki fancam (c071); 07-15 set differs. Same venue, so location can't separate them"
+ },
+ "yu-chan:HNLG02TaYAA-WJZ": {
+  "event": "ichiban-idol-vol22",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Hair/accessory: green-wall shoot; kaori twin tails with white fluffy scrunchies and kwankaw long loose hair with small white clips match the Vol.22 Kanpeki fancam (c071); 07-15 set differs. Same venue, so location can't separate them"
+ },
+ "ao:HNRO48eacAA8YKm": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "kamii:HNRPUoTboAAYqAc": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "kaori:HNRPPrTa4AA29l_": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "kwankaw:HNRPkpXa0AAe-dz": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "love:HNRPwfwakAApnhX": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "queen:HNRPfR9awAA5IEI": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "tanoon:HNRPaPNbsAAl6lI": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "yu-chan:HNROkHfacAIH7I8": {
+  "event": "ichiban-idol-vol23",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Hair/accessory: staircase shoot that differs from the 07-14 set; love wears glasses, matching a glasses-wearing member in the Vol.23 yu-chan fancam (c078) and unlike Vol.22 refs; posting order puts it after the 07-14 (Vol.22) set"
+ },
+ "ao:HN5DwiJa8AA-9iZ": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kamii:HN5DJ2ZaoAAUIwg": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kaori:HN5DmTebkAEbNMX": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kwankaw:HN5D41caMAAsAtY": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "love:HN5Cfv_bwAApBlV": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "queen:HN5DemJaIAAk62y": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "tanoon:HN5C3_TaUAAQVYs": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "yu-chan:HN5DSf1a4AAhAq5": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kamii:HN5SNN3acAAxpqi": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "love:HN5TJHiaoAAKm_l": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "queen:HN5SaJXacAA-O71": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "ao:HN5Utpva4AApaFu": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kaori:HN5T41KaYAAKBji": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kwankaw:HN5UMWHbwAA0uqZ": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "tanoon:HN5USyDaQAAnTAn": {
+  "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige uniform plus strawberry hair accessories matching strawberry-theme event (ref kwankaw strawberry headband)"
+ },
+ "kamii:HOZW4_ObIAAx5WI": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: pink-wall shoot; kamii's long cream ribbons match the Brace kamii fancam (c102), and yu-chan wears no hair accessory as in the Brace c247 fancam (at IC45 July she wore a big red bow)"
+ },
+ "kaori:HOZXQqCasAAWtfb": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: pink-wall shoot; kamii's long cream ribbons match the Brace kamii fancam (c102), and yu-chan wears no hair accessory as in the Brace c247 fancam (at IC45 July she wore a big red bow)"
+ },
+ "kwankaw:HOZWdFjbAAAMYJ-": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: pink-wall shoot; kamii's long cream ribbons match the Brace kamii fancam (c102), and yu-chan wears no hair accessory as in the Brace c247 fancam (at IC45 July she wore a big red bow)"
+ },
+ "love:HOZXYsEaEAAIuX8": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: pink-wall shoot; kamii's long cream ribbons match the Brace kamii fancam (c102), and yu-chan wears no hair accessory as in the Brace c247 fancam (at IC45 July she wore a big red bow)"
+ },
+ "tanoon:HOZW2cyacAAXv4D": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: pink-wall shoot; kamii's long cream ribbons match the Brace kamii fancam (c102), and yu-chan wears no hair accessory as in the Brace c247 fancam (at IC45 July she wore a big red bow)"
+ },
+ "yu-chan:HOZXDW3bIAArOUa": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: pink-wall shoot; kamii's long cream ribbons match the Brace kamii fancam (c102), and yu-chan wears no hair accessory as in the Brace c247 fancam (at IC45 July she wore a big red bow)"
+ },
+ "kamii:HOZdaUGb0AAqw75": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "kaori:HOZd8_RacAAFVDj": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "kwankaw:HOZdglZaYAASFzY": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "love:HOZcRZGbQAAIdSz": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "queen:HOZdxH4a0AAgFii": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "tanoon:HOZeLfFakAAuJJN": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "yu-chan:HOZdlDcaYAALaVj": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: parking-garage shoot; yu-chan's big red hair bow matches the IC45 July refs (c058 solo, c298 group) and not Brace; garage fits Phenix Pratunam"
+ },
+ "kamii:HOZiMv5bsAAMNhA": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink-wall shoot as 07-29; kamii's long cream ribbons match the Brace c102 fancam, yu-chan has no bow (Brace c247)"
+ },
+ "kwankaw:HOZhoo3asAA8ITJ": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink-wall shoot as 07-29; kamii's long cream ribbons match the Brace c102 fancam, yu-chan has no bow (Brace c247)"
+ },
+ "yu-chan:HOZhhWlbkAAtxww": {
+  "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink-wall shoot as 07-29; kamii's long cream ribbons match the Brace c102 fancam, yu-chan has no bow (Brace c247)"
+ },
+ "kaori:HOZik5BbMAAz4nD": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 07-30 (same lighting; kaori's pink flower clip and queen's lilac clip recur) -> IC45 July (yu-chan's red bow in c058)"
+ },
+ "love:HOZjki7bQAAwUBi": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 07-30 (same lighting; kaori's pink flower clip and queen's lilac clip recur) -> IC45 July (yu-chan's red bow in c058)"
+ },
+ "queen:HOZisFcbIAA3s6V": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 07-30 (same lighting; kaori's pink flower clip and queen's lilac clip recur) -> IC45 July (yu-chan's red bow in c058)"
+ },
+ "tanoon:HOZi5DBboAA7583": {
+  "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 07-30 (same lighting; kaori's pink flower clip and queen's lilac clip recur) -> IC45 July (yu-chan's red bow in c058)"
+ },
+ "kamii:HPCRLztakAEGLcU": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Black vest/white shirt/tie outfit matches 2nd anniversary refs (yu-chan, kaori, tanoon)"
+ },
+ "kaori:HPCRTMkaQAASdFW": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Black vest/white shirt/tie outfit matches 2nd anniversary refs (yu-chan, kaori, tanoon)"
+ },
+ "love:HPCRqhjawAAO4bH": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Black vest/white shirt/tie outfit matches 2nd anniversary refs (yu-chan, kaori, tanoon)"
+ },
+ "queen:HPCQ5zDagAAtQzg": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Black vest/white shirt/tie outfit matches 2nd anniversary refs (yu-chan, kaori, tanoon)"
+ },
+ "tanoon:HPCRchvbUAAGE0P": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Black vest/white shirt/tie outfit matches 2nd anniversary refs (yu-chan, kaori, tanoon)"
+ },
+ "yu-chan:HPCRI9XbAAETipX": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Black vest/white shirt/tie outfit matches 2nd anniversary refs (yu-chan, kaori, tanoon)"
+ },
+ "ao:HPGRhW0agAEDvhV": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "kamii:HPGR20zaIAAxM9P": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "kaori:HPGRZr7bQAALHuV": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "kwankaw:HPGROPNbQAAEcbR": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "love:HPGRoc-bEAAYOt_": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "queen:HPGSDUhaUAAesOM": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "tanoon:HPGSFUjaAAAR3ma": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "yu-chan:HPGRvxrbwAALpfB": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Light-blue plaid idol dress matches 2nd anniversary Future Tense refs"
+ },
+ "ao:HPGYT_kaoAAJShC": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "kamii:HPGXqMnbEAAPbGr": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "kaori:HPGX5GGbIAA6_z_": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "kwankaw:HPGYNt1bUAEAe6O": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "love:HPGYACRbUAAUlwC": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "queen:HPGXJwRbkAACHHE": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "tanoon:HPGYG4VbQAAN7XI": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "yu-chan:HPGXy9UbgAAG7Ui": {
+  "event": "a-lot-of-tone-2nd-anniversary-la-famiglia-a-lot-of-tone",
+  "kind": "event",
+  "confidence": 0.65,
+  "status": "approved",
+  "evidence": "Plain grey studio backdrop; mafia suits with jackets are the La Famiglia (2nd Anniversary Day 1) concept costume, but hairstyles differ from the 08-06 event-day set (kamii hair down, kaori hair loose), so likely a concept/studio shoot, not taken at the event"
+ },
+ "ao:HPlB5tXaYAAbpyR": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "kaori:HPlBruoa4AABU6H": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "kwankaw:HPlCMNcbIAEtfIZ": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "love:HPlCGPNbkAA0hMW": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "queen:HPlCAFFaQAEywop": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "tanoon:HPlBzeDaIAAafZJ": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "yu-chan:HPlBdrIboAAkxdB": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Denim/white outfit matches Come Rain or Shine refs"
+ },
+ "ao:HPlGT7rbAAA8lwA": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "kaori:HPlFvwRbAAAHoki": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "kwankaw:HPlF9MlbgAAlgtC": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "love:HPlGOFdbgAA2xhn": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "queen:HPlGHQFaEAEAWvW": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "tanoon:HPlFlJHbwAEkgWY": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "yu-chan:HPlF1lLakAAPDV2": {
+  "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: tanoon's low pigtails with peach ribbons match the Rebellion fancam (c399), and yu-chan has no headband as in c108; the bright glass/column mall interior fits Siam Paragon. Not Seishin (red headband) or 2nd Anniversary"
+ },
+ "kaori:HPk31hobMAAtdWk": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim/white outfits (denim overalls, white blouse+lace skirt, angel headdress) match Mobile Kana refs"
+ },
+ "tanoon:HPk8oBhaIAAN9VE": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim/white outfits (denim overalls, white blouse+lace skirt, angel headdress) match Mobile Kana refs"
+ },
+ "yu-chan:HPk8t4oa4AAvTev": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim/white outfits (denim overalls, white blouse+lace skirt, angel headdress) match Mobile Kana refs"
+ },
+ "ao:HPk-CgHa0AA55JD": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim jacket/overalls, lace headscarf match Mobile Kana refs"
+ },
+ "kwankaw:HPk9Uypa4AEyFhv": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim jacket/overalls, lace headscarf match Mobile Kana refs"
+ },
+ "love:HPk9epkb0AAGaS9": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim jacket/overalls, lace headscarf match Mobile Kana refs"
+ },
+ "queen:HPk9-fkbEAAyoGU": {
+  "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "denim jacket/overalls, lace headscarf match Mobile Kana refs"
+ },
+ "ao:HQGEUsSbMAA-OUZ": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "kamii:HQGGCTobUAA1s9F": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "kaori:HQGGOdIa8AElMC9": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "kwankaw:HQGGeSdagAACQ1Z": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "love:HQGGYogaoAAK-n1": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "queen:HQGFt4rbkAAzFM8": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "tanoon:HQGF19TbkAA8ygL": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "yu-chan:HQGFrY1aIAA57XP": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair/accessory: black-curtain backstage shoot; yu-chan's red headband and ao's round glasses match the Seishin milestone fancam (c114) exactly; Rebellion refs show no headband"
+ },
+ "kaori:HQYObwvaUAA5NE_": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "birthday graphic with text overlay"
+ },
+ "ao:HQGIRbHasAAW0JX": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same black-curtain shoot as 08-20 (ao in glasses, kamii's yellow bow); matches the Seishin c114 fancam (ao glasses, yu-chan red headband)"
+ },
+ "kamii:HQGIXcLa8AEoIgb": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same black-curtain shoot as 08-20 (ao in glasses, kamii's yellow bow); matches the Seishin c114 fancam (ao glasses, yu-chan red headband)"
+ },
+ "queen:HQGI59gaUAESaOe": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same black-curtain shoot as 08-20 (ao in glasses, kamii's yellow bow); matches the Seishin c114 fancam (ao glasses, yu-chan red headband)"
+ },
+ "yu-chan:HQGKJAuakAE3scS": {
+  "event": "seishin-kakumei-milestone-event-system-update-v10-seishin-kakumei-1st-anniversary-the-glitch-in-paradise",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Yu-chan's red headband, black-curtain backdrop, same shoot as 08-20; matches the Seishin c114 fancam"
+ },
+ "ao:HQtVYtkaAAAiSA9": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "kamii:HQtVJ4CaoAArex2": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "kaori:HQtU1BdbcAAf5pZ": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "kwankaw:HQtVOzFbAAAIlMF": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "love:HQtU_qia0AA60vn": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "queen:HQtU7OTbsAAA9_r": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "tanoon:HQtVE6zboAAK-X8": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "yu-chan:HQtVTLYaEAET9Go": {
+  "event": "a-lot-of-tone-presents-vtamn-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "yellow/light-blue pastel casual outfits match V!TAM!N refs"
+ },
+ "ao:HQvLAJHa0AA9G6S": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "kamii:HQvLPs_bAAAq-2H": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "kaori:HQvLqEtakAARQM6": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "kwankaw:HQvLu7Tb0AAPQZ-": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "love:HQvKvWIaUAAdT4i": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "queen:HQvLZUsaEAAlzaM": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "tanoon:HQvLhDSbUAAoqcB": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "yu-chan:HQvLIL_akAAbywZ": {
+  "event": "ic45-birthday-stage-2026-august",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Accessories: kaori, love, tanoon and yu-chan all wear glasses (tanoon's glasses match the IC45 Aug c100 fancam; the IC45 Aug group refs show many glasses), while at Vasa yu-chan had a white flower clip and no glasses (c094); garage shoot fits Phenix"
+ },
+ "kwankaw:HQvNvoxbYAA-cH0": {
+  "event": "vasa-seitan-sai-lunar-meadow",
+  "kind": "event",
+  "confidence": 0.6,
+  "status": "approved",
+  "evidence": "Hair/accessory: kwankaw lace bonnet and yu-chan white fluffy clip match Vasa refs (c094/c097); parking-garage shoot at Phenix. IC45 same day, same sailor uniform and likely same hair, venue in same building, so IC45 not excluded"
+ },
+ "yu-chan:HQvNzfTaIAAX52S": {
+  "event": "vasa-seitan-sai-lunar-meadow",
+  "kind": "event",
+  "confidence": 0.6,
+  "status": "approved",
+  "evidence": "Hair/accessory: kwankaw lace bonnet and yu-chan white fluffy clip match Vasa refs (c094/c097); parking-garage shoot at Phenix. IC45 same day, same sailor uniform and likely same hair, venue in same building, so IC45 not excluded"
+ },
+ "ao:HQvP08casAA2Tw_": {
+  "event": "vasa-seitan-sai-lunar-meadow",
+  "kind": "event",
+  "confidence": 0.58,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 08-31 set (kwankaw bonnet/yu-chan clip matched Vasa refs). IC45 (same day, same building, same sailor uniform) cannot be excluded"
+ },
+ "kamii:HQvPXlmaAAAq0zD": {
+  "event": "vasa-seitan-sai-lunar-meadow",
+  "kind": "event",
+  "confidence": 0.58,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 08-31 set (kwankaw bonnet/yu-chan clip matched Vasa refs). IC45 (same day, same building, same sailor uniform) cannot be excluded"
+ },
+ "queen:HQvPGDibkAEfu81": {
+  "event": "vasa-seitan-sai-lunar-meadow",
+  "kind": "event",
+  "confidence": 0.58,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 08-31 set (kwankaw bonnet/yu-chan clip matched Vasa refs). IC45 (same day, same building, same sailor uniform) cannot be excluded"
+ },
+ "tanoon:HQvO-nCbIAERJ-3": {
+  "event": "vasa-seitan-sai-lunar-meadow",
+  "kind": "event",
+  "confidence": 0.58,
+  "status": "approved",
+  "evidence": "Same parking-garage shoot as 08-31 set (kwankaw bonnet/yu-chan clip matched Vasa refs). IC45 (same day, same building, same sailor uniform) cannot be excluded"
+ },
+ "ao:HRRNXp-akAAjtAH": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "kamii:HRRM_s9aMAAeR0x": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "kaori:HRRNmj9aMAAn5Jo": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "love:HRRNKjbacAAQ08E": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "queen:HRRNfnSacAAQIVX": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "tanoon:HRRMz0KaAAAYwwp": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "yu-chan:HRRNRWDaAAA2v2X": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair: yu-chan without red headband and tanoon low twin tails with pink ribbons, kamii buns - unlike Seishin 08-16 refs (yu-chan red headband, tanoon half-up white bow, kamii yellow-ribbon braids); predates Girl Manifest; Castella yu-chan ref plain hair. Stone stairs location not confirmed as Volume Live House"
+ },
+ "kamii:HRRTUmHaIAAbK2A": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "kaori:HRRTbZNbMAEqjZn": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "kwankaw:HRRS9aEasAASJSa": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "love:HRRS01uaIAASB7Z": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "queen:HRRSXqnacAAuWGu": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "tanoon:HRRTD5JbAAAXray": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "yu-chan:HRRTNAda4AAwWQa": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "casual shirt/tie, orange top, red strawberry skirt match Ichiban Vol.24 refs"
+ },
+ "ao:HRRPdj_bYAAYGg2": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same stone-staircase shoot and identical hairstyles as 09-03 set (kaori white bows, kamii buns, love white clips), which predates Girl Manifest; Girl Manifest hair differs (kaori pink ribbon, kamii braids). Seishin 08-16 hair mismatches"
+ },
+ "kamii:HRRObWCbYAAIPX4": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same stone-staircase shoot and identical hairstyles as 09-03 set (kaori white bows, kamii buns, love white clips), which predates Girl Manifest; Girl Manifest hair differs (kaori pink ribbon, kamii braids). Seishin 08-16 hair mismatches"
+ },
+ "kaori:HRRPmisaAAABKQx": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same stone-staircase shoot and identical hairstyles as 09-03 set (kaori white bows, kamii buns, love white clips), which predates Girl Manifest; Girl Manifest hair differs (kaori pink ribbon, kamii braids). Seishin 08-16 hair mismatches"
+ },
+ "love:HRROh5kawAE4vp0": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same stone-staircase shoot and identical hairstyles as 09-03 set (kaori white bows, kamii buns, love white clips), which predates Girl Manifest; Girl Manifest hair differs (kaori pink ribbon, kamii braids). Seishin 08-16 hair mismatches"
+ },
+ "queen:HRRO5vsbkAAUgvx": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same stone-staircase shoot and identical hairstyles as 09-03 set (kaori white bows, kamii buns, love white clips), which predates Girl Manifest; Girl Manifest hair differs (kaori pink ribbon, kamii braids). Seishin 08-16 hair mismatches"
+ },
+ "yu-chan:HRRN2EGbIAA4EEM": {
+  "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same stone-staircase shoot and identical hairstyles as 09-03 set (kaori white bows, kamii buns, love white clips), which predates Girl Manifest; Girl Manifest hair differs (kaori pink ribbon, kamii braids). Seishin 08-16 hair mismatches"
+ },
+ "ao:HRRUvdhbUAAoGF0": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "kamii:HRRVOQ6bMAAYpOP": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "kaori:HRRUz0UbEAAwMBm": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "kwankaw:HRRT2y6bsAAopBU": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "love:HRRVUCyb0AAIn7T": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "queen:HRRUa0EbYAAwuuY": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "tanoon:HRRT9euaMAEBzGa": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "yu-chan:HRRUUQHaEAAnLUD": {
+  "event": "ichiban-idol-vol24",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same shoot as confident 09-04 Ichiban Vol.24 set: identical outfits, same plant background, same hair (yu-chan X/heart clips, kamii braids, tanoon tortoiseshell glasses as in c113)"
+ },
+ "ao:HR1Yua-aEAA4WU2": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black/red outfits match Whisper of Spirits refs"
+ },
+ "kamii:HR1YpOBa4AAR8li": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black/red outfits match Whisper of Spirits refs"
+ },
+ "love:HR1X9M6bAAA4TaG": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black/red outfits match Whisper of Spirits refs"
+ },
+ "tanoon:HR1YXhkbEAAVxM2": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black/red outfits match Whisper of Spirits refs"
+ },
+ "yu-chan:HR1Y1pTbQAAelPb": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black/red outfits match Whisper of Spirits refs"
+ },
+ "kamii:HR2M6EAacAEeLxf": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
+ },
+ "kaori:HR2M_v7b0AAya5I": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
+ },
+ "kwankaw:HR2MdynbwAAoAbZ": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
+ },
+ "love:HR2MsqlbQAAG6H_": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
+ },
+ "queen:HR2MW0AaoAAlB0W": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
+ },
+ "tanoon:HR2M2lWbEAAKCVz": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
+ },
+ "kwankaw:HYm9FymasAAKc41": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.85,
+  "status": "sonnet",
+  "evidence": "Sailor uniform in front of a white Christmas tree set; themed studio-style promo shoot, not an event photo."
+ },
+ "ao:HYnGwRXbgAAtCUm": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "sonnet",
+  "evidence": "All-white lace dress matches the white costume of Rina Izuta stage; other candidates wore sailor/pink/police/beige uniforms. Same mall spot and white set as the other members' Dec 4 photos."
+ },
+ "kamii:HYnHHqJbkAAbxlA": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "sonnet",
+  "evidence": "White tulle sleeves, white ribbon sash and white ruffled skirt match kamii solo ref c235 at Rina Izuta Birthday Stage."
+ },
+ "kaori:HYnHfYVbIAASN9G": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "sonnet",
+  "evidence": "White long-sleeve top with tiered white ruffle skirt matches the all-white costume of Rina Izuta stage group refs; no other candidate uses white."
+ },
+ "kwankaw:HYnG_IIaAAADsvt": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "sonnet",
+  "evidence": "White puff-sleeve blouse, lace bustier, polka-dot tiered skirt and white arm warmers identical to kwankaw solo ref c007 at Rina Izuta Birthday Stage."
+ },
+ "love:HYnHlc1bIAAlbDl": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "sonnet",
+  "evidence": "White puff-sleeve dress with ribbon hair accessory fits the white Rina Izuta costume; unique among candidates. Same shoot location as other Dec 4 photos."
+ },
+ "queen:HYnHvXFaIAAH9aS": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "sonnet",
+  "evidence": "White ruffle-front buttoned blouse and lace-trim white shorts consistent with the all-white Rina Izuta costume set; no other candidate wears white. Same shoot as other Dec 4 photos."
+ },
+ "tanoon:HYnG3ppa0AE8XZ6": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "sonnet",
+  "evidence": "White ribbon-tie top with tiered white ruffle skirt matches the white costume at Rina Izuta stage; other candidates have different colours."
+ },
+ "yu-chan:HYnHXzSbAAA91Zr": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "sonnet",
+  "evidence": "White lace blouse with bow, white lace headpiece and layered white skirt match the all-white Rina Izuta costume; same shoot as the other Dec 4 photos."
+ },
+ "ao:HR2PgZrasAADb0z": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same stairwell shoot and hair as confident 09-10 Whisper of Spirits set: kamii big red bow, yu-chan red headband, tanoon red glasses; outfits match c289/c294"
+ },
+ "kamii:HR2Pld_aMAA-Rcu": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same stairwell shoot and hair as confident 09-10 Whisper of Spirits set: kamii big red bow, yu-chan red headband, tanoon red glasses; outfits match c289/c294"
+ },
+ "love:HR2RGWMaoAAF4NY": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same stairwell shoot and hair as confident 09-10 Whisper of Spirits set: kamii big red bow, yu-chan red headband, tanoon red glasses; outfits match c289/c294"
+ },
+ "queen:HR2QHoUaEAAKL1s": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same stairwell shoot and hair as confident 09-10 Whisper of Spirits set: kamii big red bow, yu-chan red headband, tanoon red glasses; outfits match c289/c294"
+ },
+ "tanoon:HR2QK8kaIAAHpN_": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same stairwell shoot and hair as confident 09-10 Whisper of Spirits set: kamii big red bow, yu-chan red headband, tanoon red glasses; outfits match c289/c294"
+ },
+ "yu-chan:HR2RAx5aEAAeSXR": {
+  "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Same stairwell shoot and hair as confident 09-10 Whisper of Spirits set: kamii big red bow, yu-chan red headband, tanoon red glasses; outfits match c289/c294"
+ },
+ "kamii:HR2SZMWa8AAl9W1": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor mascot shopfront; same hair as 09-11 Donki set (kamii braids, kaori pink ribbon, kwankaw blue bow); Girl Manifest venue"
+ },
+ "kaori:HR2SfHIbcAAT-Ly": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor mascot shopfront; same hair as 09-11 Donki set (kamii braids, kaori pink ribbon, kwankaw blue bow); Girl Manifest venue"
+ },
+ "kwankaw:HR2TE2maMAAOYRT": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor mascot shopfront; same hair as 09-11 Donki set (kamii braids, kaori pink ribbon, kwankaw blue bow); Girl Manifest venue"
+ },
+ "love:HR2TgpQbIAAA5oz": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor mascot shopfront; same hair as 09-11 Donki set (kamii braids, kaori pink ribbon, kwankaw blue bow); Girl Manifest venue"
+ },
+ "queen:HR2TkQNaIAAuJTj": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor mascot shopfront; same hair as 09-11 Donki set (kamii braids, kaori pink ribbon, kwankaw blue bow); Girl Manifest venue"
+ },
+ "tanoon:HR2S9qZaYAArPR9": {
+  "event": "girl-manifest-september",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor mascot shopfront; same hair as 09-11 Donki set (kamii braids, kaori pink ribbon, kwankaw blue bow); Girl Manifest venue"
+ },
+ "ao:HSUhgKFa8AAsyer": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "kamii:HSUg8LpbQAASoo2": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "kaori:HSUgojbboAAb6Jg": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "kwankaw:HSUhEffboAAPj98": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "love:HSUgx_FaYAAqHOJ": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "queen:HSUhM_2awAArwWp": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "tanoon:HSUhYfkbYAA2S9C": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "yu-chan:HSUhRRpaEAEj6Hv": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "ao:HSUixLybEAACaFH": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "kamii:HSUjcouaQAATMUB": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "tanoon:HSUjG6IbEAEtPf8": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "yu-chan:HSUirvIaUAA6vdk": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "kaori:HSUjgDWbcAAApGO": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "kwankaw:HSUkWTqaIAAKMQy": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "love:HSUj-BAaAAA-BGE": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "queen:HSUj6_gaIAAsxSi": {
+  "event": "starrynite-a-letter-from-star-",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "light blue/white costume matches starrynite refs"
+ },
+ "ao:HS5Ja-yagAA_Eam": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "kamii:HS5J6QIasAArTWy": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "kaori:HS5I75daEAAZ8d6": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "love:HS5JuzkawAAQ1fs": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "queen:HS5Jks0acAAuCnX": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "tanoon:HS5JhLmbQAA62tc": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "yu-chan:HS5J0k-aoAAB6gR": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "beige vest uniform with tiara, matches chelsea birthday refs (tanoon tiara)"
+ },
+ "ao:HS5Ovt9boAA4yuU": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "kamii:HS5Pmx-bAAEdaOU": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "kaori:HS5PZUwaQAApZSF": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "kwankaw:HS5O7BTagAAP5Bk": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "love:HS5NzC4bQAAM37M": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "queen:HS5PSUXbsAApd35": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "tanoon:HS5POrmbgAArpu6": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "yu-chan:HS5PFlTbQAE_cdt": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "black plaid/lolita maid costumes match four-souls refs"
+ },
+ "ao:HS5LggjbQAAXano": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "kamii:HS5K8bDaUAAMhAi": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "kaori:HS5LZC_acAAxRmI": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "love:HS5L-BPbEAAHb8p": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "queen:HS5LCFDaUAAo0lt": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "tanoon:HS5LubebMAASZe8": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "yu-chan:HS5KDYYa8AAjYiK": {
+  "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Accessory: all wear tiaras (Chelsea+Nata birthday; tanoon tiara in c107, absent at Hobby Festival c142), same escalator setting as confident 09-23 Chelsea set"
+ },
+ "ao:HS5SYA8asAEU6t9": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "kamii:HS5Rz1-aUAA-GLx": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "kaori:HS5TLEGbwAAOQRZ": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "kwankaw:HS5SU6Jb0AAojpL": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "love:HS5Sl5Ta0AAyWHL": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "queen:HS5S_btacAAtaii": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "tanoon:HS5SxezbIAA22lr": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "yu-chan:HS5R5eaawAEmTmK": {
+  "event": "four-souls-seitan-sai-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "black plaid/lolita costumes match four-souls refs"
+ },
+ "ao:HUFOjKBbYAAR8ow": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "kamii:HUFPDzbaMAALcll": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "kaori:HUFOzlZaUAAx3L4": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "love:HUFOs4abMAAx3_7": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "queen:HUFO785aAAEfhgz": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "tanoon:HUFPQ1ka4AAJjb5": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "yu-chan:HUFPLCNaoAEJDSQ": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Location: Donki Mall Thonglor street with yellow ginkgo trees and tram = Frieniverse venue; star clips/face stickers; kwankaw absent like 7-member Frieniverse stage c287; Hobby Festival hair differs (tanoon buns)"
+ },
+ "ao:HUFk_RWbkAAZqrM": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "kamii:HUFlWGwb0AAZ8qD": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "kaori:HUFlRG3awAAdlXx": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "kwankaw:HUFk5nta0AAhIxZ": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "love:HUFkzhOboAEerxd": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "queen:HUFlcyxa4AA3PAq": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "tanoon:HUFlLXdbQAAxh2O": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "yu-chan:HUFkKEsbYAATgxE": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.95,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "ao:HUGhe_6bwAAgY8b": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "kamii:HUGhW8zbsAAGwS8": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "kaori:HUGiXh4b0AAB7UH": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "love:HUGgmskbQAAD-Gi": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "queen:HUGh8vBa0AAtwoB": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "tanoon:HUGh5HUbYAESS74": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "yu-chan:HUGhBKva0AARGBk": {
+  "event": "welcome-to-frieniverse",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same Donki Thonglor ginkgo-street shoot and star clips/stickers as 10-08 set; Frieniverse venue"
+ },
+ "ao:HUGie8QasAE60yr": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.93,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "kwankaw:HUGixgkbMAAcKq-": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.93,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "love:HUGjdC5a4AAYHln": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.93,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "tanoon:HUGjFHoa8AAJtRi": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.93,
+  "status": "approved",
+  "evidence": "cosplay costumes match ichiban-idol-vol25 refs"
+ },
+ "kamii:HUGkchbbAAAby3j": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.92,
+  "status": "approved",
+  "evidence": "Costume+location: Halloween anime cosplay (yu-chan orange/black Kurumi dress, kaori blonde wig orange hoodie, queen navy gothic maid, kamii grey cardigan) visible in Ichiban Vol.25 refs; same parking-garage shoot as confident 10-12 set"
+ },
+ "kaori:HUGj8G_a4AAf7qt": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.92,
+  "status": "approved",
+  "evidence": "Costume+location: Halloween anime cosplay (yu-chan orange/black Kurumi dress, kaori blonde wig orange hoodie, queen navy gothic maid, kamii grey cardigan) visible in Ichiban Vol.25 refs; same parking-garage shoot as confident 10-12 set"
+ },
+ "queen:HUGkAQ5bEAAeFzI": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.92,
+  "status": "approved",
+  "evidence": "Costume+location: Halloween anime cosplay (yu-chan orange/black Kurumi dress, kaori blonde wig orange hoodie, queen navy gothic maid, kamii grey cardigan) visible in Ichiban Vol.25 refs; same parking-garage shoot as confident 10-12 set"
+ },
+ "yu-chan:HUGji7gbgAAP04H": {
+  "event": "ichiban-idol-vol25",
+  "kind": "event",
+  "confidence": 0.92,
+  "status": "approved",
+  "evidence": "Costume+location: Halloween anime cosplay (yu-chan orange/black Kurumi dress, kaori blonde wig orange hoodie, queen navy gothic maid, kamii grey cardigan) visible in Ichiban Vol.25 refs; same parking-garage shoot as confident 10-12 set"
+ },
+ "ao:HUpr2n1bUAAmTlX": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "kamii:HUpr8IGbQAAfCdq": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "kaori:HUprUJnbMAAC1_M": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "kwankaw:HUprva-boAEdgpd": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "love:HUprG9EboAAg-R7": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "queen:HUprfZ9boAAY2vx": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "tanoon:HUprkbpaUAArxa0": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "yu-chan:HUprp4haEAA5IKw": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.88,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch refs have sailor costume among candidates"
+ },
+ "kwankaw:HUpsfGzaAAAfh-k": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "love:HUps8dca8AApT6G": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "queen:HUpsIiSboAA3elJ": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "yu-chan:HUps5RBaoAAt9_B": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "ao:HUptWJAbYAA-ftO": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "kamii:HUptdMaa8AAjvjq": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "kaori:HUptynLboAAzU8C": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "tanoon:HUpt5cwbAAExq3a": {
+  "event": "a-lot-of-tone-presents-reminicereverie-mv-launch-event",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Reminice+Reverie MV launch has sailor among candidates (posted 8-9 days later)"
+ },
+ "ao:HVNmpeYbYAAjMvq": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "kamii:HVNmdYdaMAAZkq2": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "kaori:HVNmjLuacAA8Xt3": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "kwankaw:HVNnAANbsAE5khq": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "love:HVNm4ydaoAAdaUT": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "queen:HVNnF74bwAArZWZ": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "tanoon:HVNmaG1awAARETj": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "yu-chan:HVNmSoQbkAAsz_I": {
+  "event": "a-lot-of-tone-born-to-fight-saadpai-samkloe-seitansai",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Yellow onesie, gold chain necklace, colourful casual tees match Born to Fight refs (c412/c413 etc.)"
+ },
+ "kamii:HVz0Qe-a4AAapEt": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "kaori:HVz0lxRaIAAFnkm": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "kwankaw:HVz0rwhaIAEgxq-": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "love:HVz0f2qa0AE2z0c": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "queen:HVz0W9pboAAh-xS": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "tanoon:HVz0IJ2aEAA64eC": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "yu-chan:HVzz5KEa8AAw6uo": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Hair/accessories match RinRin refs: yu-chan white ribbons + grey heart sweater = c195/c254, tanoon beret+glasses+braids+white cami+floral skirt = c415; escalator mall interior fits Phenix Pratunam (Lot of Live). Same-day DOK! DOK! ref c414 shows the same outfit, so not >=0.8; DOK! DOK! itself used a different set (see 11-03 group / c470)."
+ },
+ "kamii:HV1cSOvbEAA5i_X": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "kaori:HV1couFaEAAhMin": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "kwankaw:HV1ctlfaMAE-diY": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "love:HV1a5U1aoAAgbKt": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "queen:HV1ZcbQasAA2SyN": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "tanoon:HV1a0_naYAAos-s": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "yu-chan:HV1ZmFHacAAE4LD": {
+  "event": "rinrin-birthday-stage-oct-2026",
+  "kind": "event",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Same shoot as 10-30 group (identical outfits, hair, escalator background); matches RinRin refs c195/c415. Later candidates (Ichiban 26 harlequin, REBORN pastel) do not match. Same-day DOK! DOK! ref c414 shares the outfit."
+ },
+ "kamii:HV1ekYBakAAqYqm": {
+  "event": "dok-dok-purikura-oct-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Pink backdrop = purikura photo session. Tanoon's grey dress with blue-white ruffle, side braid and glasses exactly match DOK! DOK! ref c470; members beside her in c470 wear the pink tweed (queen) and white dress (kaori) seen here. Not a generic promo."
+ },
+ "kaori:HV1fTrxbMAEq3Ho": {
+  "event": "dok-dok-purikura-oct-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Pink backdrop = purikura photo session. Tanoon's grey dress with blue-white ruffle, side braid and glasses exactly match DOK! DOK! ref c470; members beside her in c470 wear the pink tweed (queen) and white dress (kaori) seen here. Not a generic promo."
+ },
+ "kwankaw:HV1fJgubgAMUIg5": {
+  "event": "dok-dok-purikura-oct-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Pink backdrop = purikura photo session. Tanoon's grey dress with blue-white ruffle, side braid and glasses exactly match DOK! DOK! ref c470; members beside her in c470 wear the pink tweed (queen) and white dress (kaori) seen here. Not a generic promo."
+ },
+ "queen:HV1faIoagAA6oHi": {
+  "event": "dok-dok-purikura-oct-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Pink backdrop = purikura photo session. Tanoon's grey dress with blue-white ruffle, side braid and glasses exactly match DOK! DOK! ref c470; members beside her in c470 wear the pink tweed (queen) and white dress (kaori) seen here. Not a generic promo."
+ },
+ "tanoon:HV1fl4iaIAALjqa": {
+  "event": "dok-dok-purikura-oct-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Pink backdrop = purikura photo session. Tanoon's grey dress with blue-white ruffle, side braid and glasses exactly match DOK! DOK! ref c470; members beside her in c470 wear the pink tweed (queen) and white dress (kaori) seen here. Not a generic promo."
+ },
+ "ao:HWcmlfhaQAASVd6": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "kamii:HWcmtW5boAAyGlj": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "kaori:HWcmdQraMAAhdfc": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "love:HWcmgsGagAEheyA": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "queen:HWcmpnwbkAE7vul": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "tanoon:HWcm1-qbkAAGP07": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "yu-chan:HWcmyEEbwAAjNmv": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Halloween harlequin/queen-of-hearts costumes with clown face paint; yu-chan red-white hat/accessories match c080, tanoon glasses + black/white harlequin dress match c198/c363. No other candidate has this costume; white backstage room."
+ },
+ "ao:HWcvjITbcAAy1qA": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "kamii:HWcwSG-bkAAD8MN": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "kaori:HWcwIPJaQAEotAy": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "love:HWcuSBla8AArduu": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "queen:HWcu7YnaQAAAAiz": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "tanoon:HWcuMt4asAAbcUc": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "yu-chan:HWcuuMYbIAAWdpq": {
+  "event": "ichiban-idol-vol26-oct-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same shoot as 11-06 group (same costumes, face paint, hair accessories, white room); matches Ichiban IDOL Vol.26 refs c080/c196/c198, unique among candidates."
+ },
+ "ao:HW21cHXaYAAIl2W": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "kamii:HW21u_ebwAATThS": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "kaori:HW212KgbEAAnTfB": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "love:HW22GSwbsAARHHd": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "queen:HW217NybMAEsCtO": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "tanoon:HW22BDlaAAEPJ2j": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "yu-chan:HW22L8bbsAAJMwF": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.82,
+  "status": "approved",
+  "evidence": "Blue sailor uniform; only Sayounara has sailor among candidates"
+ },
+ "ao:HW26PZDbcAAQZ7R": {
+  "event": "seishin-kakumei-rakuen-nov-2026",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform = Seishin Kakumei RAKUEN costume; hair/accessories match that event's solos: kwankaw blue side ribbon = c209, queen purple flower clip + purple bow = c299, ao blonde + light-blue bow = c253. But it's a themed set (mannequins/clocks/books), not the venue, so possibly a concept shoot -> 0.7."
+ },
+ "kamii:HW25kHhbwAQqDZe": {
+  "event": "seishin-kakumei-rakuen-nov-2026",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform = Seishin Kakumei RAKUEN costume; hair/accessories match that event's solos: kwankaw blue side ribbon = c209, queen purple flower clip + purple bow = c299, ao blonde + light-blue bow = c253. But it's a themed set (mannequins/clocks/books), not the venue, so possibly a concept shoot -> 0.7."
+ },
+ "kaori:HW2520PbwAEe2L-": {
+  "event": "seishin-kakumei-rakuen-nov-2026",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform = Seishin Kakumei RAKUEN costume; hair/accessories match that event's solos: kwankaw blue side ribbon = c209, queen purple flower clip + purple bow = c299, ao blonde + light-blue bow = c253. But it's a themed set (mannequins/clocks/books), not the venue, so possibly a concept shoot -> 0.7."
+ },
+ "kwankaw:HW25aaLbwAQMp-V": {
+  "event": "seishin-kakumei-rakuen-nov-2026",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform = Seishin Kakumei RAKUEN costume; hair/accessories match that event's solos: kwankaw blue side ribbon = c209, queen purple flower clip + purple bow = c299, ao blonde + light-blue bow = c253. But it's a themed set (mannequins/clocks/books), not the venue, so possibly a concept shoot -> 0.7."
+ },
+ "love:HW25zJbbgAAgVUl": {
+  "event": "seishin-kakumei-rakuen-nov-2026",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform = Seishin Kakumei RAKUEN costume; hair/accessories match that event's solos: kwankaw blue side ribbon = c209, queen purple flower clip + purple bow = c299, ao blonde + light-blue bow = c253. But it's a themed set (mannequins/clocks/books), not the venue, so possibly a concept shoot -> 0.7."
+ },
+ "queen:HW26J1iawAAphZh": {
+  "event": "seishin-kakumei-rakuen-nov-2026",
+  "kind": "event",
+  "confidence": 0.7,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform = Seishin Kakumei RAKUEN costume; hair/accessories match that event's solos: kwankaw blue side ribbon = c209, queen purple flower clip + purple bow = c299, ao blonde + light-blue bow = c253. But it's a themed set (mannequins/clocks/books), not the venue, so possibly a concept shoot -> 0.7."
+ },
+ "ao:HXUKdZlaMAA_cqY": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "kamii:HXUKj0vboAE9ZQy": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "kaori:HXUJZGyb0AAjQF0": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "love:HXULF8xaEAAoU9i": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "queen:HXULDIsbUAEVxij": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "tanoon:HXULdE6agAA0nRg": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "yu-chan:HXULf4WacAAuE9o": {
+  "event": "sayounara-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Light-blue sailor uniform, only Sayounara among candidates; hair cue: tanoon buns+glasses as in Sayounara solo c205; whole group one greenery shoot"
+ },
+ "ao:HXUNhUYaoAEcst7": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "kamii:HXUMUnCbIAA3SFk": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "kaori:HXUMvFEb0AADGBt": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "love:HXUMr5jbIAALKPp": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "queen:HXUNL2Ma4AEF8UA": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "tanoon:HXUMQ0Ca0AAPPMt": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "yu-chan:HXUNJOubUAAjc7X": {
+  "event": null,
+  "kind": "promo",
+  "confidence": 0.75,
+  "status": "approved",
+  "evidence": "Themed studio set (plaster busts, clocks, books), no venue; beige pinafore with name tags - studio shoot, not an event"
+ },
+ "ao:HXds_MlbMAAhglA": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "kamii:HXdst-baMAEspJy": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "kaori:HXdtSo5bYAA3IkB": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "kwankaw:HXdtZg3awAAbFGc": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "love:HXdrqWIa4AAkgn0": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "queen:HXdtCxIaEAAgR2N": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "tanoon:HXdtKuabAAANiTi": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "yu-chan:HXdthr6a0AEpvkz": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Police costume = 11-14 (peach-you/icezu same day, same hair); details match peach-you solos (tanoon lace dress+red ribbon c365/c041, yu-chan cross necklace c240, kwankaw off-shoulder c217) but icezu has no solos; stairwell/car-park background not venue-specific"
+ },
+ "ao:HXe6ntmbkAAVgqg": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "kamii:HXe6R_sbAAAWlvf": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "kaori:HXe6gqtaYAARW3-": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "kwankaw:HXe6udSa0AIKtue": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "love:HXe6XgIa8AAFt8g": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "queen:HXe7JEVasAAoBLt": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "tanoon:HXe7OkbaQAAY8kw": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "yu-chan:HXe7AObbIAEnaEr": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Hair cue: tanoon hair down with flower vine (Castella solos c042/c219/c225 hair down) vs braids at Seishin (c009/c210/c264/c471); maruya is after post date"
+ },
+ "ao:HXe8oFfawAAzUfw": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "kamii:HXe9OCNaYAAN4Fw": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "kaori:HXe8QX_boAATVvO": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "kwankaw:HXe7q3PaYAAow8I": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "love:HXe9JUFa4AAnNRw": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "queen:HXe8w2TawAAsFRw": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "tanoon:HXe7vtiaEAAroza": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "yu-chan:HXe8MPxaQAATCzv": {
+  "event": "peach-you-comeback-stage-case-file-13-nov-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Same stairwell police shoot as 11-19 (identical accessories); peach-you vs icezu same day, cannot separate by hair; peach-you solos match details"
+ },
+ "ao:HXfA7-tacAAlWyQ": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "kamii:HXe_gsza8AAJMIS": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "kwankaw:HXfAiNJaQAEHusl": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "love:HXe-EDRbUAEgU6f": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "queen:HXfAKfUbsAERuDP": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "tanoon:HXfAGyBbQAAvn3H": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "yu-chan:HXe_uiAasAAGUDE": {
+  "event": "castella-love-post-office-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "Same night-mall shoot as 11-20 (identical hair accessories: tanoon flower vine, queen scrunchie, love green ribbon, kwankaw blue ribbons); tanoon hair down = Castella, not Seishin braids"
+ },
+ "ao:HX9SSuSbEAAoLND": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "kamii:HX9SNICaIAA40N5": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "kaori:HX9SBC8aMAAXD6c": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "kwankaw:HX9R3KcaYAAfU5Z": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "love:HX9RsQfa0AE0fTa": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "queen:HX9RHiaboAAsP4R": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "tanoon:HX9SF-faYAEMECZ": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "yu-chan:HX9RyJsaoAAP_Za": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Hair cue: Maruya solo c232 shows tanoon low twin-tails+glasses and ao white headband, same as photos; rooftop with high-rises fits Samyan Mitrtown"
+ },
+ "ao:HX9WJ8pbEAImK1V": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "kamii:HX9WVJKbYAAO5zV": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "kaori:HX9V5Bwa4AA8Ebx": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "kwankaw:HX9VgZ8a8AANpS_": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "love:HX9V90HacAAkBbp": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "queen:HX9V0CQbEAAH60U": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "tanoon:HX9WQJqbMAA9Vuu": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "yu-chan:HX9WDFUaQAA9Ly6": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pink set only at Hatobito; hair cue: tanoon twin braids (c040/c418), kwankaw pink-blue maid with twin-tails (c419), yu-chan bow headpiece (c134)"
+ },
+ "ao:HX-hM0jbAAAtg7t": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "kamii:HX-gPc4aMAEcrWw": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "kaori:HX-gyFMbcAAMW4u": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "kwankaw:HX-g1U7bMAA4xQ8": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "love:HX-htE_bUAAdbfG": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "queen:HX-hRSta8AAu9l2": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "tanoon:HX-f4UCbUAAIICt": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "yu-chan:HX-hp1ZbkAI1ZLF": {
+  "event": "a-lot-of-tone-maruya-47-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same rooftop shoot as 11-26 (ao white headband, kwankaw heart clip+blue ribbon, tanoon twin-tails); matches Maruya solo c232"
+ },
+ "ao:HX-i-MeacAAJ_LA": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "kamii:HX-kGp8acAAjdMT": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "kaori:HX-jkjPb0AAZ2R5": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "kwankaw:HX-i52FbsAA5Dhh": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "love:HX-jqh5bYAACJe2": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "queen:HX-kK7RaoAAPECT": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "tanoon:HX-ibB2agAEkhtK": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "yu-chan:HX-iUrVbIAAUnJ6": {
+  "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Same pink window/plant shoot as 11-27; tanoon twin braids, kwankaw maid twin-tails, yu-chan bow headpiece match Hatobito solos"
+ },
+ "ao:HYm9kh8aQAAxDCv": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "kamii:HYm9L6TakAE7_v5": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "kaori:HYm9QCjbMAAfZP4": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "love:HYm9cj9bIAEb1RV": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "queen:HYm9ZPbbQAAFHe1": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "tanoon:HYm9VYkaMAA444F": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "yu-chan:HYm9gQYa8AAkQBx": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ }
+}

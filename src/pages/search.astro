@@ -8,7 +8,7 @@ const site = await getSite();
 const index = [
   ...site.members.map((m) => ({
     t: 'member', title: `${m.name} (${m.nameTh})`, url: `/members/${m.slug}/`,
-    text: `${m.name} ${m.nameTh} @${m.x} ${Object.values(m.social).join(' ')}`, img: m.photos[0].src.replace('name=large', 'name=small'),
+    text: `${m.name} ${m.nameTh} @${m.x} ${Object.values(m.social).join(' ')}`, img: m.cover.replace('name=large', 'name=small'),
   })),
   ...site.members.flatMap((m) => m.photos.map((p) => ({
     t: 'photo', title: `${m.name} · ${p.date}`, url: p.post,

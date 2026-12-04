@@ -11,15 +11,19 @@ const others = site.members.filter((x) => x.slug !== m.slug);
 const social = Object.entries(m.social).filter(([, url]) => url);
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'Person',
-  name: m.name, alternateName: m.nameTh, image: m.photos[0].src,
+  name: m.name, alternateName: m.nameTh, image: m.cover,
   memberOf: { '@type': 'MusicGroup', name: 'VIINX' },
   sameAs: social.map(([, url]) => url),
 };
+const e_slug = (e) => e.url.split('/').pop();
+// first 12 event cards show straight away; the rest are hidden until "ดูงานทั้งหมด" (lighter first load)
+const EVENTS_FIRST = 12;
+const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title: f.title, uploader: f.uploader });
 ---
-<Base title={`${m.name} (${m.nameTh})`} description={`${m.name} ${m.nameTh} สมาชิกวง VIINX: รูปทางการ ช่องทางติดตาม X/IG/TikTok`} image={m.photos[0].src} jsonLd={jsonLd}>
+<Base title={`${m.name} (${m.nameTh})`} description={`${m.name} ${m.nameTh} สมาชิกวง VIINX: รูปทางการ ช่องทางติดตาม X/IG/TikTok`} image={m.cover} jsonLd={jsonLd}>
   <p><a href="/members/">← สมาชิกทั้งหมด</a></p>
   <div class="grid two" style="align-items:start">
-    <div class="photo"><img src={m.photos[0].src} alt={`${m.name} VIINX`} referrerpolicy="no-referrer" /></div>
+    <div class="photo"><img data-covers={JSON.stringify(m.covers)} src={m.cover} alt={`${m.name} VIINX`} fetchpriority="high" referrerpolicy="no-referrer" /></div>
     <div>
       <h1>{m.name} <span class="muted" style="font-size:.6em">{m.nameTh}</span></h1>
       <p class="muted">สมาชิกวง VIINX · A Lot Of Tone</p>
@@ -32,33 +36,74 @@ const jsonLd = {
   </div>
 
   <h2 style="margin-top:2rem">รูปตามงาน ({m.eventSets.length})</h2>
-  <p class="muted small">วงไม่ได้บอกชื่องานไว้ในโพสต์ ระบบจึงเดาจากวันที่ลงรูปเทียบกับตารางงานใน Idol Track (รูปมักลงหลังงานสุดสัปดาห์) งานที่ระบุจึงเป็น<strong>การคาดคะเน</strong></p>
-  <div class="grid events">
-    {m.eventSets.map((c) => (
-      <article class="evcard">
-        <a class="photo" href={c.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
-          <img src={c.photo.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${c.date}`} loading="lazy" referrerpolicy="no-referrer" />
-        </a>
+  <p class="muted small">วงไม่ได้บอกชื่องานไว้ในโพสต์ เราจับคู่รูปกับงานใน Idol Track จากชุด ทรงผม และสถานที่ เทียบกับ fancam ของแต่ละงาน แล้วตรวจทานด้วยคนอีกรอบ การ์ดที่ขึ้นว่า "ตรวจแล้ว" คือยืนยันแล้ว</p>
+  <div class="grid events" id="event-grid">
+    {m.eventSets.map((c, idx) => (
+      <article class={idx >= EVENTS_FIRST ? 'evcard is-extra' : 'evcard'}>
+        {c.split ? (
+          <div class="photo split">
+            {c.split.map((h) => (
+              <a href={h.post} rel="noopener" title={`${h.event} — เปิดโพสต์ต้นทางบน X`}>
+                <img src={h.photo.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${h.event}`} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                <span>{h.event}</span>
+              </a>
+            ))}
+          </div>
+        ) : (
+          <a class="photo" href={c.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
+            <img src={c.photo.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${c.date}`} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+          </a>
+        )}
         <div class="evbody">
           {c.label ? <p class="evname">{c.label}</p> : c.events.map((e) => (
             <p class="evname"><a href={e.url} rel="noopener">{e.name}</a><span class="muted small"> · {e.date}</span></p>
           ))}
-          {!c.label && <p class="muted small">คาดว่าเป็นงานนี้ · ลงรูป {c.postDate}{c.more > 0 && ` · มีอีก ${c.more} รูปในรอบนี้`}</p>}
+          {!c.label && <p class="muted small">{c.confirmed ? 'ตรวจแล้ว' : 'คาดว่าเป็นงานนี้'} · ลงรูป {c.postDate}{c.more > 0 && ` · มีอีก ${c.more} รูปในรอบนี้`}</p>}
           <p class="evlinks">
             <a class="chip" href={c.post} rel="noopener">โพสต์ต้นทาง X</a>
-            {c.fancam && <a class="chip" href={c.fancam} rel="noopener">ค้นหา fancam</a>}
           </p>
+          {(c.events.length > 1 ? c.events : [null]).map((ev) => {
+            const fs = (c.fancams ?? []).filter((f) => !ev || e_slug(ev) === f.event);
+            return (
+              <div class="evclips">
+                {ev && fs.length > 0 && <p class="muted small evsub">{ev.name}</p>}
+                {[['fancam', fs.filter((f) => f.kind !== 'group')], ['คลิปทั้งวง', fs.filter((f) => f.kind === 'group')]].map(([label, list]) => list.length > 0 && (
+                  <div class="evlinks fancams">
+                    <span class="muted small">{label}</span>
+                    {list.slice(0, 4).map((f, i) => (
+                      <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
+                        {f.platform === 'tiktok' ? 'TikTok' : f.url.includes('/shorts/') ? 'Shorts' : 'YT'} {i + 1}
+                      </a>
+                    ))}
+                    {list.length > 4 && (
+                      <details class="more-clips">
+                        <summary class="chip">+{list.length - 4}</summary>
+                        {list.slice(4).map((f, i) => (
+                          <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
+                            {f.platform === 'tiktok' ? 'TikTok' : f.url.includes('/shorts/') ? 'Shorts' : 'YT'} {i + 5}
+                          </a>
+                        ))}
+                      </details>
+                    )}
+                  </div>
+                ))}
+              </div>
+            );
+          })}
         </div>
       </article>
     ))}
   </div>
+  {m.eventSets.length > EVENTS_FIRST && (
+    <p style="text-align:center;margin-top:1rem"><button type="button" class="chip" id="show-all-events">ดูงานทั้งหมด ({m.eventSets.length})</button></p>
+  )}
 
   <details style="margin-top:2rem">
   <summary><h2 style="display:inline">รูปทั้งหมด ({m.photos.length})</h2></summary>
   <div class="grid photos">
     {m.photos.map((p) => (
       <a class="photo" href={p.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
-        <img src={p.src.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${p.date}`} loading="lazy" referrerpolicy="no-referrer" />
+        <img src={p.src.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${p.date}`} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
         <span>{p.date}</span>
       </a>
     ))}
@@ -68,4 +113,97 @@ const jsonLd = {
 
   <h2 style="margin-top:2rem">สมาชิกคนอื่น</h2>
   <ul class="chips">{others.map((o) => <li><a class="chip" href={`/members/${o.slug}/`}>{o.name}</a></li>)}</ul>
+
+  <!-- clip popup: the iframe is created only when a chip is clicked, and removed when the dialog closes -->
+  <dialog id="clip-dialog" class="clip-dialog" aria-labelledby="clip-title">
+    <div class="clip-head">
+      <h3 id="clip-title"></h3>
+      <button type="button" class="chip" data-close>ปิด ✕</button>
+    </div>
+    <p class="small muted" id="clip-uploader"></p>
+    <div class="clip-box" id="clip-box"></div>
+    <p class="small"><a id="clip-open" rel="noopener" target="_blank">เปิดบนเว็บต้นทาง</a></p>
+  </dialog>
+
+  <script is:inline>
+    // show the rest of the event cards on demand
+    (() => {
+      const grid = document.getElementById('event-grid');
+      const btn = document.getElementById('show-all-events');
+      if (!grid || !btn) return;
+      btn.addEventListener('click', () => { grid.classList.add('show-all'); btn.remove(); });
+    })();
+
+    // clip popup
+    (() => {
+      const dlg = document.getElementById('clip-dialog');
+      if (!dlg) return;
+      const box = document.getElementById('clip-box');
+      const title = document.getElementById('clip-title');
+      const who = document.getElementById('clip-uploader');
+      const open = document.getElementById('clip-open');
+
+      // returns { src, vertical, label } or null when the link format is not recognised
+      const embed = (c) => {
+        let u;
+        try { u = new URL(c.url); } catch { return null; }
+        const host = u.hostname.replace(/^www\./, '');
+        if (c.platform === 'tiktok' || host.endsWith('tiktok.com')) {
+          const id = u.pathname.match(/\/video\/(\d+)/)?.[1];
+          return id ? { src: `https://www.tiktok.com/embed/v2/${id}`, vertical: true, label: 'เปิดบน TikTok' } : null;
+        }
+        let id = null;
+        if (host === 'youtu.be') id = u.pathname.slice(1).split('/')[0];
+        else id = u.searchParams.get('v') || u.pathname.match(/\/(?:shorts|embed)\/([\w-]+)/)?.[1];
+        if (!id) return null;
+        return {
+          src: `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`,
+          vertical: u.pathname.includes('/shorts/'),
+          label: 'เปิดบน YouTube',
+        };
+      };
+
+      document.querySelectorAll('a.clip-chip').forEach((a) => a.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1) return; // new-tab clicks keep the link
+        let c;
+        try { c = JSON.parse(a.dataset.clip); } catch { return; }
+        const em = embed(c);
+        if (!em) return; // unknown format: open the link normally
+        e.preventDefault();
+        title.textContent = c.title || 'คลิป';
+        who.textContent = `ถ่ายโดย ${c.uploader || 'ไม่ระบุ'}`;
+        open.href = c.url;
+        open.textContent = em.label;
+        box.className = em.vertical ? 'clip-box vertical' : 'clip-box';
+        const f = document.createElement('iframe');
+        f.src = em.src;
+        f.title = c.title || 'คลิป';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        box.replaceChildren(f);
+        dlg.showModal();
+      }));
+
+      // closing (button, Esc, or a click on the backdrop) removes the iframe so playback stops
+      dlg.addEventListener('close', () => box.replaceChildren());
+      dlg.addEventListener('click', (e) => {
+        if (e.target.closest('[data-close]')) { dlg.close(); return; }
+        const r = dlg.getBoundingClientRect();
+        const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        if (outside) dlg.close();
+      });
+    })();
+
+    // touch (no hover): first tap expands a half, second tap on the same half follows the link
+    (() => {
+      if (!window.matchMedia('(hover: none)').matches) return;
+      document.querySelectorAll('.photo.split a').forEach((a) => a.addEventListener('click', (e) => {
+        if (a.classList.contains('active')) return;
+        e.preventDefault();
+        a.parentElement.querySelectorAll('a.active').forEach((x) => x.classList.remove('active'));
+        a.classList.add('active');
+      }));
+    })();
+  </script>
 </Base>

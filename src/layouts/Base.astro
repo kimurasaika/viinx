@@ -23,8 +23,11 @@ const nav = [
   ['/songs/', 'เพลง'],
   ['/x/', 'X'],
   ['/search/', 'ค้นหา'],
+  ['/credits/', 'เครดิต'],
 ];
 const path = Astro.url.pathname;
+// build time, shown in the footer as "ข้อมูลอัปเดตล่าสุด"
+const updatedAt = new Date().toLocaleDateString('th-TH-u-ca-gregory', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Bangkok' });
 ---
 <!doctype html>
 <html lang="th">
@@ -66,6 +69,56 @@ const path = Astro.url.pathname;
         <a href="https://x.com/VIINX_Thailand" rel="noopener">X</a> และ
         <a href="https://www.youtube.com/@VIINX.Thailand" rel="noopener">YouTube</a> ทางการ ทุกรูปลิงก์กลับไปยังโพสต์ต้นทาง
       </p>
+      <p>
+        <a href="https://www.facebook.com/viinxthailand" rel="noopener">Facebook</a> ·
+        <a href="/credits/">เครดิตผู้ถ่ายรูปและคลิป</a>
+      </p>
+      <p>ข้อมูลอัปเดตล่าสุด {updatedAt}</p>
     </footer>
+    <script is:inline>
+      // broken photo (deleted X post / failed hotlink): hide the img, show a placeholder on its parent.
+      // capture phase catches error events from every img; the DOMContentLoaded sweep catches ones that failed before this ran
+      (() => {
+        const mark = (img) => {
+          img.style.display = 'none';
+          img.parentElement?.classList.add('img-missing');
+        };
+        const unmark = (img) => {
+          img.style.display = '';
+          img.parentElement?.classList.remove('img-missing');
+        };
+        document.addEventListener('error', (e) => {
+          if (e.target instanceof HTMLImageElement) mark(e.target);
+        }, true);
+        document.addEventListener('load', (e) => {
+          if (e.target instanceof HTMLImageElement && e.target.naturalWidth > 0) unmark(e.target);
+        }, true);
+        document.addEventListener('DOMContentLoaded', () => {
+          document.querySelectorAll('img').forEach((img) => {
+            if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) mark(img);
+          });
+        });
+      })();
+    </script>
+    <script is:inline>
+      // member covers: one shoot (set) picked at random per visit, the same set on every page of the visit
+      (() => {
+        const imgs = document.querySelectorAll('img[data-covers]');
+        if (!imgs.length) return;
+        const n = JSON.parse(imgs[0].dataset.covers).length;
+        let i = +sessionStorage.getItem('viinx-cover-set');
+        if (!(sessionStorage.getItem('viinx-cover-set') !== null && i < n)) {
+          i = Math.floor(Math.random() * n);
+          sessionStorage.setItem('viinx-cover-set', i);
+        }
+        const show = () => imgs.forEach((img) => { const u = JSON.parse(img.dataset.covers)[i]; if (u) img.src = u; });
+        show();
+        document.getElementById('cover-shuffle')?.addEventListener('click', () => {
+          i = (i + 1 + Math.floor(Math.random() * (n - 1))) % n;  // always a different set
+          sessionStorage.setItem('viinx-cover-set', i);
+          show();
+        });
+      })();
+    </script>
   </body>
 </html>

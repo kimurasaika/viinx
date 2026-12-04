@@ -24,3 +24,6 @@ pnpm-debug.log*
 .idea/
 
 .vercel
+
+# fancam pipeline work files (local only, images not stored in repo)
+_research/fancam_work/

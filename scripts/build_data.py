@@ -143,12 +143,6 @@ def _clusters(events):
 CLUSTERS = _clusters(EVENTS)
 
 
-def _fancam_url(member_name, ev_names):
-    import urllib.parse
-    q = f"VIINX {member_name} {ev_names[0]} fancam"
-    return "https://www.youtube.com/results?search_query=" + urllib.parse.quote(q)
-
-
 def event_sets(name, photos):
     """photos: [(media, status, date)] newest first -> list of event cards, newest first."""
     buckets = {}  # cluster index -> [photo]
@@ -169,7 +163,7 @@ def event_sets(name, photos):
         if idx is None:
             cards.append({"date": posts[0][2], "events": [], "label": "เปิดตัวสมาชิก (#MemberIntroduce)",
                           "photo": P.format(posts[0][0]), "post": S.format(posts[0][1]),
-                          "postDate": posts[0][2], "more": len(posts) - 1, "fancam": None})
+                          "postDate": posts[0][2], "more": len(posts) - 1, "fancams": []})
             continue
         c = CLUSTERS[idx]
         groups = [[d] for d in c["days"]] if len(posts) == len(c["days"]) else [c["days"]]
@@ -181,9 +175,79 @@ def event_sets(name, photos):
                 "date": days[0], "events": [{"name": e["name"], "date": e["date"], "venue": e["venue"],
                                               "url": IT_EVENT.format(e["slug"])} for e in evs],
                 "label": None, "photo": P.format(gp[0][0]), "post": S.format(gp[0][1]),
-                "postDate": gp[0][2], "more": len(gp) - 1, "fancam": _fancam_url(name, names),
+                "postDate": gp[0][2], "more": len(gp) - 1, "fancams": [],
+                "allPhotos": [{"photo": P.format(m), "post": S.format(s), "date": d} for m, s, d in gp],
             })
     cards.sort(key=lambda c: c["date"], reverse=True)
+    return cards
+
+
+PHOTO_EVENTS_FILE = RES / "photo_events.json"
+PHOTO_EVENTS = json.loads(PHOTO_EVENTS_FILE.read_text(encoding="utf-8")) if PHOTO_EVENTS_FILE.exists() else {}
+EV_BY_SLUG = {e["slug"]: e for e in EVENTS}
+SHOOTS_FILE = RES / "fancam_work" / "photos" / "shoots.json"
+SHOOTS = json.loads(SHOOTS_FILE.read_text(encoding="utf-8")) if SHOOTS_FILE.exists() else {}
+
+
+def photo_event_sets(slug, photos):
+    """Cards from the visual photo->event matching (scripts/photo_finalize.py). None if not available."""
+    if not PHOTO_EVENTS:
+        return None
+    groups = {}
+    for m, s, d in sorted(photos, key=lambda x: (x[2], x[1])):
+        r = PHOTO_EVENTS.get(f"{slug}:{m}") or {"event": None, "kind": "unknown", "status": None}
+        if r["kind"] == "event" and r["event"] in EV_BY_SLUG:
+            key = r["event"]
+        elif r["kind"] == "promo":
+            key = "_promo"
+        else:
+            key = "_unknown"
+        groups.setdefault(key, []).append((m, s, d, r["status"]))
+    cards = []
+    for key, ps in groups.items():
+        posts, seen = [], set()
+        for m, s, d, st in ps:
+            if s not in seen:
+                seen.add(s)
+                posts.append((m, s, d, st))
+        base = {"photo": P.format(posts[0][0]), "post": S.format(posts[0][1]), "postDate": posts[0][2],
+                "more": len(posts) - 1, "fancams": [],
+                "allPhotos": [{"photo": P.format(m), "post": S.format(s), "date": d} for m, s, d, _ in posts]}
+        if key.startswith("_"):
+            label = "รูปโปรโมต / รูปเปิดตัว" if key == "_promo" else "ยังระบุงานไม่ได้"
+            cards.append({**base, "date": posts[0][2], "events": [], "label": label, "confirmed": False})
+        else:
+            e = EV_BY_SLUG[key]
+            # photos from 2+ different shoots (photos/shoots.json, grouped by Opus) -> split halves
+            shoots = SHOOTS.get(key) or []
+            by_shoot = {}
+            for m, s, d, _ in posts:
+                idx = next((i for i, sh in enumerate(shoots) if d in sh["post_dates"]), 0)
+                by_shoot.setdefault(idx, (m, s))
+            if len(by_shoot) >= 2:
+                base["split"] = [{"photo": P.format(m), "post": S.format(s), "event": shoots[i]["label"] or e["name"]}
+                                 for i, (m, s) in sorted(by_shoot.items())][:3]
+            cards.append({**base, "date": e["date"], "label": None,
+                          "confirmed": all(st == "approved" for *_, st in posts),
+                          "events": [{"name": e["name"], "date": e["date"], "venue": e["venue"], "url": IT_EVENT.format(key)}]})
+    # events held on the same day -> one combined card (split photo, clips grouped per event)
+    by_date = {}
+    for c in cards:
+        if c["events"]:
+            by_date.setdefault(c["date"], []).append(c)
+    for date, same in by_date.items():
+        if len(same) < 2:
+            continue
+        same.sort(key=lambda c: c["events"][0]["name"])
+        merged = {
+            "date": date, "label": None, "events": [e for c in same for e in c["events"]],
+            "split": [{"photo": c["photo"], "post": c["post"], "event": c["events"][0]["name"]} for c in same],
+            "photo": same[0]["photo"], "post": same[0]["post"], "postDate": min(c["postDate"] for c in same),
+            "more": sum(c["more"] + 1 for c in same) - 1, "fancams": [], "confirmed": all(c["confirmed"] for c in same),
+            "allPhotos": [p for c in same for p in c["allPhotos"]],
+        }
+        cards = [c for c in cards if c not in same] + [merged]
+    cards.sort(key=lambda c: c["date"], reverse=True)  # newest first, promo cards included by post date
     return cards
 
 
@@ -191,10 +255,49 @@ members = [
     {
         "slug": slug, "name": name, "nameTh": th, "x": handle, "idoltrackId": itid,
         "photos": [{"src": P.format(m), "post": S.format(s), "date": d} for m, s, d in PHOTOS[slug]],
-        "eventSets": event_sets(name, PHOTOS[slug]),
+        "eventSets": photo_event_sets(slug, PHOTOS[slug]) or event_sets(name, PHOTOS[slug]),
     }
     for slug, name, th, handle, itid in MEMBERS
 ]
+# cover photos: Master-picked shoots where all members wear the same outfit. The site picks ONE set at random per
+# visit (same set on every page; see Base.astro). (event slug substring or "promo", only this post date or None)
+COVER_SETS = [("reminice", None), ("rina-izuta", None), ("la-famiglia", "2026-08-10"), ("promo", None),
+              ("vtamn", None), ("born-to-fight", None)]
+if PHOTO_EVENTS:
+    sets = []
+    for key, only_date in COVER_SETS:
+        got = {}
+        for mem in members:
+            for m, sid, d in sorted(PHOTOS[mem["slug"]], key=lambda x: x[2]):
+                r = PHOTO_EVENTS.get(f'{mem["slug"]}:{m}') or {}
+                hit = r.get("kind") == "promo" if key == "promo" else key in (r.get("event") or "")
+                if hit and (only_date is None or d == only_date):
+                    got[mem["slug"]] = P.format(m)
+                    break
+        if len(got) == len(members):
+            sets.append(got)
+        else:
+            print("cover set incomplete, skipped:", key, len(got))
+    for mem in members:
+        mem["covers"] = [st[mem["slug"]] for st in sets]
+        if sets:
+            mem["cover"] = sets[0][mem["slug"]]
+for mem in members:
+    mem.setdefault("cover", mem["photos"][0]["src"])
+
+# fancam clips matched by the fancam pipeline (scripts/fancam_*.py) -> attach per card.
+# Group clips go to every member; cards with no clip show no fancam button.
+FANCAMS = RES / "fancams.json"
+if FANCAMS.exists():
+    clips = [c for c in json.loads(FANCAMS.read_text(encoding="utf-8"))["clips"] if c.get("status") != "rejected"]
+    for mem in members:
+        for card in mem["eventSets"]:
+            slugs = {e["url"].rsplit("/", 1)[1] for e in card["events"]}
+            card["fancams"] = [
+                {k: c.get(k) for k in ("url", "platform", "title", "uploader", "event", "kind", "status")}
+                for c in clips
+                if c["event"] in slugs and (c["kind"] == "group" or mem["slug"] in c["members"])
+            ]
 (OUT / "members.json").write_text(json.dumps(members, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
