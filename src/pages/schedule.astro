@@ -40,7 +40,7 @@ const jsonLd = {
   </p>
   <Schedule programs={site.programs} />
   <h2 style="margin-top:2.5rem">งานที่ผ่านมา ({past.length} งาน)</h2>
-  <p class="muted small">ทุกงานที่วงไปขึ้นเวทีตั้งแต่สมาชิกชุดปัจจุบันเริ่มต้น เรียงจากล่าสุด</p>
+  <p class="muted small">ทุกงานที่วงไปขึ้นเวทีตั้งแต่เมมเบอร์ชุดปัจจุบันเริ่มต้น เรียงจากล่าสุด</p>
   {Object.entries(byMonth).map(([month, list], i) => (
     <details class="past-month" open={i < 2}>
       <summary><strong>{month}</strong> <span class="muted small">· {list.length} งาน</span></summary>

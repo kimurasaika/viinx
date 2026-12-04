@@ -22,12 +22,12 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
 ---
 <Base title={`${m.name} (${m.nameTh})`} description={`${m.name} ${m.nameTh} สมาชิกวง VIINX: รูปทางการ ช่องทางติดตาม X/IG/TikTok`} image={m.cover} jsonLd={jsonLd}>
   <div data-member={m.slug}>
-  <p><a href="/members/">← สมาชิกทั้งหมด</a></p>
+  <p><a href="/members/">← เมมเบอร์ทั้งหมด</a></p>
   <div class="grid two member-hero" style="align-items:start">
     <div class="photo"><img data-covers={JSON.stringify(m.covers)} src={m.cover} alt={`${m.name} VIINX`} fetchpriority="high" referrerpolicy="no-referrer" /></div>
     <div>
       <h1>{m.name} <span class="muted" style="font-size:.6em">{m.nameTh}</span></h1>
-      <p class="muted">สมาชิกวง VIINX · A Lot Of Tone</p>
+      <p class="muted">เมมเบอร์วง VIINX · A Lot Of Tone</p>
       <ul class="chips">
         {social.map(([k, url]) => <li><a class="chip" href={url} rel="noopener">{SOCIAL_LABELS[k] || k}</a></li>)}
       </ul>
@@ -112,7 +112,7 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
   </details>
   <p class="muted small">รูปจาก <a href={`https://x.com/VIINX_Thailand`}>@VIINX_Thailand</a> กดรูปเพื่อเปิดโพสต์ต้นทาง</p>
 
-  <h2 style="margin-top:2rem">สมาชิกคนอื่น</h2>
+  <h2 style="margin-top:2rem">เมมเบอร์คนอื่น</h2>
   <ul class="chips">{others.map((o) => <li><a class="chip" href={`/members/${o.slug}/`}>{o.name}</a></li>)}</ul>
 
   <!-- clip popup: the iframe is created only when a chip is clicked, and removed when the dialog closes -->

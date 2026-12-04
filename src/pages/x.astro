@@ -15,12 +15,12 @@ const latest = members
     <a class="btn ghost" href="https://x.com/search?q=%23VIINX&f=live" rel="noopener">#VIINX ล่าสุด</a>
   </p>
 
-  <h2>บัญชีสมาชิก</h2>
+  <h2>บัญชีเมมเบอร์</h2>
   <ul class="chips">
     {members.map((m) => <li><a class="chip" href={`https://x.com/${m.x}`} rel="noopener">{m.name} @{m.x}</a></li>)}
   </ul>
 
-  <h2 style="margin-top:1.5rem">โพสต์ล่าสุดของสมาชิก</h2>
+  <h2 style="margin-top:1.5rem">โพสต์ล่าสุดของเมมเบอร์</h2>
   <p class="muted small">กดรูปเพื่อเปิดโพสต์บน X</p>
   <div class="grid photos">
     {latest.map((p) => (

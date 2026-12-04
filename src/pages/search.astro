@@ -24,10 +24,10 @@ const index = [
 ---
 <Base title="ค้นหา" description="ค้นหารูปสมาชิก เนื้อเพลง ตารางงาน และข้อมูล VIINX">
   <h1>ค้นหา</h1>
-  <input type="search" id="q" placeholder="พิมพ์ชื่อสมาชิก, ท่อนเพลง, ชื่องาน, สถานที่, วันที่ (เช่น 2026-12)…" autofocus aria-label="ค้นหา" />
+  <input type="search" id="q" placeholder="พิมพ์ชื่อเมมเบอร์, ท่อนเพลง, ชื่องาน, สถานที่, วันที่ (เช่น 2026-12)…" autofocus aria-label="ค้นหา" />
   <div class="chips" role="group" aria-label="ตัวกรอง" style="margin:.8rem 0 1.2rem">
     <button class="chip" data-f="all" aria-pressed="true">ทั้งหมด</button>
-    <button class="chip" data-f="member" aria-pressed="false">สมาชิก</button>
+    <button class="chip" data-f="member" aria-pressed="false">เมมเบอร์</button>
     <button class="chip" data-f="photo" aria-pressed="false">รูป</button>
     <button class="chip" data-f="song" aria-pressed="false">เพลง/เนื้อเพลง</button>
     <button class="chip" data-f="event" aria-pressed="false">ตารางงาน</button>
@@ -43,7 +43,7 @@ const index = [
     const photosEl = document.getElementById('photos');
     const resultsEl = document.getElementById('results');
     const countEl = document.getElementById('count');
-    const LABEL = { member: 'สมาชิก', song: 'เพลง', event: 'ตารางงาน', photo: 'รูป' };
+    const LABEL = { member: 'เมมเบอร์', song: 'เพลง', event: 'ตารางงาน', photo: 'รูป' };
     let filter = 'all';
 
     const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

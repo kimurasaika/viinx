@@ -14,12 +14,12 @@ const {
   image,
   jsonLd,
 } = Astro.props;
-const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME}: สมาชิก เนื้อเพลง ตารางงาน VIINX`;
+const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME}: เมมเบอร์ เนื้อเพลง ตารางงาน VIINX`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const nav = [
   ['/', 'หน้าแรก'],
   ['/schedule/', 'ตารางงาน'],
-  ['/members/', 'สมาชิก'],
+  ['/members/', 'เมมเบอร์'],
   ['/songs/', 'เพลง'],
   ['/x/', 'X'],
   ['/search/', 'ค้นหา'],
