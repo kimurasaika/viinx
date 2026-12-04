@@ -217,3 +217,21 @@ main h2::before { content: '✦ '; color: var(--accent); font-size: .8em; }
 .hero-group { display: block; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 3px solid #fff; margin-bottom: 1.2rem; }
 .hero-group img { width: 100%; aspect-ratio: 1200 / 560; object-fit: cover; object-position: center 35%; background: var(--bg-2); }
 @media (max-width: 560px) { .hero-group img { aspect-ratio: 4 / 3; } }
+
+/* home: group photo slider (scroll-snap + smooth scroll, swipe on phones) */
+.hero-slider { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 3px solid #fff; margin-bottom: 1.2rem; background: var(--bg-2); }
+.hs-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+.hs-track::-webkit-scrollbar { display: none; }
+.hs-slide { flex: 0 0 100%; scroll-snap-align: center; }
+.hs-slide img { width: 100%; aspect-ratio: 1200 / 560; object-fit: cover; object-position: center 35%; transition: transform .6s ease; }
+.hs-slide:hover img { transform: scale(1.02); }
+.hs-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(255, 255, 255, .85); color: var(--accent-ink); font-size: 1.7rem; line-height: 1; box-shadow: var(--shadow); opacity: 0; transition: opacity .25s, transform .25s; }
+.hs-btn.prev { left: .7rem; } .hs-btn.next { right: .7rem; }
+.hero-slider:hover .hs-btn, .hs-btn:focus-visible { opacity: 1; }
+.hs-btn:hover { transform: translateY(-50%) scale(1.08); }
+.hs-dots { position: absolute; left: 0; right: 0; bottom: .6rem; display: flex; justify-content: center; gap: .45rem; }
+.hs-dots button { width: .55rem; height: .55rem; border-radius: 999px; border: 0; padding: 0; cursor: pointer; background: rgba(255, 255, 255, .7); transition: width .3s ease, background .3s; }
+.hs-dots button.on { width: 1.6rem; background: var(--accent); }
+@media (hover: none) { .hs-btn { opacity: .9; width: 2.2rem; height: 2.2rem; font-size: 1.4rem; } }
+@media (max-width: 560px) { .hs-slide img { aspect-ratio: 4 / 3; } }

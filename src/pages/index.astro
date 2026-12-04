@@ -21,12 +21,37 @@ const GROUP = [
 ].map(([m, s]) => ({ src: `https://pbs.twimg.com/media/${m}?format=jpg&name=large`, post: `https://x.com/VIINX_Thailand/status/${s}` }));
 ---
 <Base jsonLd={jsonLd} image={GROUP[0].src}>
-  <a class="hero-group" id="hero-group" href={GROUP[0].post} rel="noopener" title="รูปรวม VIINX · เปิดโพสต์ต้นทางบน X" data-groups={JSON.stringify(GROUP)}>
-    <img src={GROUP[0].src} alt="VIINX ทั้ง 8 คน" fetchpriority="high" referrerpolicy="no-referrer" />
-  </a>
+  <div class="hero-slider" id="hero-slider" aria-roledescription="carousel" aria-label="รูปรวม VIINX">
+    <div class="hs-track">
+      {GROUP.map((g, i) => (
+        <a class="hs-slide" href={g.post} rel="noopener" title="รูปรวม VIINX · เปิดโพสต์ต้นทางบน X">
+          <img src={g.src} alt={`VIINX ทั้ง 8 คน รูปที่ ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} referrerpolicy="no-referrer" />
+        </a>
+      ))}
+    </div>
+    <button class="hs-btn prev" type="button" aria-label="รูปก่อนหน้า">‹</button>
+    <button class="hs-btn next" type="button" aria-label="รูปถัดไป">›</button>
+    <div class="hs-dots">{GROUP.map((_, i) => <button type="button" aria-label={`ไปรูปที่ ${i + 1}`} data-i={i}></button>)}</div>
+  </div>
   <script is:inline>
-    (() => { const a = document.getElementById('hero-group'); const g = JSON.parse(a.dataset.groups);
-      const x = g[Math.floor(Math.random() * g.length)]; a.querySelector('img').src = x.src; a.href = x.post; })();
+    (() => {
+      const root = document.getElementById('hero-slider'), track = root.querySelector('.hs-track');
+      const slides = [...track.children], dots = [...root.querySelectorAll('.hs-dots button')];
+      const n = slides.length; let i = 0, timer;
+      const go = (k, smooth = true) => { i = (k + n) % n; track.scrollTo({ left: i * track.clientWidth, behavior: smooth ? 'smooth' : 'auto' }); };
+      const mark = () => { i = Math.round(track.scrollLeft / track.clientWidth); dots.forEach((d, k) => d.classList.toggle('on', k === i)); };
+      track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+      root.querySelector('.prev').onclick = () => { go(i - 1); restart(); };
+      root.querySelector('.next').onclick = () => { go(i + 1); restart(); };
+      dots.forEach((d) => (d.onclick = () => { go(+d.dataset.i); restart(); }));
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const restart = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => go(i + 1), 5000); };
+      root.addEventListener('mouseenter', () => clearInterval(timer));
+      root.addEventListener('mouseleave', restart);
+      root.addEventListener('touchstart', () => clearInterval(timer), { passive: true });
+      root.addEventListener('touchend', restart, { passive: true });
+      go(Math.floor(Math.random() * n), false); mark(); restart();
+    })();
   </script>
   <section>
     <h1>VIINX <span class="muted" style="font-size:.55em">ヴィンス · วิ้งซ์</span></h1>
