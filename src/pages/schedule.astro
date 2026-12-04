@@ -3,6 +3,19 @@ import Base from '../layouts/Base.astro';
 import Schedule from '../components/Schedule.astro';
 import { getSite, ICS_FEED } from '../lib/data.js';
 const site = await getSite();
+import pastRaw from '../../_research/viinx_events.json';
+import fancamData from '../../_research/fancams.json';
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Bangkok' });
+const clipCount = {};
+for (const c of fancamData.clips) if (c.status !== 'rejected') clipCount[c.event] = (clipCount[c.event] || 0) + 1;
+const fmt = (d) => new Date(d + 'T12:00:00+07:00').toLocaleDateString('th-TH-u-ca-gregory', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: 'numeric', weekday: 'short' });
+const hm = (t) => t.slice(11, 16);
+const past = pastRaw.filter((e) => e.date < today).sort((a, b) => b.date.localeCompare(a.date));
+const byMonth = {};
+for (const e of past) {
+  const k = new Date(e.date + 'T12:00:00+07:00').toLocaleDateString('th-TH-u-ca-gregory', { month: 'long', year: 'numeric' });
+  (byMonth[k] ||= []).push(e);
+}
 const updated = new Date(site.fetchedAt).toLocaleString('th-TH-u-ca-gregory', { timeZone: 'Asia/Bangkok', dateStyle: 'medium', timeStyle: 'short' });
 const events = [...new Map(site.programs.map((p) => [p.event_slug, p])).values()];
 const jsonLd = {
@@ -26,5 +39,27 @@ const jsonLd = {
     <a class="btn ghost" href={`https://calendar.google.com/calendar/r?cid=${encodeURIComponent(ICS_FEED.replace('https://', 'webcal://'))}`} rel="noopener">Google Calendar</a>
   </p>
   <Schedule programs={site.programs} />
+  <h2 style="margin-top:2.5rem">งานที่ผ่านมา ({past.length} งาน)</h2>
+  <p class="muted small">ทุกงานที่วงไปขึ้นเวทีตั้งแต่สมาชิกชุดปัจจุบันเริ่มต้น เรียงจากล่าสุด</p>
+  {Object.entries(byMonth).map(([month, list], i) => (
+    <details class="past-month" open={i < 2}>
+      <summary><strong>{month}</strong> <span class="muted small">· {list.length} งาน</span></summary>
+      <ul class="past-list">
+        {list.map((e) => {
+          const stage = e.programs.find((p) => p.type === 'Stage');
+          return (
+            <li>
+              <span class="past-date muted small">{fmt(e.date)}</span>
+              <span class="past-main">
+                <a href={`https://idoltrack.thaicyberpoint.com/event/${e.slug}`} rel="noopener">{e.name}</a>
+                <span class="muted small"> · {e.venue}{stage && ` · ขึ้นเวที ${hm(stage.start)}-${hm(stage.end)}`}</span>
+              </span>
+              {clipCount[e.slug] > 0 && <span class="chip small">🎥 {clipCount[e.slug]} คลิป</span>}
+            </li>
+          );
+        })}
+      </ul>
+    </details>
+  ))}
   <p class="muted small">ข้อมูลจาก <a href="https://idoltrack.thaicyberpoint.com/artist/1096">Idol Track</a> ควรเช็กประกาศทางการบน <a href="https://x.com/VIINX_Thailand">X ของวง</a> อีกครั้งก่อนเดินทาง</p>
 </Base>
