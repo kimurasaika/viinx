@@ -50,7 +50,7 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
             ))}
           </div>
         ) : (
-          <a class="photo" href={c.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X">
+          <a class="photo" href={c.post} rel="noopener" title="เปิดโพสต์ต้นทางบน X" data-alts={(c.allPhotos?.length ?? 0) > 1 ? JSON.stringify(c.allPhotos.map((x) => [x.photo.replace('name=large', 'name=small'), x.post])) : undefined}>
             <img src={c.photo.replace('name=large', 'name=small')} alt={`${m.name} VIINX ${c.date}`} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
           </a>
         )}
@@ -58,9 +58,9 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
           {c.label ? <p class="evname">{c.label}</p> : c.events.map((e) => (
             <p class="evname"><a href={e.url} rel="noopener">{e.name}</a><span class="muted small"> · {e.date}</span></p>
           ))}
-          {!c.label && <p class="muted small">{c.confirmed ? 'ตรวจแล้ว' : 'คาดว่าเป็นงานนี้'} · ลงรูป {c.postDate}{c.more > 0 && ` · มีอีก ${c.more} รูปในรอบนี้`}</p>}
+          {!c.label && <p class="muted small">{c.confirmed ? 'ตรวจแล้ว' : 'คาดว่าเป็นงานนี้'} · ลงรูป {c.postDate}{c.more > 0 && ` · มี ${c.more + 1} รูป สุ่มแสดงทีละรูป`}</p>}
           <p class="evlinks">
-            <a class="chip" href={c.post} rel="noopener">โพสต์ต้นทาง X</a>
+            <a class="chip js-post" href={c.post} rel="noopener">โพสต์ต้นทาง X</a>
           </p>
           {(c.events.length > 1 ? c.events : [null]).map((ev) => {
             const fs = (c.fancams ?? []).filter((f) => !ev || e_slug(ev) === f.event);
@@ -205,5 +205,16 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
         a.classList.add('active');
       }));
     })();
+  </script>
+  <script is:inline>
+    // cards with several photos from the same event: show a random one on each visit (post links follow the photo)
+    document.querySelectorAll('a.photo[data-alts]').forEach((a) => {
+      const alts = JSON.parse(a.dataset.alts);
+      const [src, post] = alts[Math.floor(Math.random() * alts.length)];
+      a.querySelector('img').src = src;
+      a.href = post;
+      const chip = a.closest('article')?.querySelector('.js-post');
+      if (chip) chip.href = post;
+    });
   </script>
 </Base>
