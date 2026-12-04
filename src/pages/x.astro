@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import { members } from '../lib/data.js';
-// Newest official photo posts across all members, embedded as X posts.
+// Newest official photo posts across all members, as our own photo cards (X embeds fail on many phones).
 const latest = members
-  .flatMap((m) => m.photos.map((p) => ({ ...p, member: m.name })))
+  .flatMap((m) => m.photos.map((p) => ({ ...p, member: m.name, slug: m.slug })))
   .sort((a, b) => b.date.localeCompare(a.date))
-  .slice(0, 8);
+  .slice(0, 12);
 ---
 <Base title="อัปเดตจาก X" description="อัปเดตล่าสุดจาก X ทางการของ VIINX (@VIINX_Thailand) และบัญชีของสมาชิก">
   <h1>อัปเดตจาก X</h1>
@@ -21,12 +21,13 @@ const latest = members
   </ul>
 
   <h2 style="margin-top:1.5rem">โพสต์ล่าสุดของสมาชิก</h2>
-  <div class="grid two" style="align-items:start">
+  <p class="muted small">กดรูปเพื่อเปิดโพสต์บน X</p>
+  <div class="grid photos">
     {latest.map((p) => (
-      <blockquote class="twitter-tweet" data-theme="dark" data-conversation="none">
-        <a href={p.post.replace('x.com', 'twitter.com')}>{p.member} · {p.date}</a>
-      </blockquote>
+      <a class="photo" href={p.post} rel="noopener" data-member={p.slug} title={`${p.member} · เปิดโพสต์บน X`}>
+        <img src={p.src.replace('name=large', 'name=small')} alt={`${p.member} VIINX ${p.date}`} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+        <span>{p.member} · {p.date}</span>
+      </a>
     ))}
   </div>
-  <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </Base>

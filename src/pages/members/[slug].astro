@@ -21,8 +21,9 @@ const EVENTS_FIRST = 12;
 const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title: f.title, uploader: f.uploader });
 ---
 <Base title={`${m.name} (${m.nameTh})`} description={`${m.name} ${m.nameTh} สมาชิกวง VIINX: รูปทางการ ช่องทางติดตาม X/IG/TikTok`} image={m.cover} jsonLd={jsonLd}>
+  <div data-member={m.slug}>
   <p><a href="/members/">← สมาชิกทั้งหมด</a></p>
-  <div class="grid two" style="align-items:start">
+  <div class="grid two member-hero" style="align-items:start">
     <div class="photo"><img data-covers={JSON.stringify(m.covers)} src={m.cover} alt={`${m.name} VIINX`} fetchpriority="high" referrerpolicy="no-referrer" /></div>
     <div>
       <h1>{m.name} <span class="muted" style="font-size:.6em">{m.nameTh}</span></h1>
@@ -206,6 +207,7 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
       }));
     })();
   </script>
+  </div>
   <script is:inline>
     // cards with several photos from the same event: show a random one on each visit (post links follow the photo)
     document.querySelectorAll('a.photo[data-alts]').forEach((a) => {

@@ -31,7 +31,7 @@ const jsonLd = {
   </div>
   <div class="grid members">
     {site.members.map((m) => (
-      <a class="card member-card" href={`/members/${m.slug}/`}>
+      <a class="card member-card" data-member={m.slug} href={`/members/${m.slug}/`}>
         <img data-covers={JSON.stringify(m.covers.map((u) => u.replace('name=large', 'name=small')))} src={m.cover.replace('name=large', 'name=small')} alt={`${m.name} VIINX`} loading="lazy" referrerpolicy="no-referrer" />
         <div class="meta"><strong>{m.name}</strong><span class="muted small">{m.nameTh}</span></div>
       </a>
