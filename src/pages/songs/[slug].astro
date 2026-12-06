@@ -63,9 +63,17 @@ const jsonLd = {
       el.style.fontSize = size + 'rem';
     }));
     document.getElementById('copy').addEventListener('click', async (e) => {
-      await navigator.clipboard.writeText(el.innerText);
-      e.target.textContent = 'คัดลอกแล้ว ✓';
-      setTimeout(() => (e.target.textContent = 'คัดลอก'), 1500);
+      const btn = e.currentTarget;
+      let ok = false;
+      try { await navigator.clipboard.writeText(el.innerText); ok = true; } catch {
+        // older browsers / blocked clipboard: fall back to selecting the text and copying it
+        const r = document.createRange(); r.selectNodeContents(el);
+        const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        try { ok = document.execCommand('copy'); } catch {}
+        if (ok) sel.removeAllRanges();
+      }
+      btn.textContent = ok ? 'คัดลอกแล้ว ✓' : 'เลือกข้อความไว้แล้ว กดค้างเพื่อคัดลอก';
+      setTimeout(() => (btn.textContent = 'คัดลอก'), 2000);
     });
   </script>
 </Base>

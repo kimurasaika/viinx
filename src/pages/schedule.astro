@@ -75,7 +75,8 @@ const jsonLd = {
   <script is:inline>
     // opening /schedule/#ev-<slug> (e.g. from search) unfolds that month and scrolls to the event
     const openHash = () => {
-      const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      const id = location.hash.slice(1);
+      const el = id ? document.getElementById(decodeURIComponent(id)) : null;
       const d = el?.closest('details.past-month');
       if (d) { d.open = true; el.scrollIntoView({ block: 'center' }); }
     };
