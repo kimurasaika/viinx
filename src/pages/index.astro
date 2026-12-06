@@ -25,7 +25,7 @@ const GROUP = [
     <div class="hs-track">
       {GROUP.map((g, i) => (
         <a class="hs-slide" href={g.post} rel="noopener" title="รูปรวม VIINX · เปิดโพสต์ต้นทางบน X">
-          <img src={g.src} alt={`VIINX ทั้ง 8 คน รูปที่ ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} referrerpolicy="no-referrer" />
+          <img src={g.src.replace('name=large', 'name=medium')} srcset={['small 680w', 'medium 1200w', 'large 2048w'].map((v) => g.src.replace('name=large', `name=${v}`)).join(', ')} sizes="(max-width: 1100px) 100vw, 1100px" alt={`VIINX ทั้ง 8 คน รูปที่ ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} referrerpolicy="no-referrer" />
         </a>
       ))}
     </div>

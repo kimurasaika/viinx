@@ -62,6 +62,9 @@ Audit entries may carry corrections (`kind`, `members`, `event`) - finalize appl
 ## 7. Rebuild + check
 `python -I -X utf8 scripts/build_data.py`, dev server `npx astro dev --background` (port 4321), open a member
 page in neo and screenshot. Report counts (new events, new clips, new photos, still-uncertain) to Master.
+The local build refreshes `src/data/idoltrack-cache.json` (fallback schedule used when Idol Track is down during a
+Vercel build). Always include it in the commit with the data files (Master OK 2026-12-06) so the fallback stays fresh.
+Since 2026-12-06 the Vercel project is Git-connected: pushing `main` deploys production. Push only when Master says so.
 
 ## Rules learned (keep in briefs)
 - Group clips go to every member's card; cards with no clip show no fancam button.
