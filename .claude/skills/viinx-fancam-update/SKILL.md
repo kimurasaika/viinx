@@ -64,7 +64,10 @@ Audit entries may carry corrections (`kind`, `members`, `event`) - finalize appl
 page in neo and screenshot. Report counts (new events, new clips, new photos, still-uncertain) to Master.
 The local build refreshes `src/data/idoltrack-cache.json` (fallback schedule used when Idol Track is down during a
 Vercel build). Always include it in the commit with the data files (Master OK 2026-12-06) so the fallback stays fresh.
-Since 2026-12-06 the Vercel project is Git-connected: pushing `main` deploys production. Push only when Master says so.
+Since 2026-12-06 the Vercel project is Git-connected: pushing `main` deploys production.
+Go-live flow (Master 2026-12-06): commit locally, give Master the local preview (dev server, phone URL
+http://192.168.1.45:4321) + the counts, and WAIT. Only after Master has checked it and says OK: `git push origin main`,
+then confirm the new Vercel deployment is READY and the live site shows the new data.
 
 ## Rules learned (keep in briefs)
 - Group clips go to every member's card; cards with no clip show no fancam button.
