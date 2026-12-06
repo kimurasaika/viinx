@@ -198,9 +198,11 @@ main h2::before { content: '✦ '; color: var(--accent); font-size: .8em; }
   .evbody { padding: .5rem .6rem .7rem; font-size: .85rem; }
   .evname { font-size: .9rem; }
   .site-header { padding: .5rem 1rem; }
-  .site-header nav { flex-wrap: nowrap; overflow-x: auto; width: 100%; scrollbar-width: none; margin: 0 -.3rem; }
-  .site-header nav::-webkit-scrollbar { display: none; }
-  .site-header nav a { white-space: nowrap; flex: 0 0 auto; }
+  /* all 6 menu items stay visible: wrap onto two rows instead of hiding some off-screen */
+  .site-header nav { flex-wrap: wrap; width: 100%; gap: .15rem .1rem; margin: 0 -.3rem; }
+  .site-header nav a { white-space: nowrap; padding: .35rem .6rem; }
+  /* member page: keep the name visible on the first screen */
+  .member-hero .photo img { max-height: 52vh; object-position: center 20%; }
   .member-card .meta { padding: .45rem .7rem .6rem; }
   .member-card strong { font-size: 1rem; }
   main { padding-top: 1rem; }
@@ -235,3 +237,22 @@ main h2::before { content: '✦ '; color: var(--accent); font-size: .8em; }
 .hs-dots button.on { width: 1.6rem; background: var(--accent); }
 @media (hover: none) { .hs-btn { opacity: .9; width: 2.2rem; height: 2.2rem; font-size: 1.4rem; } }
 @media (max-width: 560px) { .hs-slide img { aspect-ratio: 4 / 3; } }
+
+/* touch screens: chips are tap targets, give them a finger-sized hit area */
+@media (hover: none) {
+  .chip, .chip.fancam { min-height: 2.25rem; display: inline-flex; align-items: center; padding: .3rem .8rem; }
+  .chip.fancam { font-size: .8rem; }
+  .chips, .evlinks { gap: .45rem; }
+}
+/* song MV: thumbnail first, the YouTube player loads only on tap */
+.yt-lite { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; border-radius: var(--radius); overflow: hidden; background: #000; cursor: pointer; }
+.yt-lite img { width: 100%; height: 100%; object-fit: cover; opacity: .92; }
+.yt-lite span { position: absolute; inset: 0; margin: auto; width: 4.2rem; height: 3rem; border-radius: 14px; background: var(--accent); color: #fff; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.yt-lite:hover span { transform: scale(1.06); }
+/* schedule: past event clip list */
+.past-clips { display: inline-block; }
+.past-clips > summary { list-style: none; cursor: pointer; }
+.past-clips > summary::-webkit-details-marker { display: none; }
+.past-clips[open] > summary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.past-clips ul { list-style: none; padding: .4rem 0 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.past-list li:target { background: var(--bg-2); border-radius: 10px; }

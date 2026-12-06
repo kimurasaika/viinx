@@ -16,7 +16,22 @@ const jsonLd = {
 <Base title={`${s.title} เนื้อเพลง`} description={`เนื้อเพลง ${s.title} - VIINX (V!NX) พร้อม MV และเครดิตทางการ`} image={`https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`} jsonLd={jsonLd}>
   <p><a href="/songs/">← เพลงทั้งหมด</a></p>
   <h1>{s.title} <span class="muted" style="font-size:.55em">VIINX</span></h1>
-  <iframe class="video" src={`https://www.youtube-nocookie.com/embed/${s.youtube}`} title={`${s.title} MV`} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <button type="button" class="yt-lite" id="mv" data-id={s.youtube} aria-label={`เล่น MV ${s.title}`}>
+    <img src={`https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`} alt={`${s.title} MV`} />
+    <span aria-hidden="true">▶</span>
+  </button>
+  <script is:inline>
+    // the YouTube player (~1MB) loads only when the MV is tapped
+    document.getElementById('mv')?.addEventListener('click', (e) => {
+      const b = e.currentTarget, f = document.createElement('iframe');
+      f.className = 'video';
+      f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1`;
+      f.title = b.getAttribute('aria-label');
+      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      b.replaceWith(f);
+    });
+  </script>
   {s.extra.length > 0 && (
     <ul class="chips" style="margin-top:.8rem">
       {s.extra.map(([label, id]) => <li><a class="chip" href={`https://www.youtube.com/watch?v=${id}`} rel="noopener">▶ {label}</a></li>)}

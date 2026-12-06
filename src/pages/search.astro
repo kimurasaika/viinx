@@ -2,7 +2,10 @@
 import Base from '../layouts/Base.astro';
 import { getSite, songs } from '../lib/data.js';
 import { thaiDate } from '../lib/idoltrack.js';
+import pastRaw from '../../_research/viinx_events.json';
 const site = await getSite();
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Bangkok' });
+const upcomingSlugs = new Set(site.programs.map((p) => p.event_slug));
 
 // Compact client-side index: everything is small enough to ship in one JSON blob.
 const index = [
@@ -19,6 +22,12 @@ const index = [
     t: 'event', title: p.event_name, url: '/schedule/',
     text: `${p.event_name} ${p.venue} ${p.local_date} ${thaiDate(p.local_date)} ${p.type}`,
     sub: `${thaiDate(p.local_date)} ${p.local_time} · ${p.type} · ${p.venue}`,
+  })),
+  // past events (the schedule page lists them by month; the link unfolds the right month)
+  ...pastRaw.filter((e) => e.date < today && !upcomingSlugs.has(e.slug)).map((e) => ({
+    t: 'event', title: e.name, url: `/schedule/#ev-${e.slug}`,
+    text: `${e.name} ${e.venue} ${e.date} ${thaiDate(e.date)} งานที่ผ่านมา`,
+    sub: `${thaiDate(e.date)} · งานที่ผ่านมา · ${e.venue}`,
   })),
 ];
 ---

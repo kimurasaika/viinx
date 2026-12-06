@@ -6,8 +6,10 @@ const site = await getSite();
 import pastRaw from '../../_research/viinx_events.json';
 import fancamData from '../../_research/fancams.json';
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Bangkok' });
-const clipCount = {};
-for (const c of fancamData.clips) if (c.status !== 'rejected') clipCount[c.event] = (clipCount[c.event] || 0) + 1;
+const clipsByEvent = {};
+for (const c of fancamData.clips) if (c.status !== 'rejected') (clipsByEvent[c.event] ||= []).push(c);
+const clipCount = Object.fromEntries(Object.entries(clipsByEvent).map(([k, v]) => [k, v.length]));
+const PLATFORM = { youtube: 'YouTube', tiktok: 'TikTok' };
 const fmt = (d) => new Date(d + 'T12:00:00+07:00').toLocaleDateString('th-TH-u-ca-gregory', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: 'numeric', weekday: 'short' });
 const hm = (t) => t.slice(11, 16);
 const past = pastRaw.filter((e) => e.date < today).sort((a, b) => b.date.localeCompare(a.date));
@@ -48,18 +50,36 @@ const jsonLd = {
         {list.map((e) => {
           const stage = e.programs.find((p) => p.type === 'Stage');
           return (
-            <li>
+            <li id={`ev-${e.slug}`}>
               <span class="past-date muted small">{fmt(e.date)}</span>
               <span class="past-main">
                 <a href={`https://idoltrack.thaicyberpoint.com/event/${e.slug}`} rel="noopener">{e.name}</a>
                 <span class="muted small"> · {e.venue}{stage && ` · ขึ้นเวที ${hm(stage.start)}-${hm(stage.end)}`}</span>
               </span>
-              {clipCount[e.slug] > 0 && <span class="chip small">🎥 {clipCount[e.slug]} คลิป</span>}
+              {clipCount[e.slug] > 0 && (
+                <details class="past-clips">
+                  <summary class="chip small">🎥 {clipCount[e.slug]} คลิป</summary>
+                  <ul>
+                    {clipsByEvent[e.slug].map((c, k) => (
+                      <li><a class="chip small" href={c.url} rel="noopener" target="_blank" title={`${c.title} — ${c.uploader}`}>▶ {PLATFORM[c.platform] || 'คลิป'} {k + 1} · {c.uploader}</a></li>
+                    ))}
+                  </ul>
+                </details>
+              )}
             </li>
           );
         })}
       </ul>
     </details>
   ))}
+  <script is:inline>
+    // opening /schedule/#ev-<slug> (e.g. from search) unfolds that month and scrolls to the event
+    const openHash = () => {
+      const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      const d = el?.closest('details.past-month');
+      if (d) { d.open = true; el.scrollIntoView({ block: 'center' }); }
+    };
+    openHash(); addEventListener('hashchange', openHash);
+  </script>
   <p class="muted small">ข้อมูลจาก <a href="https://idoltrack.thaicyberpoint.com/artist/1096">Idol Track</a> ควรเช็กประกาศทางการบน <a href="https://x.com/VIINX_Thailand">X ของวง</a> อีกครั้งก่อนเดินทาง</p>
 </Base>
