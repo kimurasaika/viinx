@@ -105,16 +105,17 @@ const updatedAt = new Date().toLocaleDateString('th-TH-u-ca-gregory', { day: 'nu
         const imgs = document.querySelectorAll('img[data-covers]');
         if (!imgs.length) return;
         const n = JSON.parse(imgs[0].dataset.covers).length;
-        let i = +sessionStorage.getItem('viinx-cover-set');
-        if (!(sessionStorage.getItem('viinx-cover-set') !== null && i < n)) {
+        const ss = { get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch {} } };
+        let i = +ss.get('viinx-cover-set');
+        if (!(ss.get('viinx-cover-set') !== null && i < n)) {
           i = Math.floor(Math.random() * n);
-          sessionStorage.setItem('viinx-cover-set', i);
+          ss.set('viinx-cover-set', i);
         }
-        const show = () => imgs.forEach((img) => { const u = JSON.parse(img.dataset.covers)[i]; if (u) img.src = u; });
+        const show = () => imgs.forEach((img) => { const u = JSON.parse(img.dataset.covers)[i] || img.dataset.src; if (img.getAttribute('src') !== u) img.src = u; });
         show();
         document.getElementById('cover-shuffle')?.addEventListener('click', () => {
           i = (i + 1 + Math.floor(Math.random() * (n - 1))) % n;  // always a different set
-          sessionStorage.setItem('viinx-cover-set', i);
+          ss.set('viinx-cover-set', i);
           show();
         });
       })();

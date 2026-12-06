@@ -24,7 +24,7 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
   <div data-member={m.slug}>
   <p><a href="/members/">← เมมเบอร์ทั้งหมด</a></p>
   <div class="grid two member-hero" style="align-items:start">
-    <div class="photo"><img data-covers={JSON.stringify(m.covers)} src={m.cover} alt={`${m.name} VIINX`} fetchpriority="high" referrerpolicy="no-referrer" /></div>
+    <div class="photo"><img data-covers={JSON.stringify(m.covers.map((u) => u.replace('name=large', 'name=medium')))} data-src={m.cover.replace('name=large', 'name=medium')} alt={`${m.name} VIINX`} fetchpriority="high" referrerpolicy="no-referrer" /></div>
     <div>
       <h1>{m.name} <span class="muted" style="font-size:.6em">{m.nameTh}</span></h1>
       <p class="muted">เมมเบอร์วง VIINX · A Lot Of Tone</p>
