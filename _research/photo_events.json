@@ -1211,66 +1211,66 @@
   "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
  },
  "kwankaw:HYm9FymasAAKc41": {
-  "event": null,
-  "kind": "promo",
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
   "confidence": 0.85,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "Sailor uniform in front of a white Christmas tree set; themed studio-style promo shoot, not an event photo."
  },
  "ao:HYnGwRXbgAAtCUm": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.82,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "All-white lace dress matches the white costume of Rina Izuta stage; other candidates wore sailor/pink/police/beige uniforms. Same mall spot and white set as the other members' Dec 4 photos."
  },
  "kamii:HYnHHqJbkAAbxlA": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.88,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White tulle sleeves, white ribbon sash and white ruffled skirt match kamii solo ref c235 at Rina Izuta Birthday Stage."
  },
  "kaori:HYnHfYVbIAASN9G": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.82,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White long-sleeve top with tiered white ruffle skirt matches the all-white costume of Rina Izuta stage group refs; no other candidate uses white."
  },
  "kwankaw:HYnG_IIaAAADsvt": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.9,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White puff-sleeve blouse, lace bustier, polka-dot tiered skirt and white arm warmers identical to kwankaw solo ref c007 at Rina Izuta Birthday Stage."
  },
  "love:HYnHlc1bIAAlbDl": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.82,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White puff-sleeve dress with ribbon hair accessory fits the white Rina Izuta costume; unique among candidates. Same shoot location as other Dec 4 photos."
  },
  "queen:HYnHvXFaIAAH9aS": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.82,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White ruffle-front buttoned blouse and lace-trim white shorts consistent with the all-white Rina Izuta costume set; no other candidate wears white. Same shoot as other Dec 4 photos."
  },
  "tanoon:HYnG3ppa0AE8XZ6": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.82,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White ribbon-tie top with tiered white ruffle skirt matches the white costume at Rina Izuta stage; other candidates have different colours."
  },
  "yu-chan:HYnHXzSbAAA91Zr": {
   "event": "rina-izuta-birthday-stage-nov-2026",
   "kind": "event",
   "confidence": 0.82,
-  "status": "sonnet",
+  "status": "approved",
   "evidence": "White lace blouse with bow, white lace headpiece and layered white skirt match the all-white Rina Izuta costume; same shoot as the other Dec 4 photos."
  },
  "ao:HR2PgZrasAADb0z": {

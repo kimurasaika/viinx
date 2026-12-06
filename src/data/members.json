@@ -287,7 +287,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -2466,7 +2466,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -4719,7 +4719,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -7013,13 +7013,48 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
             "date": "2026-11-29",
             "venue": "The Street Hall, 5th Fl. The Street Ratchada",
             "url": "https://idoltrack.thaicyberpoint.com/event/rina-izuta-birthday-stage-nov-2026"
+          }
+        ]
+      },
+      {
+        "photo": "https://pbs.twimg.com/media/HYm9FymasAAKc41?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2128440255640690714",
+        "postDate": "2026-12-03",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
+            "platform": "youtube",
+            "title": "ViiNX - Girl Manifest Oct & Nov - 28 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "girl-manifest-oct-nov-nov-2026",
+            "kind": "group",
+            "status": "approved"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HYm9FymasAAKc41?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2128440255640690714",
+            "date": "2026-12-03"
+          }
+        ],
+        "date": "2026-11-28",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Girl Manifest : OCTOBER & NOVEMBER",
+            "date": "2026-11-28",
+            "venue": "Donki Hall, 4th Fl. Donki Mall Thonglor",
+            "url": "https://idoltrack.thaicyberpoint.com/event/girl-manifest-oct-nov-nov-2026"
           }
         ]
       },
@@ -8738,18 +8773,13 @@
         "photo": "https://pbs.twimg.com/media/HMcd2OcbcAAoDSI?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2073659197607297427",
         "postDate": "2026-07-05",
-        "more": 1,
+        "more": 0,
         "fancams": [],
         "allPhotos": [
           {
             "photo": "https://pbs.twimg.com/media/HMcd2OcbcAAoDSI?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2073659197607297427",
             "date": "2026-07-05"
-          },
-          {
-            "photo": "https://pbs.twimg.com/media/HYm9FymasAAKc41?format=jpg&name=large",
-            "post": "https://x.com/VIINX_Thailand/status/2128440255640690714",
-            "date": "2026-12-03"
           }
         ],
         "date": "2026-07-05",
@@ -9086,7 +9116,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -11305,7 +11335,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -13607,7 +13637,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -16163,7 +16193,7 @@
         ],
         "date": "2026-11-29",
         "label": null,
-        "confirmed": false,
+        "confirmed": true,
         "events": [
           {
             "name": "Rina Izuta Birthday Stage",
@@ -16342,7 +16372,7 @@
             "uploader": "lattetay.p",
             "event": "a-lot-of-tone-maruya-47-nov-2026",
             "kind": "solo",
-            "status": "auto"
+            "status": "approved"
           }
         ],
         "allPhotos": [
