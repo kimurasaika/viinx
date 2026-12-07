@@ -25,7 +25,9 @@ const GROUP = [
     <div class="hs-track">
       {GROUP.map((g, i) => (
         <a class="hs-slide" href={g.post} rel="noopener" title="รูปรวม VIINX · เปิดโพสต์ต้นทางบน X">
-          <img src={g.src.replace('name=large', 'name=medium')} srcset={['small 680w', 'medium 1200w', 'large 2048w'].map((v) => g.src.replace('name=large', `name=${v}`)).join(', ')} sizes="(max-width: 1100px) 100vw, 1100px" alt={`VIINX ทั้ง 8 คน รูปที่ ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} referrerpolicy="no-referrer" />
+          {/* no src in HTML: the script below loads only the slide shown first, the others after the page has loaded */}
+          <img data-src={g.src.replace('name=large', 'name=medium')} data-srcset={['small 680w', 'medium 1200w', 'large 2048w'].map((v) => g.src.replace('name=large', `name=${v}`)).join(', ')} sizes="(max-width: 1100px) 100vw, 1100px" alt={`VIINX ทั้ง 8 คน รูปที่ ${i + 1}`} referrerpolicy="no-referrer" />
+          {i === 0 && <noscript><img src={g.src.replace('name=large', 'name=medium')} alt="VIINX ทั้ง 8 คน" referrerpolicy="no-referrer" /></noscript>}
         </a>
       ))}
     </div>
@@ -38,7 +40,15 @@ const GROUP = [
       const root = document.getElementById('hero-slider'), track = root.querySelector('.hs-track');
       const slides = [...track.children], dots = [...root.querySelectorAll('.hs-dots button')];
       const n = slides.length; let i = 0, timer;
-      const go = (k, smooth = true) => { i = (k + n) % n; track.scrollTo({ left: i * track.clientWidth, behavior: smooth ? 'smooth' : 'auto' }); };
+      // load a slide's image on demand (first slide right away with high priority, the rest after window load)
+      const load = (k, high) => {
+        const img = slides[(k + n) % n].querySelector('img[data-src]');
+        if (!img) return;
+        if (high) img.fetchPriority = 'high';
+        img.srcset = img.dataset.srcset; img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      };
+      const go = (k, smooth = true) => { load(k); i = (k + n) % n; track.scrollTo({ left: i * track.clientWidth, behavior: smooth ? 'smooth' : 'auto' }); };
       const mark = () => { i = Math.round(track.scrollLeft / track.clientWidth); dots.forEach((d, k) => d.classList.toggle('on', k === i)); };
       track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
       root.querySelector('.prev').onclick = () => { go(i - 1); restart(); };
@@ -50,7 +60,14 @@ const GROUP = [
       root.addEventListener('mouseleave', restart);
       root.addEventListener('touchstart', () => clearInterval(timer), { passive: true });
       root.addEventListener('touchend', restart, { passive: true });
-      go(Math.floor(Math.random() * n), false); mark(); restart();
+      const start = Math.floor(Math.random() * n);
+      load(start, true);
+      go(start, false); mark(); restart();
+      // the rest: after window load, or after 2.5 s at the latest (load can wait on slow lazy images)
+      let rest = false;
+      const loadRest = () => { if (rest) return; rest = true; slides.forEach((_, k) => load(k)); };
+      addEventListener('load', () => setTimeout(loadRest, 300));
+      setTimeout(loadRest, 2500);
     })();
   </script>
   <section>
