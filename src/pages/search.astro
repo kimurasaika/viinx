@@ -21,13 +21,13 @@ const index = [
   ...site.programs.map((p) => ({
     t: 'event', title: p.event_name, url: '/schedule/',
     text: `${p.event_name} ${p.venue} ${p.local_date} ${thaiDate(p.local_date)} ${p.type}`,
-    sub: `${thaiDate(p.local_date)} ${p.local_time} · ${p.type} · ${p.venue}`,
+    when: `${thaiDate(p.local_date)} ${p.local_time}`, kind: p.type, venue: p.venue,
   })),
   // past events (the schedule page lists them by month; the link unfolds the right month)
   ...pastRaw.filter((e) => e.date < today && !upcomingSlugs.has(e.slug)).map((e) => ({
     t: 'event', title: e.name, url: `/schedule/#ev-${e.slug}`,
-    text: `${e.name} ${e.venue} ${e.date} ${thaiDate(e.date)} งานที่ผ่านมา`,
-    sub: `${thaiDate(e.date)} · งานที่ผ่านมา · ${e.venue}`,
+    text: `${e.name} ${e.venue} ${e.date} ${thaiDate(e.date)} งานที่ผ่านมา ${(e.programs || []).map((x) => x.type).join(' ')}`,
+    when: `${thaiDate(e.date)} · งานที่ผ่านมา`, kind: [...new Set((e.programs || []).map((x) => x.type))].join(' + '), venue: e.venue,
   })),
 ];
 ---
@@ -79,7 +79,7 @@ const index = [
         <a class="photo" href="${p.url}" target="_blank" rel="noopener"><img src="${p.img}" alt="${esc(p.title)}" loading="lazy" referrerpolicy="no-referrer"><span>${esc(p.title)}</span></a>`).join('');
 
       resultsEl.innerHTML = rest.map((d) => {
-        let snippet = d.sub ? esc(d.sub) : '';
+        let snippet = d.when ? [esc(d.when), d.kind ? `<strong class="ev-kind" style="color:var(--accent-ink)">${esc(d.kind)}</strong>` : '', esc(d.venue || '')].filter(Boolean).join(' · ') : '';
         if (d.lyrics && terms.length) {
           const lines = d.lyrics.split('\n').filter((l) => terms.some((t) => norm(l).includes(t))).slice(0, 4);
           snippet = lines.map((l) => hl(l, terms)).join('<br>');
