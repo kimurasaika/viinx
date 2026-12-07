@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getSite, members, SOCIAL_LABELS } from '../../lib/data.js';
+import { getSite, members, SOCIAL_LABELS, ICS_FEED } from '../../lib/data.js';
 import hashtags from '../../data/hashtags.json';
 
 export function getStaticPaths() {
@@ -57,7 +57,12 @@ const chipText = (f, n, list) => {
           </dd>
         </dl>
       )}
-      <p><a class="btn ghost" href={`https://idoltrack.thaicyberpoint.com/artist/${m.idoltrackId}/feed`.replace('https://', 'webcal://')}>📅 ปฏิทินงานของ {m.name}</a></p>
+      {/* Idol Track lists events under the group, so member feeds are empty: use the VIINX group feed */}
+      <p class="small muted" style="margin-bottom:.3rem">ปฏิทินงาน VIINX ({m.name} ขึ้นงานกับวง) อัปเดตเองเมื่อมีงานใหม่</p>
+      <p class="chips">
+        <a class="btn ghost" href={`https://calendar.google.com/calendar/r?cid=${encodeURIComponent(ICS_FEED.replace('https://', 'webcal://'))}`} rel="noopener">📅 Google Calendar</a>
+        <a class="btn ghost" href={ICS_FEED.replace('https://', 'webcal://')}>📅 iPhone / Outlook</a>
+      </p>
     </div>
   </div>
 
