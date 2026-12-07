@@ -261,3 +261,4 @@ main h2::before { content: '✦ '; color: var(--accent); font-size: .8em; }
 .hashtags dt { color: var(--muted); }
 .hashtags dd { margin: 0; overflow-wrap: anywhere; }
 @media (max-width: 560px) { .hashtags { grid-template-columns: 1fr; } .hashtags dd { margin-bottom: .4rem; } }
+.cal-help { margin-top: .3rem; } .cal-help code { overflow-wrap: anywhere; }

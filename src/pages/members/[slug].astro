@@ -63,6 +63,12 @@ const chipText = (f, n, list) => {
         <a class="btn ghost" href={`https://calendar.google.com/calendar/r?cid=${encodeURIComponent(ICS_FEED.replace('https://', 'webcal://'))}`} rel="noopener">📅 Google Calendar</a>
         <a class="btn ghost" href={ICS_FEED.replace('https://', 'webcal://')}>📅 iPhone / Outlook</a>
       </p>
+      <details class="small muted cal-help">
+        <summary>ใช้ Android แล้วเพิ่มไม่ได้?</summary>
+        แอป Google Calendar บนมือถือเพิ่มปฏิทินจากลิงก์ไม่ได้ ให้เพิ่มบนคอมครั้งเดียว: เปิด
+        <a href="https://calendar.google.com/calendar/r/settings/addbyurl" rel="noopener">calendar.google.com → เพิ่มจาก URL</a>
+        แล้ววาง <code>{ICS_FEED}</code> จากนั้นในแอปมือถือไปที่ การตั้งค่า → ปฏิทิน VIINX → เปิด "ซิงค์"
+      </details>
     </div>
   </div>
 
