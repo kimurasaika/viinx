@@ -336,6 +336,16 @@ songs = [
         "lyrics": lyrics(d_altair, "Altair Lyric ໒꒱───"),
     },
     {
+        # no MV yet: official lyrics were posted as an image on X; text typed from that image
+        "slug": "viinx102", "title": "VIINX102", "released": "2026-10-14", "date_label": "เนื้อเพลงทางการ 2026-10-14",
+        "youtube": None, "extra": [],
+        "image": "https://pbs.twimg.com/media/HUmJIb8boAAIR7N?format=jpg&name=medium",
+        "source": {"label": "โพสต์เนื้อเพลงทางการบน X (@VIINX_Thailand)", "url": "https://x.com/VIINX_Thailand/status/2110368746225447167"},
+        "credits": [],
+        "lyrics": (RES / "lyrics_viinx102.txt").read_text(encoding="utf-8").strip(),
+        "note": "เพลงแนะนำตัวสมาชิก VIINX ทั้ง 8 คน ยังไม่มี MV ทางการ วงลงเนื้อเพลงเป็นรูปบน X",
+    },
+    {
         "slug": "vinx101", "title": "V!NX101", "released": "2025-06-19",
         "youtube": "vvt9fJBGF1Q", "extra": [],
         "credits": credits(d_101, "V!NX101 Music Team"),

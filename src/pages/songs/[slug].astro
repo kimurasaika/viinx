@@ -6,6 +6,7 @@ export function getStaticPaths() {
   return songs.map((s) => ({ params: { slug: s.slug } }));
 }
 const s = songs.find((x) => x.slug === Astro.params.slug);
+const thumb = s.image || `https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`;
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'MusicComposition',
   name: s.title, datePublished: s.released,
@@ -13,9 +14,11 @@ const jsonLd = {
   lyrics: { '@type': 'CreativeWork', text: s.lyrics },
 };
 ---
-<Base title={`${s.title} เนื้อเพลง`} description={`เนื้อเพลง ${s.title} - VIINX (V!NX) พร้อม MV และเครดิตทางการ`} image={`https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`} jsonLd={jsonLd}>
+<Base title={`${s.title} เนื้อเพลง`} description={s.youtube ? `เนื้อเพลง ${s.title} - VIINX (V!NX) พร้อม MV และเครดิตทางการ` : `เนื้อเพลง ${s.title} - VIINX เนื้อเพลงทางการจากวง`} image={thumb} jsonLd={jsonLd}>
   <p><a href="/songs/">← เพลงทั้งหมด</a></p>
   <h1>{s.title} <span class="muted" style="font-size:.55em">VIINX</span></h1>
+  {s.youtube ? (
+    <Fragment>
   <button type="button" class="yt-lite" id="mv" data-id={s.youtube} aria-label={`เล่น MV ${s.title}`}>
     <img src={`https://i.ytimg.com/vi/${s.youtube}/hqdefault.jpg`} alt={`${s.title} MV`} />
     <span aria-hidden="true">▶</span>
@@ -32,6 +35,10 @@ const jsonLd = {
       b.replaceWith(f);
     });
   </script>
+    </Fragment>
+  ) : (
+    <a href={s.source.url} rel="noopener" target="_blank"><img src={s.image} alt={`เนื้อเพลง ${s.title} ทางการ`} referrerpolicy="no-referrer" style="max-width:min(100%,520px);border-radius:var(--radius)" /></a>
+  )}
   {s.extra.length > 0 && (
     <ul class="chips" style="margin-top:.8rem">
       {s.extra.map(([label, id]) => <li><a class="chip" href={`https://www.youtube.com/watch?v=${id}`} rel="noopener">▶ {label}</a></li>)}
@@ -39,7 +46,7 @@ const jsonLd = {
   )}
   {s.note && <p class="muted small">{s.note}</p>}
 
-  <div class="grid two" style="margin-top:1.5rem;align-items:start">
+  <div class={s.credits.length ? "grid two" : ""} style="margin-top:1.5rem;align-items:start">
     <section>
       <h2>เนื้อเพลง</h2>
       <div class="lyrics-tools">
@@ -48,12 +55,14 @@ const jsonLd = {
         <button class="chip" id="copy">คัดลอก</button>
       </div>
       <div class="lyrics" id="lyrics">{s.lyrics}</div>
-      <p class="muted small">ที่มา: คำอธิบายใต้ <a href={`https://www.youtube.com/watch?v=${s.youtube}`}>MV ทางการ</a></p>
+      {s.source
+        ? <p class="muted small">ที่มา: <a href={s.source.url} rel="noopener">{s.source.label}</a> (พิมพ์จากรูปเนื้อเพลง)</p>
+        : <p class="muted small">ที่มา: คำอธิบายใต้ <a href={`https://www.youtube.com/watch?v=${s.youtube}`}>MV ทางการ</a></p>}
     </section>
-    <section class="card">
+    {s.credits.length > 0 && <section class="card">
       <h2>เครดิต</h2>
       <ul class="small" style="padding-left:1.1rem">{s.credits.map((c) => <li>{c}</li>)}</ul>
-    </section>
+    </section>}
   </div>
   <script>
     const el = document.getElementById('lyrics');
