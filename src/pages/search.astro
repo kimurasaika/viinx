@@ -86,7 +86,7 @@ const index = [
         }
         return `<a class="card" href="${d.url}" style="text-decoration:none;color:inherit;display:flex;gap:1rem;align-items:center">
           ${d.img ? `<img src="${d.img}" alt="" referrerpolicy="no-referrer" style="width:56px;height:56px;object-fit:cover;border-radius:50%">` : ''}
-          <div><span class="chip small">${LABEL[d.t]}</span> <strong>${hl(d.title, terms)}</strong>
+          <div><span class="chip small">${LABEL[d.t]}</span> <strong>${hl(d.title, d.kind ? terms.filter((t) => !/^(stage|booth)$/.test(t)) : terms)}</strong>
           ${snippet ? `<div class="muted small" style="margin-top:.3rem">${snippet}</div>` : ''}</div></a>`;
       }).join('');
     }
