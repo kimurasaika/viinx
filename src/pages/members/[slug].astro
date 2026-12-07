@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getSite, members, SOCIAL_LABELS } from '../../lib/data.js';
+import hashtags from '../../data/hashtags.json';
 
 export function getStaticPaths() {
   return members.map((m) => ({ params: { slug: m.slug } }));
@@ -9,6 +10,9 @@ const site = await getSite();
 const m = site.members.find((x) => x.slug === Astro.params.slug);
 const others = site.members.filter((x) => x.slug !== m.slug);
 const social = Object.entries(m.social).filter(([, url]) => url);
+const tags = hashtags[m.slug];
+const xTag = (t) => `https://x.com/hashtag/${encodeURIComponent(t)}`;
+const ttTag = (t) => `https://www.tiktok.com/tag/${encodeURIComponent(t.toLowerCase())}`;
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'Person',
   name: m.name, alternateName: m.nameTh, image: m.cover,
@@ -40,7 +44,19 @@ const chipText = (f, n, list) => {
       <ul class="chips">
         {social.map(([k, url]) => <li><a class="chip" href={url} rel="noopener">{SOCIAL_LABELS[k] || k}</a></li>)}
       </ul>
-      <p class="small muted">แฮชแท็ก: <a href={`https://x.com/hashtag/${m.name.replace('-', '')}VIINX`}>#{m.name.replace('-', '')}VIINX</a></p>
+      {tags && (
+        <dl class="hashtags small">
+          <dt>แฮชแท็กบน X</dt>
+          <dd>
+            <a href={xTag(tags.main)} rel="noopener">#{tags.main}</a>{' · '}<a href={xTag(tags.cheki)} rel="noopener">#{tags.cheki}</a> <span class="muted">(รูปเช็กิ)</span>
+            {(tags.more || []).map((t) => <>{' · '}<a href={xTag(t)} rel="noopener">#{t}</a></>)}
+          </dd>
+          <dt>แฮชแท็กบน TikTok</dt>
+          <dd>
+            <a href={ttTag(tags.main)} rel="noopener">#{tags.main.toLowerCase()}</a>{' · บัญชี '} <a href={`https://www.tiktok.com/@${tags.tiktok}`} rel="noopener">@{tags.tiktok}</a>
+          </dd>
+        </dl>
+      )}
       <p><a class="btn ghost" href={`https://idoltrack.thaicyberpoint.com/artist/${m.idoltrackId}/feed`.replace('https://', 'webcal://')}>📅 ปฏิทินงานของ {m.name}</a></p>
     </div>
   </div>

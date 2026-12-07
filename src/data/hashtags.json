@@ -1,0 +1,11 @@
+{
+  "_source": "member bios on X and TikTok, checked 2026-12-07; cheki tags are used on X only",
+  "ao":      { "main": "AoVIINX",      "cheki": "Aocheki",             "tiktok": "ao.viinx" },
+  "kamii":   { "main": "KamiiViinx",   "cheki": "อัลบั้มเชกิของคามิ", "tiktok": "kamii.viinx", "more": ["Kamiidiary", "คามิโอเกะ"] },
+  "kaori":   { "main": "KaoriVIINX",   "cheki": "KaoriCheki",          "tiktok": "kaori.viinx" },
+  "kwankaw": { "main": "KwankawViinx", "cheki": "Kwankawcheki",        "tiktok": "kwankaw.viinx" },
+  "love":    { "main": "LoveViinx",    "cheki": "LoveCheki",           "tiktok": "love.viinx" },
+  "queen":   { "main": "QueenViinx",   "cheki": "Queencheki",          "tiktok": "queen.viinx" },
+  "tanoon":  { "main": "TanoonViinx",  "cheki": "TanoonCheki",         "tiktok": "tanoon.viinx" },
+  "yu-chan": { "main": "yuchanviinx",  "cheki": "yuchancheki",         "tiktok": "yuchan.viinx" }
+}

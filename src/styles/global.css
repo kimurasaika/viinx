@@ -257,3 +257,7 @@ main h2::before { content: '✦ '; color: var(--accent); font-size: .8em; }
 .past-clips ul { list-style: none; padding: .4rem 0 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
 .past-list li:target { background: var(--bg-2); border-radius: 10px; }
 .clip-song { color: var(--accent-ink); }
+.hashtags { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .8rem; margin: .8rem 0; }
+.hashtags dt { color: var(--muted); }
+.hashtags dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .hashtags { grid-template-columns: 1fr; } .hashtags dd { margin-bottom: .4rem; } }
