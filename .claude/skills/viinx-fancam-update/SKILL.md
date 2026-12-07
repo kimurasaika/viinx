@@ -20,7 +20,7 @@ Master's audits are never lost; each run only processes what has no decision yet
 
 ## 2. New X photos (needs the logged-in BrowserOS neo browser)
 Only if VIINX posted new member photos since the last run (`_research/x_posts_raw.json` newest date).
-In neo open `https://x.com/VIINX_Thailand/media`, scroll until reaching already-known status ids, collect
+In neo open `https://x.com/search?q=from%3AVIINX_Thailand%20filter%3Aimages&f=live` (the /media tab shows only videos since 2026-12; found by the 12-07 run), scroll until reaching already-known status ids, collect
 `{status_id: [YYYY-MM-DD, member name from caption, [media ids]]}` and merge into `x_posts_raw.json`.
 X rate-limits after ~8 heavy scroll passes: save progress, continue later. Then
 `python -I -X utf8 scripts/fetch_x_text.py` (captions via the public embed endpoint, resumable).

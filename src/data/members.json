@@ -7,6 +7,11 @@
     "idoltrackId": 1244,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HYnMz6ia4AANqCa?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129878595237822605",
+        "date": "2026-12-07"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnGwRXbgAAtCUm?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128783872691212690",
         "date": "2026-12-04"
@@ -303,7 +308,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9kh8aQAAxDCv?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440749981364471",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -321,11 +326,16 @@
             "photo": "https://pbs.twimg.com/media/HYm9kh8aQAAxDCv?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440749981364471",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnMz6ia4AANqCa?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129878595237822605",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
         "label": null,
-        "confirmed": true,
+        "confirmed": false,
         "events": [
           {
             "name": "Girl Manifest : OCTOBER & NOVEMBER",
@@ -380,6 +390,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           }
         ],
         "allPhotos": [
@@ -2010,16 +2050,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -2247,6 +2277,11 @@
     "x": "Kamii_viinx",
     "idoltrackId": 1245,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnQBRSa8AA7XfP?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129908794515943472",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnHHqJbkAAbxlA?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128788903549088254",
@@ -2594,7 +2629,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9L6TakAE7_v5?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440329569530117",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -2612,6 +2647,11 @@
             "photo": "https://pbs.twimg.com/media/HYm9L6TakAE7_v5?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440329569530117",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnQBRSa8AA7XfP?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129908794515943472",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -2671,6 +2711,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           }
         ],
         "allPhotos": [
@@ -4471,16 +4541,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -4632,6 +4692,11 @@
     "x": "Kaori_viinx",
     "idoltrackId": 1246,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnKwinakAA2pq0?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129803088701841524",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnHfYVbIAASN9G?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128793936747708701",
@@ -4959,7 +5024,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9QCjbMAAfZP4?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440398125441132",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -4977,6 +5042,11 @@
             "photo": "https://pbs.twimg.com/media/HYm9QCjbMAAfZP4?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440398125441132",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnKwinakAA2pq0?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129803088701841524",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -5038,10 +5108,50 @@
             "song": "ทั้งเซ็ต"
           },
           {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
             "url": "https://www.youtube.com/watch?v=h_SlkyjMel8",
             "platform": "youtube",
             "title": "261122 (Kaori Fancam) Viinx - Altair @ HatoBito no Ai - Lot Of Live",
             "uploader": "Ashura Light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680342132149510",
+            "platform": "tiktok",
+            "title": "261122 (Kaori Fancam) Viinx - Altair @ HatoBito no Ai - Lot Of Live #...",
+            "uploader": "ashura_light",
             "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
             "kind": "solo",
             "status": "approved",
@@ -6859,16 +6969,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -7091,6 +7191,11 @@
     "x": "Kwankaw_viinx",
     "idoltrackId": 1247,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnMWmob0AAFhLC?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129848390267646297",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnG_IIaAAADsvt?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128786387369648522",
@@ -7348,6 +7453,16 @@
             "kind": "solo",
             "status": "approved",
             "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7714303921522609415",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261129 Rina Izuta Birthday Stage 🎂 📸✨ # #viinx #kwanka...",
+            "uploader": "lattetay.p",
+            "event": "rina-izuta-birthday-stage-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
           }
         ],
         "allPhotos": [
@@ -7370,9 +7485,9 @@
         ]
       },
       {
-        "photo": "https://pbs.twimg.com/media/HYm9FymasAAKc41?format=jpg&name=large",
-        "post": "https://x.com/VIINX_Thailand/status/2128440255640690714",
-        "postDate": "2026-12-03",
+        "photo": "https://pbs.twimg.com/media/HYnMWmob0AAFhLC?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129848390267646297",
+        "postDate": "2026-12-07",
         "more": 0,
         "fancams": [
           {
@@ -7388,9 +7503,9 @@
         ],
         "allPhotos": [
           {
-            "photo": "https://pbs.twimg.com/media/HYm9FymasAAKc41?format=jpg&name=large",
-            "post": "https://x.com/VIINX_Thailand/status/2128440255640690714",
-            "date": "2026-12-03"
+            "photo": "https://pbs.twimg.com/media/HYnMWmob0AAFhLC?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129848390267646297",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -7450,6 +7565,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           },
           {
             "url": "https://www.tiktok.com/@kuanote69/video/7711977755100892434",
@@ -9006,16 +9151,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -9226,13 +9361,18 @@
         "photo": "https://pbs.twimg.com/media/HMcd2OcbcAAoDSI?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2073659197607297427",
         "postDate": "2026-07-05",
-        "more": 0,
+        "more": 1,
         "fancams": [],
         "allPhotos": [
           {
             "photo": "https://pbs.twimg.com/media/HMcd2OcbcAAoDSI?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2073659197607297427",
             "date": "2026-07-05"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYm9FymasAAKc41?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2128440255640690714",
+            "date": "2026-12-03"
           }
         ],
         "date": "2026-07-05",
@@ -9258,6 +9398,11 @@
     "x": "Love_viinx",
     "idoltrackId": 1248,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnLoxibIAA28zu?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129818194311630969",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnHlc1bIAAlbDl?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128796453191503894",
@@ -9585,7 +9730,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9cj9bIAEb1RV?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440609853850101",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -9613,6 +9758,11 @@
             "photo": "https://pbs.twimg.com/media/HYm9cj9bIAEb1RV?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440609853850101",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnLoxibIAA28zu?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129818194311630969",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -9672,6 +9822,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           }
         ],
         "allPhotos": [
@@ -11418,16 +11598,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -11579,6 +11749,11 @@
     "x": "Queen_viinx",
     "idoltrackId": 1249,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnMaoGaoAAIbqv?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129863485676998961",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnHvXFaIAAH9aS?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128799221742735386",
@@ -11911,7 +12086,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9ZPbbQAAFHe1?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440558423273647",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -11929,6 +12104,11 @@
             "photo": "https://pbs.twimg.com/media/HYm9ZPbbQAAFHe1?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440558423273647",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnMaoGaoAAIbqv?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129863485676998961",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -11988,6 +12168,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           }
         ],
         "allPhotos": [
@@ -13784,16 +13994,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -13945,6 +14145,11 @@
     "x": "tanoon_viinx",
     "idoltrackId": 1250,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnL6WXbEAARfFw?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129833287011197338",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnG3ppa0AE8XZ6?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128781354162593864",
@@ -14327,7 +14532,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9VYkaMAA444F?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440485060735223",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -14355,6 +14560,11 @@
             "photo": "https://pbs.twimg.com/media/HYm9VYkaMAA444F?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440485060735223",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnL6WXbEAARfFw?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129833287011197338",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -14414,6 +14624,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           },
           {
             "url": "https://www.tiktok.com/@kuanote69/video/7711882737799515398",
@@ -16465,16 +16705,6 @@
         "more": 1,
         "fancams": [
           {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
-          {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",
             "title": "VIINX - A Strawberry Memory Gorya Seitan Sei",
@@ -16692,6 +16922,11 @@
     "x": "yuchan_viinx",
     "idoltrackId": 1251,
     "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/HYnM3zsagAAc4-K?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2129893702151864325",
+        "date": "2026-12-07"
+      },
       {
         "src": "https://pbs.twimg.com/media/HYnHXzSbAAA91Zr?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128791441614704789",
@@ -17024,7 +17259,7 @@
         "photo": "https://pbs.twimg.com/media/HYm9gQYa8AAkQBx?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128440672441298954",
         "postDate": "2026-12-03",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=pbkAjizNSfM",
@@ -17052,6 +17287,11 @@
             "photo": "https://pbs.twimg.com/media/HYm9gQYa8AAkQBx?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128440672441298954",
             "date": "2026-12-03"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnM3zsagAAc4-K?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2129893702151864325",
+            "date": "2026-12-07"
           }
         ],
         "date": "2026-11-28",
@@ -17111,6 +17351,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+            "platform": "tiktok",
+            "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
           },
           {
             "url": "https://www.youtube.com/watch?v=wevzCHubINM",
@@ -19017,16 +19287,6 @@
         "postDate": "2026-07-23",
         "more": 0,
         "fancams": [
-          {
-            "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-            "platform": "tiktok",
-            "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-            "uploader": "action.idol",
-            "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-            "kind": "group",
-            "status": "approved",
-            "song": "Booth"
-          },
           {
             "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
             "platform": "youtube",

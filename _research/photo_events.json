@@ -1211,8 +1211,8 @@
   "evidence": "Location: Donki Mall Thonglor (Donki mascot shopfront) = Girl Manifest venue; kaori pink ribbon matches Girl Manifest ref c117"
  },
  "kwankaw:HYm9FymasAAKc41": {
-  "event": "girl-manifest-oct-nov-nov-2026",
-  "kind": "event",
+  "event": null,
+  "kind": "promo",
   "confidence": 0.85,
   "status": "approved",
   "evidence": "Sailor uniform in front of a white Christmas tree set; themed studio-style promo shoot, not an event photo."
@@ -1272,6 +1272,62 @@
   "confidence": 0.82,
   "status": "approved",
   "evidence": "White lace blouse with bow, white lace headpiece and layered white skirt match the all-white Rina Izuta costume; same shoot as the other Dec 4 photos."
+ },
+ "ao:HYnMz6ia4AANqCa": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "opus",
+  "evidence": "Shoot/location match: same white flocked Christmas tree + navy cross-tie sailor as the Master-approved 12-03 Girl Manifest set (HYm9...); Ao glasses + blonde bangs as in her 12-03 photo. Media id = upload 2026-12-03 11:53 UTC, before the 12-05/12-06 events; Rina Izuta/Maruya/HatoBito costumes differ."
+ },
+ "kamii:HYnQBRSa8AA7XfP": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Shoot/location match: same Christmas tree + sailor as the Master-approved 12-03 Girl Manifest set (HYm9...); Kamii star face stickers, gold clips, white side ribbons. Media id = upload 2026-12-03 12:07 UTC, before the 12-05/12-06 events; other candidates' costumes differ."
+ },
+ "kaori:HYnKwinakAA2pq0": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Shoot/location match: same Christmas tree + sailor as the Master-approved 12-03 Girl Manifest set (HYm9...); Kaori pink heart clips. Media id = upload 2026-12-03 11:44 UTC, before the 12-05/12-06 events; other candidates' costumes differ."
+ },
+ "kwankaw:HYnMWmob0AAFhLC": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Hair match: twin braids with blue ribbons, the same as Master-confirmed HYm9FymasAAKc41 ('Kwankaw sailor = Girl Manifest Oct & Nov'), with the same tree backdrop. Media id = upload 2026-12-03 11:51 UTC, before the 12-05/12-06 events."
+ },
+ "love:HYnLoxibIAA28zu": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Hair match: green ribbon, as in Girl Manifest solo ref c229 and her approved 12-03 photo (same wink pose, same tree). Media id = upload 2026-12-03 11:47 UTC, before the 12-05/12-06 events; other candidates' costumes differ."
+ },
+ "queen:HYnMaoGaoAAIbqv": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Shoot/location match: same Christmas tree + sailor as the Master-approved 12-03 Girl Manifest set (HYm9...); Queen lilac side bows. Media id = upload 2026-12-03 11:51 UTC, before the 12-05/12-06 events; other candidates' costumes differ."
+ },
+ "tanoon:HYnL6WXbEAARfFw": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Hair match: glasses + twin tails with white ties, as in Girl Manifest ref c228; same tree as the approved 12-03 set. Media id = upload 2026-12-03 11:49 UTC, before the 12-05/12-06 events."
+ },
+ "yu-chan:HYnM3zsagAAc4-K": {
+  "event": "girl-manifest-oct-nov-nov-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Hair match: round glasses with hair tied back, as in Girl Manifest ref c146; same tree as the approved 12-03 set. Media id = upload 2026-12-03 11:53 UTC, before the 12-05/12-06 events."
  },
  "ao:HR2PgZrasAADb0z": {
   "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",

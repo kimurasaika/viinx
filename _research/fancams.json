@@ -211,21 +211,6 @@
    "status": "approved"
   },
   {
-   "cid": "c013",
-   "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
-   "platform": "tiktok",
-   "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
-   "uploader": "action.idol",
-   "upload_date": "20260721",
-   "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
-   "kind": "group",
-   "members": [],
-   "confidence": 0.75,
-   "evidence": "Idol walk-back clip at the venue (not backstage): Kamii in uniform with red strawberry hair clip matching her 07-19 Strawberry Memory card; category (walk-back) is borderline.",
-   "by": "opus",
-   "status": "approved"
-  },
-  {
    "cid": "c092",
    "url": "https://www.youtube.com/watch?v=mH0qXa-B-bI",
    "platform": "youtube",
@@ -284,6 +269,23 @@
    "evidence": "Title/description gives date and event/venue.",
    "by": "sonnet",
    "status": "approved"
+  },
+  {
+   "cid": "c013",
+   "url": "https://www.tiktok.com/@action.idol/video/7664808105577942293",
+   "platform": "tiktok",
+   "title": "ไอดอลเดินกลับ - Viinx เวอร์ชั่นใหม่ น่ารักสดใสมากๆ มีน้องคามิด้วยยย @...",
+   "uploader": "action.idol",
+   "upload_date": "20260721",
+   "event": "a-lot-of-tone-presents-a-straewberry-memory-gorya-seitan-sei-",
+   "kind": "solo",
+   "members": [
+    "kamii"
+   ],
+   "confidence": 0.75,
+   "evidence": "Idol walk-back clip at the venue (not backstage): Kamii in uniform with red strawberry hair clip matching her 07-19 Strawberry Memory card; category (walk-back) is borderline.",
+   "by": "opus",
+   "status": "rejected"
   },
   {
    "cid": "c129",
@@ -4324,6 +4326,51 @@
    "status": "approved"
   },
   {
+   "cid": "c560",
+   "url": "https://www.tiktok.com/@ashura_light/video/7715680495085817094",
+   "platform": "tiktok",
+   "title": "261122 Viinx - Vacation @ HatoBito no Ai - Lot Of Live #viinx ",
+   "uploader": "ashura_light",
+   "upload_date": "20261205",
+   "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title 261122 HatoBito no Ai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c562",
+   "url": "https://www.tiktok.com/@ashura_light/video/7715678715992198406",
+   "platform": "tiktok",
+   "title": "261122 Viinx - Aiyaa (อายอะ) @ HatoBito no Ai - Lot Of Live #viinx ",
+   "uploader": "ashura_light",
+   "upload_date": "20261205",
+   "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title 261122 HatoBito no Ai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c563",
+   "url": "https://www.tiktok.com/@ashura_light/video/7715678610656365825",
+   "platform": "tiktok",
+   "title": "261122 Viinx - Viinx102 @ HatoBito no Ai - Lot Of Live #viinx ",
+   "uploader": "ashura_light",
+   "upload_date": "20261205",
+   "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title 261122 HatoBito no Ai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
    "cid": "c040",
    "url": "https://www.tiktok.com/@kuanote69/video/7711882737799515398",
    "platform": "tiktok",
@@ -4440,6 +4487,23 @@
    "confidence": 0.82,
    "evidence": "Kwankaw in pink maid costume with VIINX logo screen, same look as Hatobito no Ai 11-22 group clip c290; upload 11-25.",
    "by": "opus",
+   "status": "approved"
+  },
+  {
+   "cid": "c561",
+   "url": "https://www.tiktok.com/@ashura_light/video/7715680342132149510",
+   "platform": "tiktok",
+   "title": "261122 (Kaori Fancam) Viinx - Altair @ HatoBito no Ai - Lot Of Live #...",
+   "uploader": "ashura_light",
+   "upload_date": "20261205",
+   "event": "hatobito-double-special-single-event-hatobito-no-ai-nov-2026",
+   "kind": "solo",
+   "members": [
+    "kaori"
+   ],
+   "confidence": 0.9,
+   "evidence": "Title 261122 Kaori Fancam at HatoBito no Ai.",
+   "by": "sonnet",
    "status": "approved"
   },
   {
@@ -4689,6 +4753,247 @@
    "confidence": 0.86,
    "evidence": "White outfit on pink LED at Street Hall matches Rina Izuta Birthday Stage 11-29 (c234); upload 12-02.",
    "by": "opus",
+   "status": "approved"
+  },
+  {
+   "cid": "c564",
+   "url": "https://www.tiktok.com/@lattetay.p/video/7714303921522609415",
+   "platform": "tiktok",
+   "title": "@kwankaw.viinx 261129 Rina Izuta Birthday Stage 🎂 📸✨ # #viinx #kwanka...",
+   "uploader": "lattetay.p",
+   "upload_date": "20261201",
+   "event": "rina-izuta-birthday-stage-nov-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.9,
+   "evidence": "Caption 261129 Rina Izuta Birthday Stage + @kwankaw.viinx; on-stage outfit (white puff-sleeve blouse, arm warmers, polka-dot tiered skirt, white hair clip) is identical to Kwankaw's 11-29 card photo x_HYnG_IIaAAADsvt.",
+   "by": "opus",
+   "status": "approved"
+  },
+  {
+   "cid": "c551",
+   "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+   "platform": "youtube",
+   "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+   "uploader": "Vinx Expedition Journals",
+   "upload_date": "20261205",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title names Anime Fun Fair 5 Dec 2026; thumbnail shows group on MCC Hall stage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c552",
+   "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+   "platform": "youtube",
+   "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+   "uploader": "PropsOps CosplaySite",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.85,
+   "evidence": "Description names Anime Fun Fair MCC Hall The Mall Bangkae; VIINX only appeared 5 Dec.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c565",
+   "url": "https://www.tiktok.com/@phatrisw1xw/video/7716422177536429330",
+   "platform": "tiktok",
+   "title": "261205 Ao VIINX - Altair #aoviinx #viinx #fancam #thaiidol #idol",
+   "uploader": "phatrisw1xw",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "solo",
+   "members": [
+    "ao"
+   ],
+   "confidence": 0.92,
+   "evidence": "Title 261205 Ao fancam, Anime Fun Fair date.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c566",
+   "url": "https://www.tiktok.com/@phatrisw1xw/video/7716420950266334471",
+   "platform": "tiktok",
+   "title": "261205 Ao VIINX - Vacation #aoviinx #viinx #fancam #thaiidol #idol",
+   "uploader": "phatrisw1xw",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "solo",
+   "members": [
+    "ao"
+   ],
+   "confidence": 0.92,
+   "evidence": "Title 261205 Ao fancam, Anime Fun Fair date.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c567",
+   "url": "https://www.tiktok.com/@phatrisw1xw/video/7716419657560837383",
+   "platform": "tiktok",
+   "title": "261205 Love VIINX - VIINX 102 #loveviinx #viinx #fancam #thaiidol #idol",
+   "uploader": "phatrisw1xw",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "solo",
+   "members": [
+    "love"
+   ],
+   "confidence": 0.92,
+   "evidence": "Title 261205 Love fancam, Anime Fun Fair date.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c568",
+   "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418369171541255",
+   "platform": "tiktok",
+   "title": "261205 Tanoon VIINX - Aiyaa #tanoonviinx #viinx #fancam #thaiidol #idol",
+   "uploader": "phatrisw1xw",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.92,
+   "evidence": "Title 261205 Tanoon fancam, Anime Fun Fair date.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c569",
+   "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418363601390866",
+   "platform": "tiktok",
+   "title": "261205 Love VIINX - Cheki #loveviinx #viinx #fancam #thaiidol #idol",
+   "uploader": "phatrisw1xw",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "solo",
+   "members": [
+    "love"
+   ],
+   "confidence": 0.88,
+   "evidence": "Title 261205 Love Cheki, Anime Fun Fair date.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c570",
+   "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418330067799304",
+   "platform": "tiktok",
+   "title": "261205 Tanoon VIINX - Cheki #tanoonviinx #viinx #fancam #thaiidol #idol",
+   "uploader": "phatrisw1xw",
+   "upload_date": "20261207",
+   "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.88,
+   "evidence": "Title 261205 Tanoon Cheki, Anime Fun Fair date.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c553",
+   "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+   "platform": "youtube",
+   "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+   "uploader": "Vinx Expedition Journals",
+   "upload_date": "20261206",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title names Sugar Kiss Miu Seitan-Sai 6 Dec 2026; thumbnail shows group on Lot of Live stage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c555",
+   "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+   "platform": "youtube",
+   "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+   "uploader": "Ashura Light",
+   "upload_date": "20261206",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.92,
+   "evidence": "Title 261206 Sugar Kiss Miu Seitan-Sai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c556",
+   "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+   "platform": "youtube",
+   "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+   "uploader": "Ashura Light",
+   "upload_date": "20261206",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.92,
+   "evidence": "Title 261206 Sugar Kiss Miu Seitan-Sai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c557",
+   "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+   "platform": "youtube",
+   "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+   "uploader": "Ashura Light",
+   "upload_date": "20261206",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.92,
+   "evidence": "Title 261206 Sugar Kiss Miu Seitan-Sai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c558",
+   "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+   "platform": "youtube",
+   "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+   "uploader": "Ashura Light",
+   "upload_date": "20261206",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.92,
+   "evidence": "Title 261206 Sugar Kiss Miu Seitan-Sai at Lot Of Live.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c554",
+   "url": "https://www.youtube.com/watch?v=77oPRNCU0Wc",
+   "platform": "youtube",
+   "title": "VIINX - Tanoon - Sugar Kiss Miu Seitan-sai",
+   "uploader": "IDOL Super Live",
+   "upload_date": "20261206",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.85,
+   "evidence": "Title names Tanoon at Sugar Kiss Miu Seitan-Sai, uploaded 6 Dec.",
+   "by": "sonnet",
    "status": "approved"
   }
  ]

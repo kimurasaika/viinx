@@ -69,7 +69,9 @@ def main():
         except json.JSONDecodeError:
             entries = []
         for x in entries:
-            u = (x.get("url") or "").split("?")[0]
+            if not x:
+                continue
+            u =(x.get("url") or "").split("?")[0]
             try:
                 posted = dt.datetime.fromtimestamp(int(u.rsplit("/", 1)[1]) >> 32).date()
             except ValueError:

@@ -710,5 +710,41 @@
     "end": "2026-11-29T14:30:00+07:00"
    }
   ]
+ },
+ {
+  "slug": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "name": "A Lot Of Tone : ANIME FUN FAIR",
+  "date": "2026-12-05",
+  "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+  "programs": [
+   {
+    "type": "Stage",
+    "start": "2026-12-05T15:30:00+07:00",
+    "end": "2026-12-05T15:50:00+07:00"
+   },
+   {
+    "type": "Booth",
+    "start": "2026-12-05T18:00:00+07:00",
+    "end": "2026-12-05T19:00:00+07:00"
+   }
+  ]
+ },
+ {
+  "slug": "sugar-kiss-miu-seitan-sai-dec-2026",
+  "name": "Sugar Kiss : Miu Seitan-Sai",
+  "date": "2026-12-06",
+  "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+  "programs": [
+   {
+    "type": "Stage",
+    "start": "2026-12-06T13:20:00+07:00",
+    "end": "2026-12-06T13:40:00+07:00"
+   },
+   {
+    "type": "Booth",
+    "start": "2026-12-06T14:10:00+07:00",
+    "end": "2026-12-06T15:40:00+07:00"
+   }
+  ]
  }
 ]
