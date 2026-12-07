@@ -5,11 +5,19 @@ import { getSite, ICS_FEED } from '../lib/data.js';
 const site = await getSite();
 import pastRaw from '../../_research/viinx_events.json';
 import fancamData from '../../_research/fancams.json';
+import songOf from '../../_research/fancam_songs.json';
+import { members } from '../lib/data.js';
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Bangkok' });
 const clipsByEvent = {};
 for (const c of fancamData.clips) if (c.status !== 'rejected') (clipsByEvent[c.event] ||= []).push(c);
 const clipCount = Object.fromEntries(Object.entries(clipsByEvent).map(([k, v]) => [k, v.length]));
 const PLATFORM = { youtube: 'YouTube', tiktok: 'TikTok' };
+const memberName = Object.fromEntries(members.map((m) => [m.slug, m.name]));
+// clip label: who is in it (whole group / one member's fancam / unit) + song when known
+const KIND_ORDER = { group: 0, unit: 1, solo: 2 };
+const whoOf = (c) => c.kind === 'group' ? 'ทั้งวง' : `${c.kind === 'unit' ? 'ยูนิต' : 'Fancam'} ${(c.members || []).map((m) => memberName[m] || m).join(' & ')}`;
+const songFor = (c) => songOf[c.cid]?.song;
+for (const list of Object.values(clipsByEvent)) list.sort((a, b) => (KIND_ORDER[a.kind] ?? 3) - (KIND_ORDER[b.kind] ?? 3) || whoOf(a).localeCompare(whoOf(b)));
 const fmt = (d) => new Date(d + 'T12:00:00+07:00').toLocaleDateString('th-TH-u-ca-gregory', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: 'numeric', weekday: 'short' });
 const hm = (t) => t.slice(11, 16);
 const past = pastRaw.filter((e) => e.date < today).sort((a, b) => b.date.localeCompare(a.date));
@@ -61,7 +69,7 @@ const jsonLd = {
                   <summary class="chip small">🎥 {clipCount[e.slug]} คลิป</summary>
                   <ul>
                     {clipsByEvent[e.slug].map((c, k) => (
-                      <li><a class="chip small" href={c.url} rel="noopener" target="_blank" title={`${c.title} — ${c.uploader}`}>▶ {PLATFORM[c.platform] || 'คลิป'} {k + 1} · {c.uploader}</a></li>
+                      <li><a class="chip small" href={c.url} rel="noopener" target="_blank" title={`${c.title} — ${c.uploader}`}>▶ <strong>{whoOf(c)}</strong>{songFor(c) && <> · <strong class="clip-song">{songFor(c)}</strong></>} <span class="muted">· {PLATFORM[c.platform] || 'คลิป'} · {c.uploader}</span></a></li>
                     ))}
                   </ul>
                 </details>

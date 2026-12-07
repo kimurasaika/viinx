@@ -39,6 +39,13 @@ batch_<tag>_<i>.json, output matches_<tag>_<i>.json."
 When all are done: `python -I -X utf8 scripts/fancam_batches.py --opus` -> `opus_input_<tag>.json`; spawn one Opus
 agent per ~40 items: "Read OPUS_TT_BRIEF.md and follow it; input opus_input_<tag>.json, output opus_<tag>.json"
 (split the input file first if larger). Then `python -I -X utf8 scripts/fancam_finalize.py`.
+Songs: `python -I -X utf8 scripts/fancam_songs_fetch.py` (yt-dlp metadata for new YouTube clips) then
+`python -I -X utf8 scripts/fancam_songs.py --show` -> `_research/fancam_songs.json`. Rules: song name in title;
+>= 400 s = "ทั้งเซ็ต"; walk-back / after-booth / cheki = "Booth" (Master 2026-12-07); clips it cannot decide stay
+blank (no song shown) - never guess. A new song needs a regex in SONGS and its date range in
+scripts/fancam_songs_audio.py ERAS. Optional for undecided clips from before Oct 2026 only: audio match
+(scripts/fancam_songs_audio.py, audio in E:\viinx-audio); with 4+ songs in the setlist it is unreliable (4/13).
+Hand decisions go in songs/manual.json.
 
 ## 5. Match photos (only if step 2 added photos)
 `python -I -X utf8 scripts/build_data.py` FIRST (photo_prep reads the photo list from members.json), then

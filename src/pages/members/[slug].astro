@@ -18,7 +18,16 @@ const jsonLd = {
 const e_slug = (e) => e.url.split('/').pop();
 // first 12 event cards show straight away; the rest are hidden until "ดูงานทั้งหมด" (lighter first load)
 const EVENTS_FIRST = 12;
-const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title: f.title, uploader: f.uploader });
+const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title: f.song ? `${f.song} · ${f.title}` : f.title, uploader: f.uploader });
+// chip text: short song name when known (e.g. "Aiyaa", "ทั้งเซ็ต", "Booth"), else platform + number
+const shortSong = (s) => s && s.replace(/\s*\((Cover|อายอะ)\)/g, '');
+const plat = (f) => (f.platform === 'tiktok' ? 'TikTok' : f.url.includes('/shorts/') ? 'Shorts' : 'YT');
+const base = (f) => (f.song ? `${shortSong(f.song)} · ${plat(f)}` : plat(f));
+// number a chip only when its text would repeat inside the same list (or the song is unknown)
+const chipText = (f, n, list) => {
+  const same = list.filter((x) => base(x) === base(f));
+  return !f.song || same.length > 1 ? `${base(f)} ${same.indexOf(f) + 1}` : base(f);
+};
 ---
 <Base title={`${m.name} (${m.nameTh})`} description={`${m.name} ${m.nameTh} สมาชิกวง VIINX: รูปทางการ ช่องทางติดตาม X/IG/TikTok`} image={m.cover} jsonLd={jsonLd}>
   <div data-member={m.slug}>
@@ -72,16 +81,16 @@ const clipData = (f) => JSON.stringify({ url: f.url, platform: f.platform, title
                   <div class="evlinks fancams">
                     <span class="muted small">{label}</span>
                     {list.slice(0, 4).map((f, i) => (
-                      <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
-                        {f.platform === 'tiktok' ? 'TikTok' : f.url.includes('/shorts/') ? 'Shorts' : 'YT'} {i + 1}
+                      <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.song ? f.song + ' · ' : ''}${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
+                        {chipText(f, i + 1, list)}
                       </a>
                     ))}
                     {list.length > 4 && (
                       <details class="more-clips">
                         <summary class="chip">+{list.length - 4}</summary>
                         {list.slice(4).map((f, i) => (
-                          <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
-                            {f.platform === 'tiktok' ? 'TikTok' : f.url.includes('/shorts/') ? 'Shorts' : 'YT'} {i + 5}
+                          <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.song ? f.song + ' · ' : ''}${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
+                            {chipText(f, i + 5, list)}
                           </a>
                         ))}
                       </details>

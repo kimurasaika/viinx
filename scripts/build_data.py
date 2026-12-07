@@ -290,11 +290,16 @@ for mem in members:
 FANCAMS = RES / "fancams.json"
 if FANCAMS.exists():
     clips = [c for c in json.loads(FANCAMS.read_text(encoding="utf-8"))["clips"] if c.get("status") != "rejected"]
+    # song per clip from scripts/fancam_songs.py (missing = unknown, show no song)
+    SONGS_F = RES / "fancam_songs.json"
+    song_of = {k: v["song"] for k, v in json.loads(SONGS_F.read_text(encoding="utf-8")).items()} if SONGS_F.exists() else {}
+    for c in clips:
+        c["song"] = song_of.get(c["cid"])
     for mem in members:
         for card in mem["eventSets"]:
             slugs = {e["url"].rsplit("/", 1)[1] for e in card["events"]}
             card["fancams"] = [
-                {k: c.get(k) for k in ("url", "platform", "title", "uploader", "event", "kind", "status")}
+                {k: c.get(k) for k in ("url", "platform", "title", "uploader", "event", "kind", "status", "song")}
                 for c in clips
                 if c["event"] in slugs and (c["kind"] == "group" or mem["slug"] in c["members"])
             ]
