@@ -102,14 +102,15 @@ button{{background:#1b1734;color:#f1eefc;border:1px solid #3a3366;border-radius:
 #bar{{position:fixed;bottom:0;left:0;right:0;background:#1b1734;padding:.7rem 1.5rem;border-top:1px solid #3a3366}}
 </style>
 <h1>VIINX fancam audit</h1>
-<p class="small">{len(clips)} คลิป · รอ Opus {len(pending)} · คลิกปุ่ม ✅/❌ ต่อคลิป (บันทึกในเบราว์เซอร์อัตโนมัติ) แล้วกด Export ·
+<p class="small">{len(clips)} คลิป · <b style="color:#f6a8d8">ยังไม่ตรวจ {sum(c['cid'] not in decisions for c in clips)}</b> · รอ Opus {len(pending)} · คลิกปุ่ม ✅/❌ ต่อคลิป (บันทึกในเบราว์เซอร์อัตโนมัติ) แล้วกด Export ·
 * = การ์ดนั้นครอบคลุมหลายงาน</p>
 {"".join(rows)}
 <div id="bar"><button id="exp">⬇ Export audit_decisions.json</button> <span id="cnt"></span>
- <label class="small"><input type="checkbox" id="hide"> ซ่อนอันที่ตรวจแล้ว</label>
+ <label class="small"><input type="checkbox" id="hide" checked> ซ่อนอันที่ตรวจแล้ว</label>
  <label class="small"><input type="checkbox" id="low"> เฉพาะที่ Opus ตรวจ / ไม่มั่นใจ</label></div>
 <script>
-const KEY='viinx-fancam-audit', d=JSON.parse(localStorage.getItem(KEY)||'{{}}');
+const KEY='viinx-fancam-audit', SEED={json.dumps(decisions, ensure_ascii=False)};
+const d={{...SEED,...JSON.parse(localStorage.getItem(KEY)||'{{}}')}};  // saved decisions + this browser's
 const save=()=>{{localStorage.setItem(KEY,JSON.stringify(d));paint()}};
 function paint(){{document.querySelectorAll('.clip').forEach(el=>{{const x=d[el.dataset.cid];
  el.classList.toggle('ok',!!x&&x.ok===true);el.classList.toggle('ng',!!x&&x.ok===false);

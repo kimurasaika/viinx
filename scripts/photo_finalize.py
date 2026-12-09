@@ -95,10 +95,11 @@ select{{width:100%;margin-top:.3rem;font-size:12px}}
 เทียบชุดในรูปกับคลิปอ้างอิงด้านบนของแต่ละงาน · บันทึกในเบราว์เซอร์อัตโนมัติ</p>
 {"".join(rows)}
 <div id="bar"><button id="exp">⬇ Export photo_audit_decisions.json</button> <span id="cnt"></span>
- <label class="small"><input type="checkbox" id="hide"> ซ่อนอันที่ตรวจแล้ว</label>
+ <label class="small"><input type="checkbox" id="hide" checked> ซ่อนอันที่ตรวจแล้ว</label>
  <label class="small"><input type="checkbox" id="low"> เฉพาะที่ไม่มั่นใจ</label></div>
 <script>
-const KEY='viinx-photo-audit', d=JSON.parse(localStorage.getItem(KEY)||'{{}}');
+const KEY='viinx-photo-audit', SEED={json.dumps(audit, ensure_ascii=False)};
+const d={{...SEED,...JSON.parse(localStorage.getItem(KEY)||'{{}}')}};  // saved decisions + this browser's
 const save=()=>{{localStorage.setItem(KEY,JSON.stringify(d));paint()}};
 function paint(){{document.querySelectorAll('.ph').forEach(el=>{{const x=d[el.dataset.pid];
  el.classList.toggle('ok',!!x&&x.ok===true&&!x.event);el.classList.toggle('ng',!!x&&x.ok===false);el.classList.toggle('fx',!!x&&!!x.event);
