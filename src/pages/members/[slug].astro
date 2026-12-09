@@ -135,6 +135,48 @@ const chipText = (f, n, list) => {
     <p style="text-align:center;margin-top:1rem"><button type="button" class="chip" id="show-all-events">ดูงานทั้งหมด ({m.eventSets.length})</button></p>
   )}
 
+  {(m.clipOnly?.length ?? 0) > 0 && (
+    <>
+      <h2 style="margin-top:2rem">fancam งานที่ยังไม่มีรูป ({m.clipOnly.length})</h2>
+      <p class="muted small">งานที่มีคลิปของ {m.name} แล้ว แต่วงยังไม่ได้ลงรูปงานนั้น</p>
+      <div class="grid events">
+        {m.clipOnly.map((c) => {
+          const e = c.events[0];
+          return (
+            <article class="evcard cliponly">
+              <div class="evbody">
+                <p class="evname"><a href={e.url} rel="noopener">{e.name}</a><span class="muted small"> · {e.date}</span></p>
+                {e.venue && <p class="muted small">{e.venue}</p>}
+                <div class="evclips">
+                  {[['fancam', c.fancams.filter((f) => f.kind !== 'group')], ['คลิปทั้งวง', c.fancams.filter((f) => f.kind === 'group')]].map(([label, list]) => list.length > 0 && (
+                    <div class="evlinks fancams">
+                      <span class="muted small">{label}</span>
+                      {list.slice(0, 4).map((f, i) => (
+                        <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.song ? f.song + ' · ' : ''}${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
+                          {chipText(f, i + 1, list)}
+                        </a>
+                      ))}
+                      {list.length > 4 && (
+                        <details class="more-clips">
+                          <summary class="chip">+{list.length - 4}</summary>
+                          {list.slice(4).map((f, i) => (
+                            <a class="chip fancam clip-chip" href={f.url} rel="noopener" title={`${f.song ? f.song + ' · ' : ''}${f.title} — ${f.uploader}`} data-clip={clipData(f)}>
+                              {chipText(f, i + 5, list)}
+                            </a>
+                          ))}
+                        </details>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </>
+  )}
+
   <details style="margin-top:2rem">
   <summary><h2 style="display:inline">รูปทั้งหมด ({m.photos.length})</h2></summary>
   <div class="grid photos">

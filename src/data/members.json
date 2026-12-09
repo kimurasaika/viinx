@@ -2268,7 +2268,489 @@
       "https://pbs.twimg.com/media/HQtVYtkaAAAiSA9?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNmpeYbYAAjMvq?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUpr2n1bUAAmTlX?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUpr2n1bUAAmTlX?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7716734929480027393",
+            "platform": "tiktok",
+            "title": "@青/Aotan 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #aoviinx",
+            "uploader": "lattetay.p",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716422177536429330",
+            "platform": "tiktok",
+            "title": "261205 Ao VIINX - Altair #aoviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716420950266334471",
+            "platform": "tiktok",
+            "title": "261205 Ao VIINX - Vacation #aoviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=F9uIrJy8apc",
+            "platform": "youtube",
+            "title": "Ao Viinx Fancam 2026 November 1 Viinx - Altair #viinx #aoviinx",
+            "uploader": "RedRoof777",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "RinRin Birthday Stage",
+            "date": "2026-10-25",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/rinrin-birthday-stage-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=MtChh1wQDsM",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ OURS My universe, Because of you Lot Of Live, 3rd Floor Phenix Pratunam 25/10/2026",
+            "uploader": "nate lely",
+            "event": "rinrin-birthday-stage-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4lnSljzPabg",
+            "platform": "youtube",
+            "title": "ViiNX - OURS My Universe, Because of You (RinRin Birthday Stage) - 25 October 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "rinrin-birthday-stage-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Girl Manifest : SEPTEMBER",
+            "date": "2026-09-06",
+            "venue": "Donki Hall, 4th Fl. Donki Mall Thonglor",
+            "url": "https://idoltrack.thaicyberpoint.com/event/girl-manifest-september"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qlmNYASiQEk",
+            "platform": "youtube",
+            "title": "ViiNX - Girl Manifest September - 6 September 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "girl-manifest-september",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=WS7ZuleUIyQ",
+            "platform": "youtube",
+            "title": "260906 Viinx - Aiyaa (อายอะ) @ Girl Manifest : September - Donki Mall Thonglor",
+            "uploader": "Ashura Light",
+            "event": "girl-manifest-september",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "IC45 Birthday Stage 2026 : July and Fah’s Special Day",
+            "date": "2026-07-26",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/ic45-birthday-stage-2026-july-and-fahs-special-day"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Kj3wJsxqYHY",
+            "platform": "youtube",
+            "title": "VIINX - IC45 Birthday Stage : 2026 : July",
+            "uploader": "IDOL Super Live",
+            "event": "ic45-birthday-stage-2026-july-and-fahs-special-day",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "⎡ Brace Yourself : My Love Story ⎦ PEACH YOU Comeback Stage",
+            "date": "2026-07-25",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/brace-yourself-my-love-story-peach-you-comeback-stage"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=uI4275rSL1c",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Brace Yourself : My Love Story The Street Ratchada 25/07/2026",
+            "uploader": "nate lely",
+            "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "kamii",
@@ -4683,7 +5165,527 @@
       "https://pbs.twimg.com/media/HQtVJ4CaoAArex2?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNmdYdaMAAZkq2?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUpr8IGbQAAfCdq?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUpr8IGbQAAfCdq?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=TDxHda9MGVk",
+            "platform": "youtube",
+            "title": "[ Kamii ViiNX FULL STAGE FANCAM ] | REBORN : Into a New Me",
+            "uploader": "Warot NPS",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=YqcvUjn4eUY",
+            "platform": "youtube",
+            "title": "Kaori & Kami VIINX | Altair | Melody of Life 17 20261017",
+            "uploader": "Goko777",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "unit",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=160InZ7STi0",
+            "platform": "youtube",
+            "title": "Kami & Tanoon VIINX | VIINX 102 | Melody of Life 17 20261017",
+            "uploader": "Goko777",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "unit",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NCY3RYpfEzE",
+            "platform": "youtube",
+            "title": "[Kami Fancam] Viinx : VACATION @ Melody of Life 17 (261017) [4K60fps]",
+            "uploader": "Ritthi Waysideota",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JSZeqz2yUjA",
+            "platform": "youtube",
+            "title": "[Kami Fancam] Viinx : Altair @ Melody of Life 17 (261017) [4K60fps]",
+            "uploader": "Ritthi Waysideota",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6O79kQ6QwWk",
+            "platform": "youtube",
+            "title": "[Kami Fancam] Viinx : Viinx102 @ Melody of Life 17 (261017) [4K60fps]",
+            "uploader": "Ritthi Waysideota",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=GTUn1-sFzYU",
+            "platform": "youtube",
+            "title": "[Kami Fancam] Viinx : Aiyaa (อายอะ) @ Melody of Life 17 (261017) [4K60fps]",
+            "uploader": "Ritthi Waysideota",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone PRESENTS REBELLION KNIGHTRES REBIIRTH EVENT",
+            "date": "2026-08-09",
+            "venue": "Infinicity Hall, 5 Fl. Siam Paragon",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-presents-rebellion-knightres-rebiirth-event"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=oBegoq9snHM",
+            "platform": "youtube",
+            "title": "ViiNX - Rebellion [Knightres Rebirth] 9 August 2026",
+            "uploader": "Santi Srinil",
+            "event": "a-lot-of-tone-presents-rebellion-knightres-rebiirth-event",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone Presents \"𝗖𝗼𝗺𝗲 𝗥𝗮𝗶𝗻 𝗼𝗿 𝗦𝗵𝗶𝗻𝗲\" Mobile • Kana • Donut SEITAN-SAI",
+            "date": "2026-08-08",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-presents-mobile-kana-donut-seitan-sai"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=FNPYu_xVI-g",
+            "platform": "youtube",
+            "title": "ViiNX - Come Rain or Shine (Mobile, Kana, Donut Seitan-sai) 8 Augusy 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=FS1ToiCYSYs",
+            "platform": "youtube",
+            "title": "VIINX | \"𝗖𝗼𝗺𝗲 𝗥𝗮𝗶𝗻 𝗼𝗿 𝗦𝗵𝗶𝗻𝗲\" Mobile • Kana • Donut SEITAN-SAI [08 08 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=dLd7opECuGE",
+            "platform": "youtube",
+            "title": "VIINX - Come Rain or Come Shine",
+            "uploader": "IDOL Super Live",
+            "event": "a-lot-of-tone-presents-mobile-kana-donut-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "『 Ichiban IDOL! Vol.22 』",
+            "date": "2026-07-11",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/ichiban-idol-vol22"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=tNfE8YeFLXs",
+            "platform": "youtube",
+            "title": "20260711 :: VIINX :: Ichiban Idol Vol.22",
+            "uploader": "Caveman Discovery 4311",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vikmK7FTKWk",
+            "platform": "youtube",
+            "title": "ViiNX - Ichiban Idol Vol.22 (11 July 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JhS71a3Sj48",
+            "platform": "youtube",
+            "title": "VIINX - Ichiban IDOL Vol.22",
+            "uploader": "IDOL Super Live",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bN5xO_Cz9Aw",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Ichiban IDOL! Vol.22 LOT OF LIVE, 3rd Floor Phenix Pratunam 11.07.2026",
+            "uploader": "nate lely",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "kaori",
@@ -7182,7 +8184,465 @@
       "https://pbs.twimg.com/media/HQtU1BdbcAAf5pZ?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNmjLuacAA8Xt3?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUprUJnbMAAC1_M?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUprUJnbMAAC1_M?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=kU1QLhwcgVc",
+            "platform": "youtube",
+            "title": "Kaori Viinx Fancam 2026 November 1 Viinx - อายอะ #viinx #kaoriviinx",
+            "uploader": "RedRoof777",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=YqcvUjn4eUY",
+            "platform": "youtube",
+            "title": "Kaori & Kami VIINX | Altair | Melody of Life 17 20261017",
+            "uploader": "Goko777",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "unit",
+            "status": "approved",
+            "song": "Altair"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-rzHxpupUlA",
+            "platform": "youtube",
+            "title": "260927 (Kaori Fancam) Viinx - Altair @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=GgZJJQ-7Bog",
+            "platform": "youtube",
+            "title": "260927 (Kaori Fancam) Viinx - Kanpeki Shugi de☆ (Cover) @ Thailand Hobby Festival 2026",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Kanpeki Shugi de☆ (Cover)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 Whisper of Spirits「魂の囁き」 RIKO & SERIN SEITAN-SAI",
+            "date": "2026-09-05",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=mMqwrGsnrBA",
+            "platform": "youtube",
+            "title": "260905 Viinx - Aiyaa (อายอะ) @ Whisper of Spirits - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=tSbaAPDJBCU",
+            "platform": "youtube",
+            "title": "260905 Viinx - Kanpeki Shugi de☆ (Cover) @ Whisper of Spirits - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "Kanpeki Shugi de☆ (Cover)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Vasa Seitan-Sai \"Lunar Meadow\"",
+            "date": "2026-08-23",
+            "venue": "G Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vasa-seitan-sai-lunar-meadow"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=6zXyCIPzlNs",
+            "platform": "youtube",
+            "title": "VIINX - Vasa Seitan-Sai - Lunar Meadow",
+            "uploader": "IDOL Super Live",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=9s2D_ER0uNY",
+            "platform": "youtube",
+            "title": "ViiNX - Vasa Seitan-Sai \"Lunar Meadow\" - 23 August 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=YUsJysaurCg",
+            "platform": "youtube",
+            "title": "20260823  |  VIINX  |  Vasa Seitan-Sai \"Lunar Meadow\"",
+            "uploader": "Caveman Discovery 4311",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=c4Ri-CRopwY",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Vasa Seitan-Sai 'Lunar Meadow' Phenix Pratunam 23/08/2026",
+            "uploader": "nate lely",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "Kanpeki Shugi de☆ (Cover)"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "kwankaw",
@@ -9389,7 +10849,603 @@
       "https://pbs.twimg.com/media/HQtVOzFbAAAIlMF?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNnAANbsAE5khq?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUprva-boAEdgpd?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUprva-boAEdgpd?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7716737678363872518",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #kwank...",
+            "uploader": "lattetay.p",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7716736832741854485",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #kwank...",
+            "uploader": "lattetay.p",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "さようなら SAYOUNARA",
+            "date": "2026-11-07",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sayounara-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=azcCw3XYCuI",
+            "platform": "youtube",
+            "title": "ViiNX - Sayounara (7 November 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sayounara-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NSsLzLjTi2g",
+            "platform": "youtube",
+            "title": "20261107  |  VIINX  |  SAYOUNARA",
+            "uploader": "Caveman Discovery 4311",
+            "event": "sayounara-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-qa93J0zlOE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ さようなら [SAYOUNARA] Lot Of Live, 3rd floor Phenix Pratunam 07/11/2026",
+            "uploader": "nate lely",
+            "event": "sayounara-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@action.idol/video/7705461743325252884",
+            "platform": "tiktok",
+            "title": "ไอดอลเดินกลับ - Viinx วิ้งค์สึ สดใสมากๆทุกคน เต้นอย่างแรง ลืมแท็กใครไ...",
+            "uploader": "action.idol",
+            "event": "sayounara-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Booth"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7704151697328737543",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261101 REBORN : Into a New Me Foremost • Fahmini Seita...",
+            "uploader": "lattetay.p",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Ichiban IDOL! Vol.26",
+            "date": "2026-10-31",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/ichiban-idol-vol26-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=0htZPS0Fmk8",
+            "platform": "youtube",
+            "title": "ViiNX - Ichiban Idol! Vol.26 (31 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "ichiban-idol-vol26-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-WPmByzr76s",
+            "platform": "youtube",
+            "title": "VIINX - Ichiban IDOL Vol.26",
+            "uploader": "IDOL Super Live",
+            "event": "ichiban-idol-vol26-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Welcome to Frieniverse — จักรวาลวันเกิดของเฟรนด์⋆⭒˚｡⋆☆",
+            "date": "2026-10-03",
+            "venue": "Donki Hall, 4th Fl. Donki Mall Thonglor",
+            "url": "https://idoltrack.thaicyberpoint.com/event/welcome-to-frieniverse"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=y5eHZGuyX2U",
+            "platform": "youtube",
+            "title": "VIINX | Friend’s 1st Seitan-Sai [03 10 2026] @DONKI Mall Thonglor",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "welcome-to-frieniverse",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=goiAZQqHLVg",
+            "platform": "youtube",
+            "title": "Viinx「ヴィンス」 \" Aiyaa ( อายอะ ) \" ( Kwankaw focus) Thailand Hobby Festival",
+            "uploader": "Ikari Ota",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=5SiWjcJTtKY",
+            "platform": "youtube",
+            "title": "Viinx「ヴィンス」 \" Altair \" ( Kwankaw focus) Thailand Hobby Festival",
+            "uploader": "Ikari Ota",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=k1sLtNzVcyU",
+            "platform": "youtube",
+            "title": "20260927 VIINX อายอะ Multicam Focus",
+            "uploader": "Bon Galleria",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3rjU4c391uM",
+            "platform": "youtube",
+            "title": "20260927 VIINX Altair Multicam Focus",
+            "uploader": "Bon Galleria",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=T6zgXyIxuUk",
+            "platform": "youtube",
+            "title": "Viinx「ヴィンス」 \" Kanpeki Syugide (完璧主義で☆) \" ( Kwankaw focus) Thailand Hobby Festival",
+            "uploader": "Ikari Ota",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Kanpeki Shugi de☆ (Cover)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone Presents \"𝒃𝒆𝒇𝒐𝒓𝒆 𝒎𝒊𝒅𝒏𝒊𝒈𝒉𝒕\" Chelsea • Nata SEITAN-SAI",
+            "date": "2026-09-19",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-presents-chelsea-nata-seitan-sai-"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=1oBFqfRumqw",
+            "platform": "youtube",
+            "title": "ViiNX - Before Midnight (Chealsea & Nata Seitan-sai) - 19 September 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-presents-chelsea-nata-seitan-sai-",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 Whisper of Spirits「魂の囁き」 RIKO & SERIN SEITAN-SAI",
+            "date": "2026-09-05",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=mMqwrGsnrBA",
+            "platform": "youtube",
+            "title": "260905 Viinx - Aiyaa (อายอะ) @ Whisper of Spirits - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=tSbaAPDJBCU",
+            "platform": "youtube",
+            "title": "260905 Viinx - Kanpeki Shugi de☆ (Cover) @ Whisper of Spirits - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
+            "kind": "group",
+            "status": "approved",
+            "song": "Kanpeki Shugi de☆ (Cover)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "CMJ Presents CASTELLA 1st COUPLING SONG: Tornado Festival",
+            "date": "2026-08-29",
+            "venue": "Volume Live House",
+            "url": "https://idoltrack.thaicyberpoint.com/event/cmj-presents-castella-1st-coupling-song-tornado-festival"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=sHQhgvs7HZQ",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Castella 1st Coupling Song ‘Tornado Festival’ Volume Livehouse 29/08/2026",
+            "uploader": "nate lely",
+            "event": "cmj-presents-castella-1st-coupling-song-tornado-festival",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "love",
@@ -11740,7 +13796,485 @@
       "https://pbs.twimg.com/media/HQtU_qia0AA60vn?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNm4ydaoAAdaUT?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUprG9EboAAg-R7?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUprG9EboAAg-R7?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716419657560837383",
+            "platform": "tiktok",
+            "title": "261205 Love VIINX - VIINX 102 #loveviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418363601390866",
+            "platform": "tiktok",
+            "title": "261205 Love VIINX - Cheki #loveviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Booth"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3cW7JC72DYE",
+            "platform": "youtube",
+            "title": "Love Viinx Fancam 2026 November 1 Viinx - VIINX102 #viinx #loveviinx",
+            "uploader": "RedRoof777",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Vasa Seitan-Sai \"Lunar Meadow\"",
+            "date": "2026-08-23",
+            "venue": "G Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vasa-seitan-sai-lunar-meadow"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=6zXyCIPzlNs",
+            "platform": "youtube",
+            "title": "VIINX - Vasa Seitan-Sai - Lunar Meadow",
+            "uploader": "IDOL Super Live",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=9s2D_ER0uNY",
+            "platform": "youtube",
+            "title": "ViiNX - Vasa Seitan-Sai \"Lunar Meadow\" - 23 August 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=YUsJysaurCg",
+            "platform": "youtube",
+            "title": "20260823  |  VIINX  |  Vasa Seitan-Sai \"Lunar Meadow\"",
+            "uploader": "Caveman Discovery 4311",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=c4Ri-CRopwY",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Vasa Seitan-Sai 'Lunar Meadow' Phenix Pratunam 23/08/2026",
+            "uploader": "nate lely",
+            "event": "vasa-seitan-sai-lunar-meadow",
+            "kind": "group",
+            "status": "approved",
+            "song": "Kanpeki Shugi de☆ (Cover)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "『 Ichiban IDOL! Vol.22 』",
+            "date": "2026-07-11",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/ichiban-idol-vol22"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=tNfE8YeFLXs",
+            "platform": "youtube",
+            "title": "20260711 :: VIINX :: Ichiban Idol Vol.22",
+            "uploader": "Caveman Discovery 4311",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vikmK7FTKWk",
+            "platform": "youtube",
+            "title": "ViiNX - Ichiban Idol Vol.22 (11 July 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JhS71a3Sj48",
+            "platform": "youtube",
+            "title": "VIINX - Ichiban IDOL Vol.22",
+            "uploader": "IDOL Super Live",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bN5xO_Cz9Aw",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Ichiban IDOL! Vol.22 LOT OF LIVE, 3rd Floor Phenix Pratunam 11.07.2026",
+            "uploader": "nate lely",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=rhpseS5mbHg",
+            "platform": "youtube",
+            "title": "Love VIINX | 20260711 | อายอะ",
+            "uploader": "Goko777",
+            "event": "ichiban-idol-vol22",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "queen",
@@ -14136,7 +16670,415 @@
       "https://pbs.twimg.com/media/HQtU7OTbsAAA9_r?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNnF74bwAArZWZ?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUprfZ9boAAY2vx?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUprfZ9boAAY2vx?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "⎡ Brace Yourself : My Love Story ⎦ PEACH YOU Comeback Stage",
+            "date": "2026-07-25",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/brace-yourself-my-love-story-peach-you-comeback-stage"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=uI4275rSL1c",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Brace Yourself : My Love Story The Street Ratchada 25/07/2026",
+            "uploader": "nate lely",
+            "event": "brace-yourself-my-love-story-peach-you-comeback-stage",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "『 Ichiban IDOL! Vol.22 』",
+            "date": "2026-07-11",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/ichiban-idol-vol22"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=tNfE8YeFLXs",
+            "platform": "youtube",
+            "title": "20260711 :: VIINX :: Ichiban Idol Vol.22",
+            "uploader": "Caveman Discovery 4311",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vikmK7FTKWk",
+            "platform": "youtube",
+            "title": "ViiNX - Ichiban Idol Vol.22 (11 July 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JhS71a3Sj48",
+            "platform": "youtube",
+            "title": "VIINX - Ichiban IDOL Vol.22",
+            "uploader": "IDOL Super Live",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bN5xO_Cz9Aw",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Ichiban IDOL! Vol.22 LOT OF LIVE, 3rd Floor Phenix Pratunam 11.07.2026",
+            "uploader": "nate lely",
+            "event": "ichiban-idol-vol22",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "tanoon",
@@ -16913,7 +19855,633 @@
       "https://pbs.twimg.com/media/HQtVE6zboAAK-X8?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNmaG1awAARETj?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUprkbpaUAArxa0?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUprkbpaUAArxa0?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=77oPRNCU0Wc",
+            "platform": "youtube",
+            "title": "VIINX - Tanoon - Sugar Kiss Miu Seitan-sai",
+            "uploader": "IDOL Super Live",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7717251249023831314",
+            "platform": "tiktok",
+            "title": "Vacation @tanoon.viinx  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418369171541255",
+            "platform": "tiktok",
+            "title": "261205 Tanoon VIINX - Aiyaa #tanoonviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418330067799304",
+            "platform": "tiktok",
+            "title": "261205 Tanoon VIINX - Cheki #tanoonviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Booth"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Seishin Kakumei THE RISE OF THE REVOLUTION SAGA DAI-SANSHŌ: RAKUEN「第三章：楽園」",
+            "date": "2026-11-08",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/seishin-kakumei-rakuen-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7711595415862349077",
+            "platform": "tiktok",
+            "title": "261108 Viinx - Aiyaa (อายอะ) @ DAI-SANSHŌ: RAKUEN - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=qLZ0VHi5f-g",
+            "platform": "youtube",
+            "title": "Viinx Fancam 2026 November 8 Viinx - Vacation #viinx #aoviinx #yuchanviinx #loveviinx #kaoriviinx",
+            "uploader": "RedRoof777",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hGbW7IhGqz4",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ DAI-SANSHŌ: RAKUEN「第三章：楽園」Lot Of Live Phenix Pratunam 08/11/2026",
+            "uploader": "nate lely",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UEGS_MBFKKw",
+            "platform": "youtube",
+            "title": "261108 Viinx - Vacation @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=J9uVAR7ilFM",
+            "platform": "youtube",
+            "title": "261108 Viinx - Altair @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JjIdPOzxOVM",
+            "platform": "youtube",
+            "title": "261108 Viinx - Viinx102 @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hr6CJ-a762E",
+            "platform": "youtube",
+            "title": "261108 Viinx - Aiyaa (อายอะ) @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7707835730143317255",
+            "platform": "tiktok",
+            "title": "261108Tanoon VIINX - Vacation #VIINX  #tanoonviinx ",
+            "uploader": "phatrisw1xw",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3AxzQ-VKf64",
+            "platform": "youtube",
+            "title": "20261108 [4K] [Focus] Tanoon Viinx - Full Stage @ DAI-SANSHŌ: RAKUEN",
+            "uploader": "Sarunn",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=mn2Ox7WpDn4",
+            "platform": "youtube",
+            "title": "VIINX - Tanoon - THE RISE OF THE REVOLUTION SAGA",
+            "uploader": "IDOL Super Live",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LOd7VzUG6R8",
+            "platform": "youtube",
+            "title": "261108 [4K] Viinx - Full Performance (TANOON FOCUS CAM) @Dai-Sansho: Rakuen / Phenix",
+            "uploader": "Pungpon Product",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=zgNEHBL8IWs",
+            "platform": "youtube",
+            "title": "Tanoon VIINX | Aiyaa (อายอะ) | 20261108",
+            "uploader": "Goko777",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7706190024357727496",
+            "platform": "tiktok",
+            "title": "VIINX 102 TANOON VIINX 261108 #tanoonviinx  #VIINX ",
+            "uploader": "phatrisw1xw",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7707695288038722834",
+            "platform": "tiktok",
+            "title": "261108 Tanoon VIINX - Aiyaa #VIINX  #tanoonviinx ",
+            "uploader": "phatrisw1xw",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LGzS334vX1A",
+            "platform": "youtube",
+            "title": "VIINX - Tanoon - REBORN : Into a New Me Foremost Fahmini Seitan-sai",
+            "uploader": "IDOL Super Live",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7703945352583335176",
+            "platform": "tiktok",
+            "title": "Altair -viinx @tanoon.viinx  #tanoonviinx #viinx ",
+            "uploader": "kuanote69",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=160InZ7STi0",
+            "platform": "youtube",
+            "title": "Kami & Tanoon VIINX | VIINX 102 | Melody of Life 17 20261017",
+            "uploader": "Goko777",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "unit",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UgWaBGFiAbQ",
+            "platform": "youtube",
+            "title": "Tanoon VIINX | Vacation | Melody of Life 17 20261017",
+            "uploader": "Goko777",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=cShMygKEzqI",
+            "platform": "youtube",
+            "title": "Tanoon VIINX | Aiyaa (อายอะ) | Melody of Life 17 20261017",
+            "uploader": "Goko777",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7697655430171987218",
+            "platform": "tiktok",
+            "title": "vacation-Viinx @tanoon.viinx  #tanoonviinx #Viinx #melodyoflife17 #me...",
+            "uploader": "kuanote69",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7697662599076318480",
+            "platform": "tiktok",
+            "title": "Viinx 102-@tanoon.viinx  #tanoonviinx #Viinx #melodyoflife17 #melodyo...",
+            "uploader": "kuanote69",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7697826356175834374",
+            "platform": "tiktok",
+            "title": "ALtair-Viinx @tanoon.viinx  #tanoonviinx #Viinx #melodyoflife17 #melo...",
+            "uploader": "kuanote69",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7697830421186235666",
+            "platform": "tiktok",
+            "title": "อายอะ-Viinx @tanoon.viinx  #tanoonviinx #Viinx #melodyoflife17 #melod...",
+            "uploader": "kuanote69",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=OwHvFFZ23X4",
+            "platform": "youtube",
+            "title": "20260927 [4K] [Focus] Tanoon Viinx - Full Stage @ Thailand Hobby Festival",
+            "uploader": "Sarunn",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "yu-chan",
@@ -19531,6 +23099,494 @@
       "https://pbs.twimg.com/media/HQtVTLYaEAET9Go?format=jpg&name=large",
       "https://pbs.twimg.com/media/HVNmSoQbkAAsz_I?format=jpg&name=large"
     ],
-    "cover": "https://pbs.twimg.com/media/HUprp4haEAA5IKw?format=jpg&name=large"
+    "cover": "https://pbs.twimg.com/media/HUprp4haEAA5IKw?format=jpg&name=large",
+    "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7716735679186816277",
+            "platform": "tiktok",
+            "title": "@Yuupin_.888 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #yuchanv...",
+            "uploader": "lattetay.p",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "ICEZU Birthday SEI-TAN",
+            "date": "2026-11-14",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/icezu-birthday-sei-tan-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=n0B2byq4V7w",
+            "platform": "youtube",
+            "title": "ViiNX - Icezu Birthday Seitan-sai - 14 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=AKZUIF4Sk6k",
+            "platform": "youtube",
+            "title": "VIINX - V!NX101 [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KLPnXWtBm6c",
+            "platform": "youtube",
+            "title": "VIINX - Aiyaa ( อายอะ ) [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aXFUl82eOAM",
+            "platform": "youtube",
+            "title": "VIINX - Altair [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=34mP8JWModw",
+            "platform": "youtube",
+            "title": "อายอะ VIINX Fancam @ Icezu Birthday Seitan-Sai Lot Of Live Phenix Pratunam 14/11/2026",
+            "uploader": "nate lely",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=w2BkRmEHBiM",
+            "platform": "youtube",
+            "title": "VIINX - VACATION [ICEZU Birthday Seitan-Sai] @Lot Of Live",
+            "uploader": "Horn YindeeSnap",
+            "event": "icezu-birthday-sei-tan-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Seishin Kakumei THE RISE OF THE REVOLUTION SAGA DAI-SANSHŌ: RAKUEN「第三章：楽園」",
+            "date": "2026-11-08",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/seishin-kakumei-rakuen-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7711595415862349077",
+            "platform": "tiktok",
+            "title": "261108 Viinx - Aiyaa (อายอะ) @ DAI-SANSHŌ: RAKUEN - Lot Of Live #viinx ",
+            "uploader": "ashura_light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=qLZ0VHi5f-g",
+            "platform": "youtube",
+            "title": "Viinx Fancam 2026 November 8 Viinx - Vacation #viinx #aoviinx #yuchanviinx #loveviinx #kaoriviinx",
+            "uploader": "RedRoof777",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hGbW7IhGqz4",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ DAI-SANSHŌ: RAKUEN「第三章：楽園」Lot Of Live Phenix Pratunam 08/11/2026",
+            "uploader": "nate lely",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UEGS_MBFKKw",
+            "platform": "youtube",
+            "title": "261108 Viinx - Vacation @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=J9uVAR7ilFM",
+            "platform": "youtube",
+            "title": "261108 Viinx - Altair @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JjIdPOzxOVM",
+            "platform": "youtube",
+            "title": "261108 Viinx - Viinx102 @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hr6CJ-a762E",
+            "platform": "youtube",
+            "title": "261108 Viinx - Aiyaa (อายอะ) @ DAI-SANSHŌ: RAKUEN - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JOfebE_95-U",
+            "platform": "youtube",
+            "title": "20261108 Yu-Chan Viinx FANCAM | 「DAI-SANSHŌ: RAKUEN」 @LOT OF LIVE",
+            "uploader": "KoPMaI Gallery",
+            "event": "seishin-kakumei-rakuen-nov-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "REBORN : Into a New Me - Foremost • Fahmini Seitan-sai",
+            "date": "2026-11-01",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/reborn-into-a-new-me-nov-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=rMzrqmAJPRY",
+            "platform": "youtube",
+            "title": "ViiNX - Reborn:Into a New Me - Foremost & Fahmini Seitan-sai - 1 November 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7_h8VIsoC2U",
+            "platform": "youtube",
+            "title": "VIINX | REBORN : Into a New Me [01 11 2026] @Phenix Pratunam",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hDzTtk8m40w",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ REBORN : Into a New Me Foremost • Fahmini Seitan-sai Lot Of Live 01/11/2026",
+            "uploader": "nate lely",
+            "event": "reborn-into-a-new-me-nov-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Chang Music Connection Presents Melody Of Life 17",
+            "date": "2026-10-16",
+            "venue": "Wind Stage, centralwOrld",
+            "url": "https://idoltrack.thaicyberpoint.com/event/melody-of-life-17-oct-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NTIFbVvA_Rs",
+            "platform": "youtube",
+            "title": "ViiNX - Melody of Life 17 (17 October 2026)",
+            "uploader": "Vinx Expedition Journals",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6wp4WYjZNF0",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gih-ti-UiZ8",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wQ7CnDu0keU",
+            "platform": "youtube",
+            "title": "VIINX | Chang Music Connection Presents Melody Of Life 17 [17 10 2026] @Wind Stage centralwOrld",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=x_2NFzn2KHE",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2aXoTwzClA",
+            "platform": "youtube",
+            "title": "Viinx @ Melody Of Life # 17 - CTW【4K 60FPS】",
+            "uploader": "พ่อหมอน้อย เทเวศร์",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=39eTAty0tfw",
+            "platform": "youtube",
+            "title": "VIINX - FULL FANCAM | | Chang Music Connection Presents Melody Of Life 17 | 17 OCT 2026 | CTW",
+            "uploader": "Wangkothai",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=m8i6YOWCAyE",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3Xwu_MGnP-Q",
+            "platform": "youtube",
+            "title": "VIINX - Melody Of Life 261017",
+            "uploader": "teychitar pong",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=nTmB998H-VA",
+            "platform": "youtube",
+            "title": "[Fancam] Yu-chan VIINX - Full Stage | Chang Music Connection Presents Melody Of Life 17, 17 Oct 2026",
+            "uploader": "The Asian Experience",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=0un7ML54Fxo",
+            "platform": "youtube",
+            "title": "ํYuChan VIINX Fancam @ Melody Of Life 17 Central Court, 1st floor Centralworld 17/10/2026",
+            "uploader": "nate lely",
+            "event": "melody-of-life-17-oct-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "A Lot of Tone - Thailand Hobby Festival 2026",
+            "date": "2026-09-27",
+            "venue": "Westgate Hall (4 Fl.), Central Westgate",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-thailand-hobby-festival-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=8GfxzwhT4LU",
+            "platform": "youtube",
+            "title": "260927 Viinx - Aiyaa (อายอะ) @ Thailand Hobby Festival 2026 - Central Westgate",
+            "uploader": "Ashura Light",
+            "event": "a-lot-of-tone-thailand-hobby-festival-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Girl Manifest : SEPTEMBER",
+            "date": "2026-09-06",
+            "venue": "Donki Hall, 4th Fl. Donki Mall Thonglor",
+            "url": "https://idoltrack.thaicyberpoint.com/event/girl-manifest-september"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qlmNYASiQEk",
+            "platform": "youtube",
+            "title": "ViiNX - Girl Manifest September - 6 September 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "girl-manifest-september",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=WS7ZuleUIyQ",
+            "platform": "youtube",
+            "title": "260906 Viinx - Aiyaa (อายอะ) @ Girl Manifest : September - Donki Mall Thonglor",
+            "uploader": "Ashura Light",
+            "event": "girl-manifest-september",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ]
+      }
+    ]
   }
 ]

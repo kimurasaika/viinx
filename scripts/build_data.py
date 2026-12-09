@@ -303,6 +303,18 @@ if FANCAMS.exists():
                 for c in clips
                 if c["event"] in slugs and (c["kind"] == "group" or mem["slug"] in c["members"])
             ]
+        # events with clips of this member but no photo card yet -> clip-only list (newest first)
+        have = {e["url"].rsplit("/", 1)[1] for card in mem["eventSets"] for e in card["events"]}
+        by_ev = {}
+        for c in clips:
+            if c["event"] not in have and c["event"] in EV_BY_SLUG and (c["kind"] == "group" or mem["slug"] in c["members"]):
+                by_ev.setdefault(c["event"], []).append(
+                    {k: c.get(k) for k in ("url", "platform", "title", "uploader", "event", "kind", "status", "song")})
+        mem["clipOnly"] = [
+            {"events": [{"name": EV_BY_SLUG[s]["name"], "date": EV_BY_SLUG[s]["date"], "venue": EV_BY_SLUG[s].get("venue"),
+                         "url": f"https://idoltrack.thaicyberpoint.com/event/{s}"}], "fancams": fs}
+            for s, fs in sorted(by_ev.items(), key=lambda kv: EV_BY_SLUG[kv[0]]["date"], reverse=True)
+        ]
 (OUT / "members.json").write_text(json.dumps(members, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
