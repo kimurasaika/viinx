@@ -6,7 +6,7 @@ description: Periodic update of the VIINX fan site's event data - new Idol Track
 # VIINX fancam + photo update (incremental)
 
 Pipeline: scripted harvest -> Sonnet match -> Opus recheck (confidence < 0.8) -> Master audits -> rebuild.
-All work files live in `_research/fancam_work/` (git-ignored). Run Python as `python -I -X utf8` from `E:\viinx`.
+All work files live in `_research/fancam_work/` (git-ignored). Run Python as `python -I -X utf8` from `E:\projects\viinx`.
 IDs are stable across runs (candidates keep their `cNNN`, photos their `member:media`), so earlier decisions and
 Master's audits are never lost; each run only processes what has no decision yet. Report to Master in Thai.
 
@@ -34,7 +34,7 @@ approved clip and the member/official accounts. Then `python -I -X utf8 scripts/
 ## 4. Match fancams
 `python -I -X utf8 scripts/fancam_batches.py` -> prints `batch_<tag>_<i>` names.
 For each batch spawn a Sonnet agent (model sonnet, background):
-"Read E:\viinx\_research\fancam_work\SONNET_BRIEF.md (incl. the TikTok section) and follow it exactly. Input
+"Read E:\projects\viinx\_research\fancam_work\SONNET_BRIEF.md (incl. the TikTok section) and follow it exactly. Input
 batch_<tag>_<i>.json, output matches_<tag>_<i>.json."
 When all are done: `python -I -X utf8 scripts/fancam_batches.py --opus` -> `opus_input_<tag>.json`; spawn one Opus
 agent per ~40 items: "Read OPUS_TT_BRIEF.md and follow it; input opus_input_<tag>.json, output opus_<tag>.json"
@@ -44,7 +44,7 @@ Songs: `python -I -X utf8 scripts/fancam_songs_fetch.py` (yt-dlp metadata for ne
 >= 400 s = "ทั้งเซ็ต"; walk-back / after-booth / cheki = "Booth" (Master 2026-12-07); clips it cannot decide stay
 blank (no song shown) - never guess. A new song needs a regex in SONGS and its date range in
 scripts/fancam_songs_audio.py ERAS. Optional for undecided clips from before Oct 2026 only: audio match
-(scripts/fancam_songs_audio.py, audio in E:\viinx-audio); with 4+ songs in the setlist it is unreliable (4/13).
+(scripts/fancam_songs_audio.py, audio in E:\projects\viinx-audio); with 4+ songs in the setlist it is unreliable (4/13).
 Hand decisions go in songs/manual.json.
 
 ## 5. Match photos (only if step 2 added photos)
@@ -58,8 +58,8 @@ photos/shoots.json; if any, spawn an Opus agent: "Read photos/SHOOTS_BRIEF.md an
 photos/shoots_input.json; UPDATE photos/shoots.json (keep existing entries, add the new post dates)".
 
 ## 6. Master audit
-Open in neo: `file:///E:/viinx/_research/fancam_work/audit.html` (clips) and
-`file:///E:/viinx/_research/fancam_work/photos/photo_audit.html` (photos). Tell Master to tick
+Open in neo: `file:///E:/projects/viinx/_research/fancam_work/audit.html` (clips) and
+`file:///E:/projects/viinx/_research/fancam_work/photos/photo_audit.html` (photos). Tell Master to tick
 "ซ่อนอันที่ตรวจแล้ว" so only new items show. When Master says done, do NOT dump localStorage into context:
 click the page's Export button via neo (`document.getElementById('exp').click()`), move the newest
 `C:\Users\jimmy\Downloads\audit_decisions*.json` -> `_research/fancam_work/audit_decisions.json` (and

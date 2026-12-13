@@ -1329,6 +1329,111 @@
   "status": "approved",
   "evidence": "Hair match: round glasses with hair tied back, as in Girl Manifest ref c146; same tree as the approved 12-03 set. Media id = upload 2026-12-03 11:53 UTC, before the 12-05/12-06 events."
  },
+ "ao:HYnOZ0uacAAShem": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "kamii:HYnPIr7aMAAGpaE": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "kaori:HYnP27wa8AIMWNE": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "kwankaw:HYnOdW1aoAEw5n_": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "love:HYnPULwbgAAj8iv": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "queen:HYnPucja4AAcgNi": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "tanoon:HYnOz3xacAAg029": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "yu-chan:HYnQqSkbwAAFHgZ": {
+  "event": "rina-izuta-birthday-stage-nov-2026",
+  "kind": "event",
+  "confidence": 0.8,
+  "status": "approved",
+  "evidence": "White lace/ruffle costume matches Rina Izuta Birthday Stage refs (white tiered skirt); no other candidate uses white"
+ },
+ "ao:HZFc4d2bIAAy9dn": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
+ "kamii:HZFdAdMakAAKkmq": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
+ "kaori:HZFcZDeacAENKyf": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
+ "love:HZFcyCVbkAAeuKu": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
+ "queen:HZFcrleawAAcuUC": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
+ "tanoon:HZFclpabkAAYDgU": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
+ "yu-chan:HZFdGq9bgAEWAMn": {
+  "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
+ },
  "ao:HR2PgZrasAADb0z": {
   "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
   "kind": "event",

@@ -4980,6 +4980,66 @@
    "status": "approved"
   },
   {
+   "cid": "c583",
+   "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+   "platform": "tiktok",
+   "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+   "uploader": "ashura_light",
+   "upload_date": "20261211",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.95,
+   "evidence": "Title 261206 Altair @ Sugar Kiss : Miu Seitan-Sai, Lot Of Live; thumbnail shows full group.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c584",
+   "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+   "platform": "tiktok",
+   "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+   "uploader": "ashura_light",
+   "upload_date": "20261211",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.95,
+   "evidence": "Title 261206 Vacation @ Sugar Kiss : Miu Seitan-Sai, Lot Of Live; thumbnail shows full group.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c585",
+   "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+   "platform": "tiktok",
+   "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+   "uploader": "ashura_light",
+   "upload_date": "20261211",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.95,
+   "evidence": "Title 261206 Viinx102 @ Sugar Kiss : Miu Seitan-Sai, Lot Of Live; thumbnail shows full group.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c586",
+   "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+   "platform": "tiktok",
+   "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+   "uploader": "ashura_light",
+   "upload_date": "20261211",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.95,
+   "evidence": "Title 261206 Aiyaa @ Sugar Kiss : Miu Seitan-Sai, Lot Of Live; thumbnail shows full group.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
    "cid": "c554",
    "url": "https://www.youtube.com/watch?v=77oPRNCU0Wc",
    "platform": "youtube",
@@ -5079,6 +5139,23 @@
    "confidence": 0.88,
    "evidence": "Title gives 261206 Sugar Kiss : Miu Seitan Sai and Ao; thumbnail shows blonde member on stage.",
    "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c588",
+   "url": "https://www.tiktok.com/@kuanote69/video/7717573208580312338",
+   "platform": "tiktok",
+   "title": "อายอะ @คามิตัวจิ๊ด ₊˚໒꒱ིྀ  #kamiiviinx #viinx ",
+   "uploader": "kuanote69",
+   "upload_date": "20261210",
+   "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kamii"
+   ],
+   "confidence": 0.85,
+   "evidence": "Caption tags Kamii and song Aiyaa; pink puff-sleeve blouse, black ruffled skirt and pink bow headband plus dark VIINX backdrop match the 12-06 Sugar Kiss Lot of Live clips (c556), not the beige school uniforms at Anime Fun Fair 12-05 (c551, Kamii card).",
+   "by": "opus",
    "status": "approved"
   }
  ]

@@ -4,7 +4,7 @@
 # Never commits or deploys. Log: _research\fancam_work\logs\weekly_<date>.log
 
 $ErrorActionPreference = 'Continue'
-$root = 'E:\viinx'
+$root = 'E:\projects\viinx'
 $logDir = Join-Path $root '_research\fancam_work\logs'
 New-Item -ItemType Directory -Force $logDir | Out-Null
 $stamp = Get-Date -Format 'yyyyMMdd_HHmm'

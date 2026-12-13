@@ -7,6 +7,16 @@
     "idoltrackId": 1244,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFc4d2bIAAy9dn?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130632300505252251",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnOZ0uacAAShem?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130165474814267568",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnMz6ia4AANqCa?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129878595237822605",
         "date": "2026-12-07"
@@ -259,10 +269,76 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFc4d2bIAAy9dn?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130632300505252251",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716422177536429330",
+            "platform": "tiktok",
+            "title": "261205 Ao VIINX - Altair #aoviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716420950266334471",
+            "platform": "tiktok",
+            "title": "261205 Ao VIINX - Vacation #aoviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFc4d2bIAAy9dn?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130632300505252251",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnGwRXbgAAtCUm?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128783872691212690",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -290,6 +366,11 @@
             "photo": "https://pbs.twimg.com/media/HYnGwRXbgAAtCUm?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128783872691212690",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnOZ0uacAAShem?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130165474814267568",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -2331,6 +2412,46 @@
             "song": "VIINX102"
           },
           {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
             "url": "https://www.tiktok.com/@lattetay.p/video/7716734929480027393",
             "platform": "tiktok",
             "title": "@青/Aotan 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #aoviinx",
@@ -2339,58 +2460,6 @@
             "kind": "solo",
             "status": "approved",
             "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716422177536429330",
-            "platform": "tiktok",
-            "title": "261205 Ao VIINX - Altair #aoviinx #viinx #fancam #thaiidol #idol",
-            "uploader": "phatrisw1xw",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716420950266334471",
-            "platform": "tiktok",
-            "title": "261205 Ao VIINX - Vacation #aoviinx #viinx #fancam #thaiidol #idol",
-            "uploader": "phatrisw1xw",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Vacation"
           }
         ]
       },
@@ -2760,6 +2829,16 @@
     "idoltrackId": 1245,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFdAdMakAAKkmq?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130633581060059235",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnPIr7aMAAGpaE?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130210777718018064",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnQBRSa8AA7XfP?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129908794515943472",
         "date": "2026-12-07"
@@ -3042,10 +3121,56 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFdAdMakAAKkmq?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130633581060059235",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFdAdMakAAKkmq?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130633581060059235",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnHHqJbkAAbxlA?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128788903549088254",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -3093,6 +3218,11 @@
             "photo": "https://pbs.twimg.com/media/HYnHHqJbkAAbxlA?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128788903549088254",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnPIr7aMAAGpaE?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130210777718018064",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -5226,38 +5356,56 @@
             "kind": "group",
             "status": "approved",
             "song": "VIINX102"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           },
           {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
             "kind": "group",
             "status": "approved",
-            "song": "ทั้งเซ็ต"
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7717573208580312338",
+            "platform": "tiktok",
+            "title": "อายอะ @คามิตัวจิ๊ด ₊˚໒꒱ིྀ  #kamiiviinx #viinx ",
+            "uploader": "kuanote69",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
           }
         ]
       },
@@ -5695,6 +5843,16 @@
     "idoltrackId": 1246,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFcZDeacAENKyf?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130618475798515743",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnP27wa8AIMWNE?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130256092089237882",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnKwinakAA2pq0?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129803088701841524",
         "date": "2026-12-07"
@@ -5977,10 +6135,56 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFcZDeacAENKyf?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130618475798515743",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFcZDeacAENKyf?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130618475798515743",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnHfYVbIAASN9G?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128793936747708701",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -6008,6 +6212,11 @@
             "photo": "https://pbs.twimg.com/media/HYnHfYVbIAASN9G?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128793936747708701",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnP27wa8AIMWNE?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130256092089237882",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -8245,38 +8454,46 @@
             "kind": "group",
             "status": "approved",
             "song": "VIINX102"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           },
           {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
             "kind": "group",
             "status": "approved",
-            "song": "ทั้งเซ็ต"
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
           }
         ]
       },
@@ -8652,6 +8869,11 @@
     "idoltrackId": 1247,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HYnOdW1aoAEw5n_?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130180573360500925",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnMWmob0AAFhLC?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129848390267646297",
         "date": "2026-12-07"
@@ -8882,7 +9104,7 @@
         "photo": "https://pbs.twimg.com/media/HYnG_IIaAAADsvt?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128786387369648522",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -8930,6 +9152,11 @@
             "photo": "https://pbs.twimg.com/media/HYnG_IIaAAADsvt?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128786387369648522",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnOdW1aoAEw5n_?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130180573360500925",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -10912,6 +11139,46 @@
             "song": "VIINX102"
           },
           {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
             "url": "https://www.tiktok.com/@lattetay.p/video/7716737678363872518",
             "platform": "tiktok",
             "title": "@kwankaw.viinx 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #kwank...",
@@ -11455,6 +11722,16 @@
     "idoltrackId": 1248,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFcyCVbkAAeuKu?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130629784606503369",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnPULwbgAAj8iv?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130225888683856309",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnLoxibIAA28zu?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129818194311630969",
         "date": "2026-12-07"
@@ -11737,10 +12014,76 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFcyCVbkAAeuKu?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130629784606503369",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716419657560837383",
+            "platform": "tiktok",
+            "title": "261205 Love VIINX - VIINX 102 #loveviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418363601390866",
+            "platform": "tiktok",
+            "title": "261205 Love VIINX - Cheki #loveviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Booth"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFcyCVbkAAeuKu?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130629784606503369",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnHlc1bIAAlbDl?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128796453191503894",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -11768,6 +12111,11 @@
             "photo": "https://pbs.twimg.com/media/HYnHlc1bIAAlbDl?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128796453191503894",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnPULwbgAAj8iv?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130225888683856309",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -13857,58 +14205,46 @@
             "kind": "group",
             "status": "approved",
             "song": "VIINX102"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           },
           {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716419657560837383",
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
             "platform": "tiktok",
-            "title": "261205 Love VIINX - VIINX 102 #loveviinx #viinx #fancam #thaiidol #idol",
-            "uploader": "phatrisw1xw",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "solo",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
             "status": "approved",
             "song": "VIINX102"
           },
           {
-            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418363601390866",
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
             "platform": "tiktok",
-            "title": "261205 Love VIINX - Cheki #loveviinx #viinx #fancam #thaiidol #idol",
-            "uploader": "phatrisw1xw",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "solo",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
             "status": "approved",
-            "song": "Booth"
+            "song": "Aiyaa (อายอะ)"
           }
         ]
       },
@@ -14284,6 +14620,16 @@
     "idoltrackId": 1249,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFcrleawAAcuUC?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130626011532505471",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnPucja4AAcgNi?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130240981824098762",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnMaoGaoAAIbqv?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129863485676998961",
         "date": "2026-12-07"
@@ -14571,10 +14917,56 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFcrleawAAcuUC?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130626011532505471",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFcrleawAAcuUC?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130626011532505471",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnHvXFaIAAH9aS?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128799221742735386",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -14602,6 +14994,11 @@
             "photo": "https://pbs.twimg.com/media/HYnHvXFaIAAH9aS?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128799221742735386",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnPucja4AAcgNi?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130240981824098762",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -16731,38 +17128,46 @@
             "kind": "group",
             "status": "approved",
             "song": "VIINX102"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           },
           {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
             "kind": "group",
             "status": "approved",
-            "song": "ทั้งเซ็ต"
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
           }
         ]
       },
@@ -17088,6 +17493,16 @@
     "idoltrackId": 1250,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFclpabkAAYDgU?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130622234037272707",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnOz3xacAAg029?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130195673995985125",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnL6WXbEAARfFw?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129833287011197338",
         "date": "2026-12-07"
@@ -17375,10 +17790,76 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFclpabkAAYDgU?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130622234037272707",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418369171541255",
+            "platform": "tiktok",
+            "title": "261205 Tanoon VIINX - Aiyaa #tanoonviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418330067799304",
+            "platform": "tiktok",
+            "title": "261205 Tanoon VIINX - Cheki #tanoonviinx #viinx #fancam #thaiidol #idol",
+            "uploader": "phatrisw1xw",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Booth"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFclpabkAAYDgU?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130622234037272707",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnG3ppa0AE8XZ6?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128781354162593864",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -17456,6 +17937,11 @@
             "photo": "https://pbs.twimg.com/media/HYnG3ppa0AE8XZ6?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128781354162593864",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnOz3xacAAg029?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130195673995985125",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -19918,6 +20404,46 @@
             "song": "VIINX102"
           },
           {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
             "url": "https://www.youtube.com/watch?v=77oPRNCU0Wc",
             "platform": "youtube",
             "title": "VIINX - Tanoon - Sugar Kiss Miu Seitan-sai",
@@ -19936,58 +20462,6 @@
             "kind": "solo",
             "status": "approved",
             "song": "Vacation"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418369171541255",
-            "platform": "tiktok",
-            "title": "261205 Tanoon VIINX - Aiyaa #tanoonviinx #viinx #fancam #thaiidol #idol",
-            "uploader": "phatrisw1xw",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.tiktok.com/@phatrisw1xw/video/7716418330067799304",
-            "platform": "tiktok",
-            "title": "261205 Tanoon VIINX - Cheki #tanoonviinx #viinx #fancam #thaiidol #idol",
-            "uploader": "phatrisw1xw",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Booth"
           }
         ]
       },
@@ -20491,6 +20965,16 @@
     "idoltrackId": 1251,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFdGq9bgAEWAMn?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130634817985196311",
+        "date": "2026-12-09"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/HYnQqSkbwAAFHgZ?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130271189075402789",
+        "date": "2026-12-08"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HYnM3zsagAAc4-K?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2129893702151864325",
         "date": "2026-12-07"
@@ -20768,10 +21252,56 @@
     ],
     "eventSets": [
       {
+        "photo": "https://pbs.twimg.com/media/HZFdGq9bgAEWAMn?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2130634817985196311",
+        "postDate": "2026-12-09",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
+            "platform": "youtube",
+            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
+            "platform": "youtube",
+            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
+            "uploader": "PropsOps CosplaySite",
+            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFdGq9bgAEWAMn?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130634817985196311",
+            "date": "2026-12-09"
+          }
+        ],
+        "date": "2026-12-05",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "A Lot Of Tone : ANIME FUN FAIR",
+            "date": "2026-12-05",
+            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
+            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
+          }
+        ]
+      },
+      {
         "photo": "https://pbs.twimg.com/media/HYnHXzSbAAA91Zr?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2128791441614704789",
         "postDate": "2026-12-04",
-        "more": 0,
+        "more": 1,
         "fancams": [
           {
             "url": "https://www.youtube.com/watch?v=4T1Mr1es2Zs",
@@ -20809,6 +21339,11 @@
             "photo": "https://pbs.twimg.com/media/HYnHXzSbAAA91Zr?format=jpg&name=large",
             "post": "https://x.com/VIINX_Thailand/status/2128791441614704789",
             "date": "2026-12-04"
+          },
+          {
+            "photo": "https://pbs.twimg.com/media/HYnQqSkbwAAFHgZ?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2130271189075402789",
+            "date": "2026-12-08"
           }
         ],
         "date": "2026-11-29",
@@ -23162,6 +23697,46 @@
             "song": "VIINX102"
           },
           {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
             "url": "https://www.tiktok.com/@lattetay.p/video/7716735679186816277",
             "platform": "tiktok",
             "title": "@Yuupin_.888 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #yuchanv...",
@@ -23170,38 +23745,6 @@
             "kind": "solo",
             "status": "approved",
             "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "A Lot Of Tone : ANIME FUN FAIR",
-            "date": "2026-12-05",
-            "venue": "MCC Hall 3rd Fl., The Mall Lifestore Bangkae",
-            "url": "https://idoltrack.thaicyberpoint.com/event/a-lot-of-tone-anime-fun-fair-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=Y7JVcJK63xc",
-            "platform": "youtube",
-            "title": "ViiNX - A LOT OF TONE - Anime Fun Fair The Mall Bangkae - 5 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=vD0TJ8J7jls",
-            "platform": "youtube",
-            "title": "VIINX | 06 Idol by A Lot of Tone ในงาน Anime Fun Fair",
-            "uploader": "PropsOps CosplaySite",
-            "event": "a-lot-of-tone-anime-fun-fair-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           }
         ]
       },
