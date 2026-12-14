@@ -5157,6 +5157,72 @@
    "evidence": "Caption tags Kamii and song Aiyaa; pink puff-sleeve blouse, black ruffled skirt and pink bow headband plus dark VIINX backdrop match the 12-06 Sugar Kiss Lot of Live clips (c556), not the beige school uniforms at Anime Fun Fair 12-05 (c551, Kamii card).",
    "by": "opus",
    "status": "approved"
+  },
+  {
+   "cid": "c595",
+   "url": "https://www.tiktok.com/@lattetay.p/video/7719159956024397076",
+   "platform": "tiktok",
+   "title": "@kwankaw.viinx 261212 WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai🎂🧡💚...",
+   "uploader": "lattetay.p",
+   "upload_date": "20261214",
+   "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.9,
+   "evidence": "Caption names @kwankaw.viinx, 261212 WIND UP Seitan Sai; stage footage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c596",
+   "url": "https://www.tiktok.com/@lattetay.p/video/7719159430243159316",
+   "platform": "tiktok",
+   "title": "@kwankaw.viinx 261212 WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai🎂🧡💚...",
+   "uploader": "lattetay.p",
+   "upload_date": "20261214",
+   "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.9,
+   "evidence": "Caption names @kwankaw.viinx, 261212 WIND UP Seitan Sai; stage footage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c590",
+   "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
+   "platform": "youtube",
+   "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
+   "uploader": "Vinx Expedition Journals",
+   "upload_date": "20261213",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title names Perhaps Someday I'll and 13 December 2026; full group on Viinx stage backdrop.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c591",
+   "url": "https://www.youtube.com/watch?v=7x5LF6pGhXY",
+   "platform": "youtube",
+   "title": "VIINX - Tanoon - Perhaps Someday I’ll… - Zeno’s Paradox Launch Event",
+   "uploader": "IDOL Super Live",
+   "upload_date": "20261214",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.85,
+   "evidence": "Title names Tanoon and Perhaps Someday I'll; uploaded 12-14, stage fancam in sailor outfit matching 12-13 clip.",
+   "by": "sonnet",
+   "status": "approved"
   }
  ]
 }

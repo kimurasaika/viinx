@@ -1434,6 +1434,34 @@
   "status": "approved",
   "evidence": "Beige pinafore uniform with Anime Fun Fair GUEST pass, mall carousel; beige also used at Maruya #47 but pass/venue point to Anime Fun Fair"
  },
+ "kaori:HZFgyxsaAAAT0sa": {
+  "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Costume: black top with white frill collar and pink skirt, matching the black/pink set in Sugar Kiss group clips (c553). Same indoor plant/pillar spot as the other 3 photos in this post-date group. Ruled out: 12-12 WIND UP refs show pale blue/white outfits and 12-13 Perhaps Someday refs show blue sailor uniforms. The pink cat-ear beanie is not visible in the refs, so no hair/accessory cue confirms it."
+ },
+ "queen:HZFhYAybgAAhWT9": {
+  "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Costume: pink oversized graphic tee over black, the same tee worn by a member at the left of Sugar Kiss solo clip c554. Same location as the rest of the group. Ruled out: 12-12 (blue/white) and 12-13 (sailor) costumes are different."
+ },
+ "tanoon:HZFgk15bEAAdRj_": {
+  "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Costume plus accessory: pink striped sleeveless vest, black tie and clear round glasses, identical to Tanoon's own Sugar Kiss solo clip c554. Her 12-13 solo clip c591 shows a blue sailor uniform."
+ },
+ "yu-chan:HZFhdk_bwAAg7jT": {
+  "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Costume plus hair: pink gingham short-sleeve shirt over a black bottom, and a bob with red-dyed tips, matching her Sugar Kiss solo clip c579. The 12-12 and 12-13 costumes are blue/white and sailor."
+ },
  "ao:HR2PgZrasAADb0z": {
   "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
   "kind": "event",

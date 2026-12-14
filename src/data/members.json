@@ -2354,6 +2354,28 @@
       {
         "events": [
           {
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
+            "platform": "youtube",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "perhaps-someday-ill-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
             "name": "Sugar Kiss : Miu Seitan-Sai",
             "date": "2026-12-06",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -5300,6 +5322,28 @@
       {
         "events": [
           {
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
+            "platform": "youtube",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "perhaps-someday-ill-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
             "name": "Sugar Kiss : Miu Seitan-Sai",
             "date": "2026-12-06",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -5843,6 +5887,11 @@
     "idoltrackId": 1246,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFgyxsaAAAT0sa?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132385108355330456",
+        "date": "2026-12-14"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFcZDeacAENKyf?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130618475798515743",
         "date": "2026-12-09"
@@ -6134,6 +6183,122 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZFgyxsaAAAT0sa?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132385108355330456",
+        "postDate": "2026-12-14",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFgyxsaAAAT0sa?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2132385108355330456",
+            "date": "2026-12-14"
+          }
+        ],
+        "date": "2026-12-06",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFcZDeacAENKyf?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130618475798515743",
@@ -8398,102 +8563,22 @@
       {
         "events": [
           {
-            "name": "Sugar Kiss : Miu Seitan-Sai",
-            "date": "2026-12-06",
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
           }
         ],
         "fancams": [
           {
-            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
             "platform": "youtube",
-            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
             "uploader": "Vinx Expedition Journals",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "event": "perhaps-someday-ill-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
-            "platform": "youtube",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
-            "platform": "youtube",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
-            "platform": "youtube",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
-            "platform": "youtube",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
           }
         ]
       },
@@ -11078,6 +11163,60 @@
     ],
     "cover": "https://pbs.twimg.com/media/HUprva-boAEdgpd?format=jpg&name=large",
     "clipOnly": [
+      {
+        "events": [
+          {
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
+            "platform": "youtube",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "perhaps-someday-ill-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
+            "date": "2026-12-12",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7719159956024397076",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261212 WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai🎂🧡💚...",
+            "uploader": "lattetay.p",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7719159430243159316",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261212 WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai🎂🧡💚...",
+            "uploader": "lattetay.p",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ]
+      },
       {
         "events": [
           {
@@ -14149,6 +14288,28 @@
       {
         "events": [
           {
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
+          }
+        ],
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
+            "platform": "youtube",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "perhaps-someday-ill-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
             "name": "Sugar Kiss : Miu Seitan-Sai",
             "date": "2026-12-06",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -14620,6 +14781,11 @@
     "idoltrackId": 1249,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFhYAybgAAhWT9?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132430416611332199",
+        "date": "2026-12-14"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFcrleawAAcuUC?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130626011532505471",
         "date": "2026-12-09"
@@ -14916,6 +15082,122 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZFhYAybgAAhWT9?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132430416611332199",
+        "postDate": "2026-12-14",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFhYAybgAAhWT9?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2132430416611332199",
+            "date": "2026-12-14"
+          }
+        ],
+        "date": "2026-12-06",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFcrleawAAcuUC?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130626011532505471",
@@ -17072,102 +17354,22 @@
       {
         "events": [
           {
-            "name": "Sugar Kiss : Miu Seitan-Sai",
-            "date": "2026-12-06",
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
           }
         ],
         "fancams": [
           {
-            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
             "platform": "youtube",
-            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
             "uploader": "Vinx Expedition Journals",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "event": "perhaps-someday-ill-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
-            "platform": "youtube",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
-            "platform": "youtube",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
-            "platform": "youtube",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
-            "platform": "youtube",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
           }
         ]
       },
@@ -17493,6 +17695,11 @@
     "idoltrackId": 1250,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFgk15bEAAdRj_?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132339802452504970",
+        "date": "2026-12-14"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFclpabkAAYDgU?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130622234037272707",
         "date": "2026-12-09"
@@ -17789,6 +17996,142 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZFgk15bEAAdRj_?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132339802452504970",
+        "postDate": "2026-12-14",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=77oPRNCU0Wc",
+            "platform": "youtube",
+            "title": "VIINX - Tanoon - Sugar Kiss Miu Seitan-sai",
+            "uploader": "IDOL Super Live",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7717251249023831314",
+            "platform": "tiktok",
+            "title": "Vacation @tanoon.viinx  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFgk15bEAAdRj_?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2132339802452504970",
+            "date": "2026-12-14"
+          }
+        ],
+        "date": "2026-12-06",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFclpabkAAYDgU?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130622234037272707",
@@ -20346,122 +20689,32 @@
       {
         "events": [
           {
-            "name": "Sugar Kiss : Miu Seitan-Sai",
-            "date": "2026-12-06",
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
           }
         ],
         "fancams": [
           {
-            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
             "platform": "youtube",
-            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
             "uploader": "Vinx Expedition Journals",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "event": "perhaps-someday-ill-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
           },
           {
-            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "url": "https://www.youtube.com/watch?v=7x5LF6pGhXY",
             "platform": "youtube",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
-            "platform": "youtube",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
-            "platform": "youtube",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
-            "platform": "youtube",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=77oPRNCU0Wc",
-            "platform": "youtube",
-            "title": "VIINX - Tanoon - Sugar Kiss Miu Seitan-sai",
+            "title": "VIINX - Tanoon - Perhaps Someday I’ll… - Zeno’s Paradox Launch Event",
             "uploader": "IDOL Super Live",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "event": "perhaps-someday-ill-dec-2026",
             "kind": "solo",
             "status": "approved",
             "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@kuanote69/video/7717251249023831314",
-            "platform": "tiktok",
-            "title": "Vacation @tanoon.viinx  #tanoonviinx #Viinx ",
-            "uploader": "kuanote69",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Vacation"
           }
         ]
       },
@@ -20965,6 +21218,11 @@
     "idoltrackId": 1251,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZFhdk_bwAAg7jT?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132460602165707012",
+        "date": "2026-12-14"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFdGq9bgAEWAMn?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130634817985196311",
         "date": "2026-12-09"
@@ -21251,6 +21509,132 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZFhdk_bwAAg7jT?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2132460602165707012",
+        "postDate": "2026-12-14",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "platform": "youtube",
+            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
+            "platform": "youtube",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
+            "platform": "youtube",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
+            "platform": "youtube",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
+            "platform": "youtube",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
+            "uploader": "Ashura Light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "VIINX102"
+          },
+          {
+            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
+            "platform": "tiktok",
+            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
+            "uploader": "ashura_light",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7716735679186816277",
+            "platform": "tiktok",
+            "title": "@Yuupin_.888 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #yuchanv...",
+            "uploader": "lattetay.p",
+            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZFhdk_bwAAg7jT?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2132460602165707012",
+            "date": "2026-12-14"
+          }
+        ],
+        "date": "2026-12-06",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Sugar Kiss : Miu Seitan-Sai",
+            "date": "2026-12-06",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFdGq9bgAEWAMn?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2130634817985196311",
@@ -23639,112 +24023,22 @@
       {
         "events": [
           {
-            "name": "Sugar Kiss : Miu Seitan-Sai",
-            "date": "2026-12-06",
+            "name": "Perhaps Someday I’ll…",
+            "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/sugar-kiss-miu-seitan-sai-dec-2026"
+            "url": "https://idoltrack.thaicyberpoint.com/event/perhaps-someday-ill-dec-2026"
           }
         ],
         "fancams": [
           {
-            "url": "https://www.youtube.com/watch?v=11KQzH_r2y4",
+            "url": "https://www.youtube.com/watch?v=lT2fwvm3iOs",
             "platform": "youtube",
-            "title": "ViiNX - Sugar Kiss Miu Seitan-Sai - 6 December 2026",
+            "title": "ViiNX - Perhaps Someday I'll.. - 13 December 2026",
             "uploader": "Vinx Expedition Journals",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
+            "event": "perhaps-someday-ill-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=Ha5tihDgNFQ",
-            "platform": "youtube",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=KcNMa7SxZlw",
-            "platform": "youtube",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=7lkpKmpo33U",
-            "platform": "youtube",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-LIf-pVYNoE",
-            "platform": "youtube",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live",
-            "uploader": "Ashura Light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717947936243551506",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Altair @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #vi...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946963261394183",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Vacation @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946685900573970",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Viinx102 @ Sugar Kiss : Miu Seitan-Sai - Lot Of Live #...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "VIINX102"
-          },
-          {
-            "url": "https://www.tiktok.com/@ashura_light/video/7717946391011822855",
-            "platform": "tiktok",
-            "title": "261206 Viinx - Aiyaa (อายอะ) @ Sugar Kiss : Miu Seitan-Sai - Lot Of L...",
-            "uploader": "ashura_light",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.tiktok.com/@lattetay.p/video/7716735679186816277",
-            "platform": "tiktok",
-            "title": "@Yuupin_.888 261206 Sugar Kiss : Miu Seitan Sai🎂🖤🩷 📸✨ #viinx #yuchanv...",
-            "uploader": "lattetay.p",
-            "event": "sugar-kiss-miu-seitan-sai-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
           }
         ]
       },

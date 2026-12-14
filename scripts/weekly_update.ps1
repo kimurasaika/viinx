@@ -16,8 +16,23 @@ Set-Location $root
 (Get-Process -Id $PID).PriorityClass = 'BelowNormal'
 
 $freeGB = [math]::Round((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1MB, 1)
+# neo must already be listening BEFORE claude starts, otherwise its MCP server fails to connect for the whole run
+# (12-14 run: neo was closed, claude could not launch it -> X photo steps skipped). So the wrapper launches it.
+$neoExe = Join-Path $env:LOCALAPPDATA 'BrowserClaw\Application\chrome.exe'
+$neoLnk = Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs\BrowserOS neo.lnk'
+function Test-Neo { (Test-NetConnection 127.0.0.1 -Port 9010 -WarningAction SilentlyContinue -InformationLevel Quiet) }
+$neoLaunched = $false
+$neoUp = Test-Neo
+if (-not $neoUp -and $freeGB -ge 5) {
+  if (Test-Path $neoLnk) { Start-Process $neoLnk } else { Start-Process $neoExe }
+  $neoLaunched = $true
+  for ($i = 0; $i -lt 45 -and -not $neoUp; $i++) { Start-Sleep 2; $neoUp = Test-Neo }
+  if ($neoUp) { Start-Sleep 5 }  # let the MCP endpoint settle
+}
+
 $photoRule = if ($freeGB -lt 5) { "Free RAM is only $freeGB GB: SKIP step 2 (X photos, needs neo) and step 5 this run." }
-             else { "Free RAM is $freeGB GB: step 2 (X photos via neo) is allowed; launch neo if it is not running and close it again at the end if you launched it." }
+             elseif (-not $neoUp) { "neo could not be started (port 9010 not listening): SKIP step 2 and step 5 this run and say so in the summary." }
+             else { "Free RAM is $freeGB GB and neo is already running: step 2 (X photos via neo) is allowed. Do not close neo; the wrapper does that." }
 
 $prompt = @"
 Weekly automated run (no human is present). Use the skill viinx-fancam-update and run it end to end up to and
@@ -37,9 +52,15 @@ $allowed = @(
 )
 $denied = @('Bash(git *)', 'Bash(vercel *)', 'Bash(rm *)', 'PowerShell(Remove-Item *)', 'mcp__plugin_vercel_vercel')
 
-"[$(Get-Date)] start, free RAM $freeGB GB" | Out-File $log -Encoding utf8
+"[$(Get-Date)] start, free RAM $freeGB GB, neo up=$neoUp launched=$neoLaunched" | Out-File $log -Encoding utf8
 & claude -p $prompt --permission-mode dontAsk --allowedTools $allowed --disallowedTools $denied --output-format text *>> $log
 "[$(Get-Date)] exit $LASTEXITCODE" | Out-File $log -Append -Encoding utf8
+
+# close neo again only if this script opened it (it uses ~3.7 GB RAM; Master may be gaming)
+if ($neoLaunched) {
+  Get-Process chrome -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $neoExe } | Stop-Process -Force -ErrorAction SilentlyContinue
+  "[$(Get-Date)] neo closed" | Out-File $log -Append -Encoding utf8
+}
 
 # Windows notification
 $text = if (Test-Path $summary) { (Get-Content $summary -Encoding utf8 -Raw).Trim() } else { "ไม่มีสรุป ดู log: $log" }
