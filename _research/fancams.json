@@ -5159,6 +5159,21 @@
    "status": "approved"
   },
   {
+   "cid": "c607",
+   "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
+   "platform": "youtube",
+   "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
+   "uploader": "nate lely",
+   "upload_date": "20261217",
+   "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.95,
+   "evidence": "Title names WIND UP Seitan-Sai, Lot Of Live, 12/12/2026; thumbnail shows whole group on stage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
    "cid": "c595",
    "url": "https://www.tiktok.com/@lattetay.p/video/7719159956024397076",
    "platform": "tiktok",
@@ -5208,6 +5223,21 @@
    "status": "approved"
   },
   {
+   "cid": "c608",
+   "url": "https://www.youtube.com/watch?v=joMB1lVnx48",
+   "platform": "youtube",
+   "title": "VIINX Fancam @ Perhaps Someday I’ll… : ‘Zeno’s Paradox’ Launch Event Lot Of Live 13/12/2026",
+   "uploader": "nate lely",
+   "upload_date": "20261217",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.95,
+   "evidence": "Title names Perhaps Someday I'll Lot Of Live 13/12/2026; group fancam.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
    "cid": "c591",
    "url": "https://www.youtube.com/watch?v=7x5LF6pGhXY",
    "platform": "youtube",
@@ -5221,6 +5251,74 @@
    ],
    "confidence": 0.85,
    "evidence": "Title names Tanoon and Perhaps Someday I'll; uploaded 12-14, stage fancam in sailor outfit matching 12-13 clip.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c599",
+   "url": "https://www.youtube.com/watch?v=u3WzqTAFlpU",
+   "platform": "youtube",
+   "title": "261213 [4K] Viinx - Full Performance (TANOON FOCUS CAM) @Perhaps Someday I'll / Phenix",
+   "uploader": "Pungpon Product",
+   "upload_date": "20261215",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.95,
+   "evidence": "Title has 261213, Tanoon focus cam at Perhaps Someday I'll / Phenix; thumbnail shows stage performance.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c609",
+   "url": "https://www.youtube.com/watch?v=Aijc8dXO0EA",
+   "platform": "youtube",
+   "title": "Kwankaw Vinx (Fancam) V!NX101 @Perhaps Someday I’ll... 13/12/2026",
+   "uploader": "Plaplay Channel",
+   "upload_date": "20261217",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.93,
+   "evidence": "Title Kwankaw, description Phoenix Pratunam Perhaps Someday I'll 13/12/2026.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c610",
+   "url": "https://www.tiktok.com/@lattetay.p/video/7720454759005687060",
+   "platform": "tiktok",
+   "title": "@かおり🐰🎀 261213 Perhaps Someday I’ll… : ‘Zeno’s Paradox’ 💜🩷 📸✨ #v#viinx...",
+   "uploader": "lattetay.p",
+   "upload_date": "20261218",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kaori"
+   ],
+   "confidence": 0.9,
+   "evidence": "Caption names Kaori, 261213 Perhaps Someday I'll; thumbnail shows single member on dark stage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c611",
+   "url": "https://www.tiktok.com/@lattetay.p/video/7720453861890166036",
+   "platform": "tiktok",
+   "title": "@kwankaw.viinx 261213 Perhaps Someday I’ll… : ‘Zeno’s Paradox’ 💜🩷 📸✨ ...",
+   "uploader": "lattetay.p",
+   "upload_date": "20261218",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.9,
+   "evidence": "Caption names kwankaw.viinx, 261213 Perhaps Someday I'll.",
    "by": "sonnet",
    "status": "approved"
   }
