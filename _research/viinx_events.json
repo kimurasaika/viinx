@@ -782,5 +782,23 @@
     "end": "2026-12-13T15:20:00+07:00"
    }
   ]
+ },
+ {
+  "slug": "vow-of-devotion-dec-2026",
+  "name": "Vow of Devotion",
+  "date": "2026-12-20",
+  "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+  "programs": [
+   {
+    "type": "Stage",
+    "start": "2026-12-20T12:00:00+07:00",
+    "end": "2026-12-20T12:20:00+07:00"
+   },
+   {
+    "type": "Booth",
+    "start": "2026-12-20T13:00:00+07:00",
+    "end": "2026-12-20T14:30:00+07:00"
+   }
+  ]
  }
 ]

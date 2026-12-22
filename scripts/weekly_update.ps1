@@ -53,7 +53,9 @@ $allowed = @(
 $denied = @('Bash(git *)', 'Bash(vercel *)', 'Bash(rm *)', 'PowerShell(Remove-Item *)', 'mcp__plugin_vercel_vercel')
 
 "[$(Get-Date)] start, free RAM $freeGB GB, neo up=$neoUp launched=$neoLaunched" | Out-File $log -Encoding utf8
-& claude -p $prompt --permission-mode dontAsk --allowedTools $allowed --disallowedTools $denied --output-format text *>> $log
+# "opus" is an alias: always the newest Opus this Claude Code version knows (sub-agents use the sonnet/opus aliases too)
+"[$(Get-Date)] claude $(& claude --version), model alias opus" | Out-File $log -Append -Encoding utf8
+& claude -p $prompt --model opus --permission-mode dontAsk --allowedTools $allowed --disallowedTools $denied --output-format text *>> $log
 "[$(Get-Date)] exit $LASTEXITCODE" | Out-File $log -Append -Encoding utf8
 
 # close neo again only if this script opened it (it uses ~3.7 GB RAM; Master may be gaming)

@@ -1490,6 +1490,27 @@
   "status": "approved",
   "evidence": "black YOKOHAMA baseball jersey, pink cat ears: matches jersey in c553/c580 (Sugar Kiss Miu Seitan-Sai 6 Dec costume; other candidates wore sailor/beige/green/blue)"
  },
+ "kwankaw:HZuV2q6bEAABa4z": {
+  "event": "perhaps-someday-ill-dec-2026",
+  "kind": "event",
+  "confidence": 0.6,
+  "status": "approved",
+  "evidence": "Hair: twin blue bows, blunt bangs and long hair match her 12-13 solos c609/c611, but her tie is a straight navy tie, not the black bow in c609/c611. All 3 photos are one outdoor shoot (plants, red/gold planters, wicker Christmas snowman). The location cannot be placed, so it does not separate Phenix (12-13) from The Street Ratchada (12-20). The blue/white sailor rules out 12-05, 12-06 and 12-12. A posting lag of about 8 days (the 12-06 set was posted 12-14/15) fits 12-13. 12-20 has no refs and is not excluded."
+ },
+ "love:HZuVR6QbUAAGHVM": {
+  "event": "perhaps-someday-ill-dec-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Sailor vest top with a navy crossed tie, like the 12-13 refs (c590/c611). Her green bow cannot be checked (no Love solo for 12-13). Same outdoor snowman shoot as kwankaw/queen; the location does not identify a venue. Sailor rules out 12-05, 12-06 and 12-12. The roughly 8-day posting lag fits 12-13. 12-20 has no refs and is not excluded."
+ },
+ "queen:HZuVW4bbsAAwGTT": {
+  "event": "perhaps-someday-ill-dec-2026",
+  "kind": "event",
+  "confidence": 0.55,
+  "status": "approved",
+  "evidence": "Sailor uniform with a navy tie. Her purple ribbon/bead hair cannot be checked (no Queen solo for 12-13). Same outdoor snowman shoot as kwankaw/love; the location does not identify a venue. Sailor rules out 12-05, 12-06 and 12-12. The roughly 8-day posting lag fits 12-13. 12-20 has no refs and is not excluded."
+ },
  "ao:HR2PgZrasAADb0z": {
   "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
   "kind": "event",

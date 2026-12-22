@@ -5321,6 +5321,140 @@
    "evidence": "Caption names kwankaw.viinx, 261213 Perhaps Someday I'll.",
    "by": "sonnet",
    "status": "approved"
+  },
+  {
+   "cid": "c620",
+   "url": "https://www.tiktok.com/@lattetay.p/video/7720454858993831188",
+   "platform": "tiktok",
+   "title": "@ตะหนุน 261213 Perhaps Someday I’ll… : ‘Zeno’s Paradox’ 💜🩷 📸✨ #viinx ...",
+   "uploader": "lattetay.p",
+   "upload_date": "20261218",
+   "event": "perhaps-someday-ill-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.85,
+   "evidence": "Caption dates it 261213 Perhaps Someday I will; sailor-uniform stage look, Tanoon named and glasses visible.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c613",
+   "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+   "platform": "youtube",
+   "title": "ViiNX - Vow of Devotion - 20 December 2026",
+   "uploader": "Vinx Expedition Journals",
+   "upload_date": "20261220",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "group",
+   "members": [],
+   "confidence": 0.9,
+   "evidence": "Title names ViiNX Vow of Devotion 20 Dec 2026; thumbnail shows full group in Santa outfits on stage.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c614",
+   "url": "https://www.youtube.com/watch?v=yFbkeRFTfMk",
+   "platform": "youtube",
+   "title": "VIINX - Tanoon - Vow of Devotion",
+   "uploader": "IDOL Super Live",
+   "upload_date": "20261221",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "tanoon"
+   ],
+   "confidence": 0.9,
+   "evidence": "Title names Tanoon and Vow of Devotion; Santa-outfit stage thumbnail, uploaded 21 Dec.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c615",
+   "url": "https://www.youtube.com/watch?v=Pl0oDoKnbfk",
+   "platform": "youtube",
+   "title": "20261220 Yu-Chan Viinx FANCAM | 「Vow of Devotion」 @The Street Ratchada",
+   "uploader": "KoPMaI Gallery",
+   "upload_date": "20261220",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "yu-chan"
+   ],
+   "confidence": 0.95,
+   "evidence": "Title/description give Vow of Devotion, 20 Dec 2026, The Street Ratchada, Yu-Chan; thumbnail confirms.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c616",
+   "url": "https://www.youtube.com/watch?v=APQmTLd9tK8",
+   "platform": "youtube",
+   "title": "AOVIINX Vow of Devotion",
+   "uploader": "CHUMPOL Event",
+   "upload_date": "20261220",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "ao"
+   ],
+   "confidence": 0.85,
+   "evidence": "Title AOVIINX Vow of Devotion, uploaded 20 Dec; Santa-outfit stage thumbnail focused on Ao.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c617",
+   "url": "https://www.youtube.com/watch?v=vCGH_86uRbU",
+   "platform": "youtube",
+   "title": "AOVIINX Vow of Devotion",
+   "uploader": "CHUMPOL Event",
+   "upload_date": "20261220",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "ao"
+   ],
+   "confidence": 0.85,
+   "evidence": "Title AOVIINX Vow of Devotion, uploaded 20 Dec; Santa-outfit stage thumbnail focused on Ao.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c618",
+   "url": "https://www.youtube.com/watch?v=R71j4vrC_Vo",
+   "platform": "youtube",
+   "title": "AOVIINX Vow of Devotion",
+   "uploader": "CHUMPOL Event",
+   "upload_date": "20261220",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "ao"
+   ],
+   "confidence": 0.85,
+   "evidence": "Title AOVIINX Vow of Devotion, uploaded 20 Dec; Santa-outfit stage thumbnail focused on Ao.",
+   "by": "sonnet",
+   "status": "approved"
+  },
+  {
+   "cid": "c619",
+   "url": "https://www.youtube.com/watch?v=OdYm74NtTn4",
+   "platform": "youtube",
+   "title": "AOVIINX Vow of Devotion",
+   "uploader": "CHUMPOL Event",
+   "upload_date": "20261220",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "ao"
+   ],
+   "confidence": 0.85,
+   "evidence": "Title AOVIINX Vow of Devotion, uploaded 20 Dec; Santa-outfit stage thumbnail focused on Ao.",
+   "by": "sonnet",
+   "status": "approved"
   }
  ]
 }
