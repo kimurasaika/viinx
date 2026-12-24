@@ -1511,6 +1511,41 @@
   "status": "approved",
   "evidence": "Sailor uniform with a navy tie. Her purple ribbon/bead hair cannot be checked (no Queen solo for 12-13). Same outdoor snowman shoot as kwankaw/love; the location does not identify a venue. Sailor rules out 12-05, 12-06 and 12-12. The roughly 8-day posting lag fits 12-13. 12-20 has no refs and is not excluded."
  },
+ "ao:HZuYb6mbMAI-_O0": {
+  "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Pale blue/white pinstripe jersey as in group ref c607; no other candidate's refs show it; same location as the other Dec 22 photos"
+ },
+ "kamii:HZuXZmUbAAE7xZA": {
+  "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pale blue top, cream/white skirt and lace headpiece fit the Wind-Up pale blue + white set (c607/c595/c596); other candidates are beige, black/pink, sailor or Christmas"
+ },
+ "kaori:HZuX9y2a8AA5Ich": {
+  "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Blue striped collar/cuffs, white cardigan and white ruffle skirt fit the Wind-Up pale blue + white set (c607/c595/c596); no other candidate matches"
+ },
+ "tanoon:HZuXd_xbcAAUEuM": {
+  "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Blue gingham sailor-collar top with white skirt fits the Wind-Up pale blue + white set (c607/c595/c596); not the Dec 13 sailor uniform"
+ },
+ "yu-chan:HZuYFaqb0AAuvQZ": {
+  "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+  "kind": "event",
+  "confidence": 0.85,
+  "status": "approved",
+  "evidence": "Pale blue puff-sleeve top with white skirt fits the Wind-Up pale blue + white set (c607/c595/c596); no other candidate matches"
+ },
  "ao:HR2PgZrasAADb0z": {
   "event": "seishin-kakumei-whisper-of-spirits-riko-serin-seitan-sai",
   "kind": "event",

@@ -7,6 +7,11 @@
     "idoltrackId": 1244,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZuYb6mbMAI-_O0?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135359703177744846",
+        "date": "2026-12-22"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFiQEsaIAAVC3Q?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132747498955653621",
         "date": "2026-12-15"
@@ -273,6 +278,42 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZuYb6mbMAI-_O0?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135359703177744846",
+        "postDate": "2026-12-22",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
+            "uploader": "nate lely",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZuYb6mbMAI-_O0?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2135359703177744846",
+            "date": "2026-12-22"
+          }
+        ],
+        "date": "2026-12-12",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
+            "date": "2026-12-12",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFiQEsaIAAVC3Q?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132747498955653621",
@@ -2503,6 +2544,36 @@
             "song": "ทั้งเซ็ต"
           },
           {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
             "url": "https://www.youtube.com/watch?v=APQmTLd9tK8",
             "platform": "youtube",
             "title": "AOVIINX Vow of Devotion",
@@ -2541,6 +2612,16 @@
             "kind": "solo",
             "status": "approved",
             "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721963315299273992",
+            "platform": "tiktok",
+            "title": "@青/Aotan 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #aoviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
           }
         ]
       },
@@ -2570,28 +2651,6 @@
             "title": "VIINX Fancam @ Perhaps Someday I’ll… : ‘Zeno’s Paradox’ Launch Event Lot Of Live 13/12/2026",
             "uploader": "nate lely",
             "event": "perhaps-someday-ill-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
-            "date": "2026-12-12",
-            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
-            "uploader": "nate lely",
-            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
@@ -2964,6 +3023,11 @@
     "idoltrackId": 1245,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZuXZmUbAAE7xZA?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135238911349662074",
+        "date": "2026-12-22"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFivZ7asAALSdO?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132822987988775010",
         "date": "2026-12-15"
@@ -3260,6 +3324,42 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZuXZmUbAAE7xZA?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135238911349662074",
+        "postDate": "2026-12-22",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
+            "uploader": "nate lely",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZuXZmUbAAE7xZA?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2135238911349662074",
+            "date": "2026-12-22"
+          }
+        ],
+        "date": "2026-12-12",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
+            "date": "2026-12-12",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFivZ7asAALSdO?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132822987988775010",
@@ -5582,6 +5682,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
           }
         ]
       },
@@ -5611,28 +5741,6 @@
             "title": "VIINX Fancam @ Perhaps Someday I’ll… : ‘Zeno’s Paradox’ Launch Event Lot Of Live 13/12/2026",
             "uploader": "nate lely",
             "event": "perhaps-someday-ill-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
-            "date": "2026-12-12",
-            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
-            "uploader": "nate lely",
-            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
@@ -6073,6 +6181,11 @@
     "idoltrackId": 1246,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZuX9y2a8AA5Ich?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135299315971330343",
+        "date": "2026-12-22"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFgyxsaAAAT0sa?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132385108355330456",
         "date": "2026-12-14"
@@ -6369,6 +6482,42 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZuX9y2a8AA5Ich?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135299315971330343",
+        "postDate": "2026-12-22",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
+            "uploader": "nate lely",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZuX9y2a8AA5Ich?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2135299315971330343",
+            "date": "2026-12-22"
+          }
+        ],
+        "date": "2026-12-12",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
+            "date": "2026-12-12",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFgyxsaAAAT0sa?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132385108355330456",
@@ -8765,6 +8914,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
           }
         ]
       },
@@ -8807,28 +8986,6 @@
             "kind": "solo",
             "status": "approved",
             "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
-            "date": "2026-12-12",
-            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
-            "uploader": "nate lely",
-            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           }
         ]
       },
@@ -11644,6 +11801,66 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721960146057874695",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #kwankawviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721959095317597458",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #kwankawviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@kwankaw.viinx/video/7722134534468275477",
+            "platform": "tiktok",
+            "title": "Merry Christmas &  𝒾 𝓁𝑜𝓋𝑒 𝓎𝑜𝓊  🎄🦌（^人^）　#KwankawViinx #Viinx ",
+            "uploader": "kwankaw.viinx",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
           }
         ]
       },
@@ -14826,6 +15043,46 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721961188073983239",
+            "platform": "tiktok",
+            "title": "@love.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #loveviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
           }
         ]
       },
@@ -17863,6 +18120,36 @@
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
           }
         ]
       },
@@ -18210,6 +18497,11 @@
     "idoltrackId": 1250,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZuXd_xbcAAUEuM?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135269103002607746",
+        "date": "2026-12-22"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFgk15bEAAdRj_?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132339802452504970",
         "date": "2026-12-14"
@@ -18511,6 +18803,42 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZuXd_xbcAAUEuM?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135269103002607746",
+        "postDate": "2026-12-22",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
+            "uploader": "nate lely",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZuXd_xbcAAUEuM?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2135269103002607746",
+            "date": "2026-12-22"
+          }
+        ],
+        "date": "2026-12-12",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
+            "date": "2026-12-12",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFgk15bEAAdRj_?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132339802452504970",
@@ -21222,10 +21550,80 @@
             "song": "ทั้งเซ็ต"
           },
           {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
             "url": "https://www.youtube.com/watch?v=yFbkeRFTfMk",
             "platform": "youtube",
             "title": "VIINX - Tanoon - Vow of Devotion",
             "uploader": "IDOL Super Live",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7722340571267730695",
+            "platform": "tiktok",
+            "title": "Altair @ตะหนุน  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7722338959149272328",
+            "platform": "tiktok",
+            "title": "Vacation @ตะหนุน  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7722038117183556882",
+            "platform": "tiktok",
+            "title": "☃️อายอะ @ตะหนุน  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=WisdQQtjXzU",
+            "platform": "youtube",
+            "title": "261220 [4K] Viinx - Full Performance (TANOON FOCUS CAM) @Vow of Devotion / The Street Ratchada",
+            "uploader": "Pungpon Product",
             "event": "vow-of-devotion-dec-2026",
             "kind": "solo",
             "status": "approved",
@@ -21292,28 +21690,6 @@
             "kind": "solo",
             "status": "approved",
             "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
-            "date": "2026-12-12",
-            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
-            "uploader": "nate lely",
-            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
           }
         ]
       },
@@ -21817,6 +22193,11 @@
     "idoltrackId": 1251,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HZuYFaqb0AAuvQZ?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135329506756096204",
+        "date": "2026-12-22"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZFhdk_bwAAg7jT?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132460602165707012",
         "date": "2026-12-14"
@@ -22108,6 +22489,42 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HZuYFaqb0AAuvQZ?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2135329506756096204",
+        "postDate": "2026-12-22",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
+            "uploader": "nate lely",
+            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HZuYFaqb0AAuvQZ?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2135329506756096204",
+            "date": "2026-12-22"
+          }
+        ],
+        "date": "2026-12-12",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
+            "date": "2026-12-12",
+            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
+            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZFhdk_bwAAg7jT?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2132460602165707012",
@@ -24640,6 +25057,36 @@
             "song": "ทั้งเซ็ต"
           },
           {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
             "url": "https://www.youtube.com/watch?v=Pl0oDoKnbfk",
             "platform": "youtube",
             "title": "20261220 Yu-Chan Viinx FANCAM | 「Vow of Devotion」 @The Street Ratchada",
@@ -24677,28 +25124,6 @@
             "title": "VIINX Fancam @ Perhaps Someday I’ll… : ‘Zeno’s Paradox’ Launch Event Lot Of Live 13/12/2026",
             "uploader": "nate lely",
             "event": "perhaps-someday-ill-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
-            "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
-            "date": "2026-12-12",
-            "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
-            "url": "https://idoltrack.thaicyberpoint.com/event/wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=qyJ0HbwbsSk",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ WIND♡UP : Yuki • Cherrie • Tintin Seitan Sai Lot Of Live Phenix Pratunam 12/12/2026",
-            "uploader": "nate lely",
-            "event": "wind-up-yuki-cherrie-tintin-seitan-sai-dec-2026",
             "kind": "group",
             "status": "approved",
             "song": "ทั้งเซ็ต"
