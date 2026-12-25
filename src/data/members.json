@@ -7,6 +7,11 @@
     "idoltrackId": 1244,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSJ73SbkAEQhjS?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136356276468936992",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuYb6mbMAI-_O0?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135359703177744846",
         "date": "2026-12-22"
@@ -278,6 +283,122 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSJ73SbkAEQhjS?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136356276468936992",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=APQmTLd9tK8",
+            "platform": "youtube",
+            "title": "AOVIINX Vow of Devotion",
+            "uploader": "CHUMPOL Event",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vCGH_86uRbU",
+            "platform": "youtube",
+            "title": "AOVIINX Vow of Devotion",
+            "uploader": "CHUMPOL Event",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=R71j4vrC_Vo",
+            "platform": "youtube",
+            "title": "AOVIINX Vow of Devotion",
+            "uploader": "CHUMPOL Event",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=OdYm74NtTn4",
+            "platform": "youtube",
+            "title": "AOVIINX Vow of Devotion",
+            "uploader": "CHUMPOL Event",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721963315299273992",
+            "platform": "tiktok",
+            "title": "@青/Aotan 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #aoviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSJ73SbkAEQhjS?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136356276468936992",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuYb6mbMAI-_O0?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135359703177744846",
@@ -2526,108 +2647,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=APQmTLd9tK8",
-            "platform": "youtube",
-            "title": "AOVIINX Vow of Devotion",
-            "uploader": "CHUMPOL Event",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=vCGH_86uRbU",
-            "platform": "youtube",
-            "title": "AOVIINX Vow of Devotion",
-            "uploader": "CHUMPOL Event",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=R71j4vrC_Vo",
-            "platform": "youtube",
-            "title": "AOVIINX Vow of Devotion",
-            "uploader": "CHUMPOL Event",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=OdYm74NtTn4",
-            "platform": "youtube",
-            "title": "AOVIINX Vow of Devotion",
-            "uploader": "CHUMPOL Event",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          },
-          {
-            "url": "https://www.tiktok.com/@lattetay.p/video/7721963315299273992",
-            "platform": "tiktok",
-            "title": "@青/Aotan 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #aoviinx",
-            "uploader": "lattetay.p",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Perhaps Someday I’ll…",
             "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -3023,6 +3042,11 @@
     "idoltrackId": 1245,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSJ4yiaEAAg7W6?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136341176072724624",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuXZmUbAAE7xZA?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135238911349662074",
         "date": "2026-12-22"
@@ -3324,6 +3348,72 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSJ4yiaEAAg7W6?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136341176072724624",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSJ4yiaEAAg7W6?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136341176072724624",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuXZmUbAAE7xZA?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135238911349662074",
@@ -5666,58 +5756,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Perhaps Someday I’ll…",
             "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -6181,6 +6219,11 @@
     "idoltrackId": 1246,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSKr0CakAAkDQv?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136416675931058392",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuX9y2a8AA5Ich?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135299315971330343",
         "date": "2026-12-22"
@@ -6482,6 +6525,72 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSKr0CakAAkDQv?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136416675931058392",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSKr0CakAAkDQv?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136416675931058392",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuX9y2a8AA5Ich?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135299315971330343",
@@ -8898,58 +9007,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Perhaps Someday I’ll…",
             "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -9361,6 +9418,11 @@
     "idoltrackId": 1247,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSLDeWa0AAndeg?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136431785483645058",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuV2q6bEAABa4z?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2134982224659480587",
         "date": "2026-12-21"
@@ -9602,6 +9664,112 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSLDeWa0AAndeg?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136431785483645058",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721960146057874695",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #kwankawviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721959095317597458",
+            "platform": "tiktok",
+            "title": "@kwankaw.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #kwankawviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.tiktok.com/@kwankaw.viinx/video/7722134534468275477",
+            "platform": "tiktok",
+            "title": "Merry Christmas &  𝒾 𝓁𝑜𝓋𝑒 𝓎𝑜𝓊  🎄🦌（^人^）　#KwankawViinx #Viinx ",
+            "uploader": "kwankaw.viinx",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aixOga3PHYw",
+            "platform": "youtube",
+            "title": "Kwankaw Vinx (Fancam) V!NX101 @Vow of Devotion 20/12/2026",
+            "uploader": "Plaplay Channel",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "VIINX102"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSLDeWa0AAndeg?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136431785483645058",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuV2q6bEAABa4z?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2134982224659480587",
@@ -11785,88 +11953,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@lattetay.p/video/7721960146057874695",
-            "platform": "tiktok",
-            "title": "@kwankaw.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #kwankawviinx",
-            "uploader": "lattetay.p",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          },
-          {
-            "url": "https://www.tiktok.com/@lattetay.p/video/7721959095317597458",
-            "platform": "tiktok",
-            "title": "@kwankaw.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #kwankawviinx",
-            "uploader": "lattetay.p",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          },
-          {
-            "url": "https://www.tiktok.com/@kwankaw.viinx/video/7722134534468275477",
-            "platform": "tiktok",
-            "title": "Merry Christmas &  𝒾 𝓁𝑜𝓋𝑒 𝓎𝑜𝓊  🎄🦌（^人^）　#KwankawViinx #Viinx ",
-            "uploader": "kwankaw.viinx",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
             "date": "2026-12-12",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -12428,6 +12514,11 @@
     "idoltrackId": 1248,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSKR6IbwAAF7Vp?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136371374805369311",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuVR6QbUAAGHVM?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2134876522297106878",
         "date": "2026-12-21"
@@ -12729,6 +12820,82 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSKR6IbwAAF7Vp?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136371374805369311",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@lattetay.p/video/7721961188073983239",
+            "platform": "tiktok",
+            "title": "@love.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #loveviinx",
+            "uploader": "lattetay.p",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": null
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSKR6IbwAAF7Vp?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136371374805369311",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuVR6QbUAAGHVM?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2134876522297106878",
@@ -15027,68 +15194,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@lattetay.p/video/7721961188073983239",
-            "platform": "tiktok",
-            "title": "@love.viinx 261220 \"Vow of Devotion\" ✡️☪️ 📸✨ #viinx #loveviinx",
-            "uploader": "lattetay.p",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": null
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
             "date": "2026-12-12",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -15480,6 +15585,11 @@
     "idoltrackId": 1249,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSKpk7agAEEvim?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136401585379127451",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuVW4bbsAAwGTT?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2134936930584576338",
         "date": "2026-12-21"
@@ -15786,6 +15896,72 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSKpk7agAEEvim?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136401585379127451",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSKpk7agAEEvim?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136401585379127451",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuVW4bbsAAwGTT?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2134936930584576338",
@@ -18104,58 +18280,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Seishin Kakumei「セイシンカクメイ」 WIND ♡ UP YUKI · CHERRIE · TINTIN SEITAN-SAI",
             "date": "2026-12-12",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -18497,6 +18621,11 @@
     "idoltrackId": 1250,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSKW3kasAAkZSa?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136386482491588949",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuXd_xbcAAUEuM?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135269103002607746",
         "date": "2026-12-22"
@@ -18803,6 +18932,122 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSKW3kasAAkZSa?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136386482491588949",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=yFbkeRFTfMk",
+            "platform": "youtube",
+            "title": "VIINX - Tanoon - Vow of Devotion",
+            "uploader": "IDOL Super Live",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7722340571267730695",
+            "platform": "tiktok",
+            "title": "Altair @ตะหนุน  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7722338959149272328",
+            "platform": "tiktok",
+            "title": "Vacation @ตะหนุน  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Vacation"
+          },
+          {
+            "url": "https://www.tiktok.com/@kuanote69/video/7722038117183556882",
+            "platform": "tiktok",
+            "title": "☃️อายอะ @ตะหนุน  #tanoonviinx #Viinx ",
+            "uploader": "kuanote69",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "Aiyaa (อายอะ)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=WisdQQtjXzU",
+            "platform": "youtube",
+            "title": "261220 [4K] Viinx - Full Performance (TANOON FOCUS CAM) @Vow of Devotion / The Street Ratchada",
+            "uploader": "Pungpon Product",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSKW3kasAAkZSa?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136386482491588949",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuXd_xbcAAUEuM?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135269103002607746",
@@ -21532,108 +21777,6 @@
       {
         "events": [
           {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=yFbkeRFTfMk",
-            "platform": "youtube",
-            "title": "VIINX - Tanoon - Vow of Devotion",
-            "uploader": "IDOL Super Live",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.tiktok.com/@kuanote69/video/7722340571267730695",
-            "platform": "tiktok",
-            "title": "Altair @ตะหนุน  #tanoonviinx #Viinx ",
-            "uploader": "kuanote69",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.tiktok.com/@kuanote69/video/7722338959149272328",
-            "platform": "tiktok",
-            "title": "Vacation @ตะหนุน  #tanoonviinx #Viinx ",
-            "uploader": "kuanote69",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Vacation"
-          },
-          {
-            "url": "https://www.tiktok.com/@kuanote69/video/7722038117183556882",
-            "platform": "tiktok",
-            "title": "☃️อายอะ @ตะหนุน  #tanoonviinx #Viinx ",
-            "uploader": "kuanote69",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "Aiyaa (อายอะ)"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=WisdQQtjXzU",
-            "platform": "youtube",
-            "title": "261220 [4K] Viinx - Full Performance (TANOON FOCUS CAM) @Vow of Devotion / The Street Ratchada",
-            "uploader": "Pungpon Product",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
-      {
-        "events": [
-          {
             "name": "Perhaps Someday I’ll…",
             "date": "2026-12-13",
             "venue": "Lot of Live, 3rd Fl. Phenix Pratunam",
@@ -22193,6 +22336,11 @@
     "idoltrackId": 1251,
     "photos": [
       {
+        "src": "https://pbs.twimg.com/media/HaSJfK5bsAEYCuT?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136326075344933298",
+        "date": "2026-12-25"
+      },
+      {
         "src": "https://pbs.twimg.com/media/HZuYFaqb0AAuvQZ?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135329506756096204",
         "date": "2026-12-22"
@@ -22489,6 +22637,82 @@
       }
     ],
     "eventSets": [
+      {
+        "photo": "https://pbs.twimg.com/media/HaSJfK5bsAEYCuT?format=jpg&name=large",
+        "post": "https://x.com/VIINX_Thailand/status/2136326075344933298",
+        "postDate": "2026-12-25",
+        "more": 0,
+        "fancams": [
+          {
+            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
+            "platform": "youtube",
+            "title": "ViiNX - Vow of Devotion - 20 December 2026",
+            "uploader": "Vinx Expedition Journals",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
+            "platform": "youtube",
+            "title": "VIINX - Altair 261220",
+            "uploader": "teychitar pong",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "Altair"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
+            "platform": "youtube",
+            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
+            "uploader": "nate lely",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
+            "platform": "youtube",
+            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
+            "uploader": "ม๊ะ!!ดูกัน",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "group",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Pl0oDoKnbfk",
+            "platform": "youtube",
+            "title": "20261220 Yu-Chan Viinx FANCAM | 「Vow of Devotion」 @The Street Ratchada",
+            "uploader": "KoPMaI Gallery",
+            "event": "vow-of-devotion-dec-2026",
+            "kind": "solo",
+            "status": "approved",
+            "song": "ทั้งเซ็ต"
+          }
+        ],
+        "allPhotos": [
+          {
+            "photo": "https://pbs.twimg.com/media/HaSJfK5bsAEYCuT?format=jpg&name=large",
+            "post": "https://x.com/VIINX_Thailand/status/2136326075344933298",
+            "date": "2026-12-25"
+          }
+        ],
+        "date": "2026-12-20",
+        "label": null,
+        "confirmed": true,
+        "events": [
+          {
+            "name": "Vow of Devotion",
+            "date": "2026-12-20",
+            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
+            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
+          }
+        ]
+      },
       {
         "photo": "https://pbs.twimg.com/media/HZuYFaqb0AAuvQZ?format=jpg&name=large",
         "post": "https://x.com/VIINX_Thailand/status/2135329506756096204",
@@ -25036,68 +25260,6 @@
     ],
     "cover": "https://pbs.twimg.com/media/HUprp4haEAA5IKw?format=jpg&name=large",
     "clipOnly": [
-      {
-        "events": [
-          {
-            "name": "Vow of Devotion",
-            "date": "2026-12-20",
-            "venue": "The Street Hall, 5th Fl. The Street Ratchada",
-            "url": "https://idoltrack.thaicyberpoint.com/event/vow-of-devotion-dec-2026"
-          }
-        ],
-        "fancams": [
-          {
-            "url": "https://www.youtube.com/watch?v=NP2mKDGhKmQ",
-            "platform": "youtube",
-            "title": "ViiNX - Vow of Devotion - 20 December 2026",
-            "uploader": "Vinx Expedition Journals",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=-ApG6UkjP_A",
-            "platform": "youtube",
-            "title": "VIINX - Altair 261220",
-            "uploader": "teychitar pong",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "Altair"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=g_8MiAPK6Cg",
-            "platform": "youtube",
-            "title": "VIINX Fancam @ \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” RELEASE EVENT 20/12/2026",
-            "uploader": "nate lely",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=O5CSFPY392k",
-            "platform": "youtube",
-            "title": "VIINX  | \"Vow of Devotion\" MYUJIKKU MAJO 4TH SINGLE “LOVE SICK” [20 12 2026] @The Street Ratchada",
-            "uploader": "ม๊ะ!!ดูกัน",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "group",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=Pl0oDoKnbfk",
-            "platform": "youtube",
-            "title": "20261220 Yu-Chan Viinx FANCAM | 「Vow of Devotion」 @The Street Ratchada",
-            "uploader": "KoPMaI Gallery",
-            "event": "vow-of-devotion-dec-2026",
-            "kind": "solo",
-            "status": "approved",
-            "song": "ทั้งเซ็ต"
-          }
-        ]
-      },
       {
         "events": [
           {

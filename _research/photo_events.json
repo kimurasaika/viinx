@@ -3239,5 +3239,61 @@
   "confidence": 0.85,
   "status": "approved",
   "evidence": "Changed from promo: Christmas tree is mall decoration; navy cross-tie sailor = Girl Manifest; hair cue: yu-chan glasses+side bun (c146), tanoon twin-tails+ribbon+glasses (c228), love green ribbon (c229)"
+ },
+ "ao:HaSJ73SbkAEQhjS": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "kamii:HaSJ4yiaEAAg7W6": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "kaori:HaSKr0CakAAkDQv": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "kwankaw:HaSLDeWa0AAndeg": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "love:HaSKR6IbwAAF7Vp": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "queen:HaSKpk7agAEEvim": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "tanoon:HaSKW3kasAAkZSa": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
+ },
+ "yu-chan:HaSJfK5bsAEYCuT": {
+  "event": "vow-of-devotion-dec-2026",
+  "kind": "event",
+  "confidence": 0.9,
+  "status": "approved",
+  "evidence": "Christmas costume set matches Vow of Devotion clips, no other candidate event has it"
  }
 }

@@ -5653,6 +5653,40 @@
    "evidence": "Title and description give 261220 Vow of Devotion, The Street Ratchada, Tanoon focus cam.",
    "by": "sonnet",
    "status": "approved"
+  },
+  {
+   "cid": "c646",
+   "url": "https://www.tiktok.com/@kwankaw.viinx/video/7722732929633226005",
+   "platform": "tiktok",
+   "title": "วันด้าแลนวี้💙⭐️ #KwankawViinx #Viinx #ไอดอล ",
+   "uploader": "kwankaw.viinx",
+   "upload_date": "20261224",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.6,
+   "evidence": "Kwankaw's own TikTok 12-24, same reindeer costume as Vow of Devotion but filmed outdoors, not on stage (similar c638 was approved by Master)",
+   "by": "opus",
+   "status": "rejected"
+  },
+  {
+   "cid": "c648",
+   "url": "https://www.youtube.com/watch?v=aixOga3PHYw",
+   "platform": "youtube",
+   "title": "Kwankaw Vinx (Fancam) V!NX101 @Vow of Devotion 20/12/2026",
+   "uploader": "Plaplay Channel",
+   "upload_date": "20261225",
+   "event": "vow-of-devotion-dec-2026",
+   "kind": "solo",
+   "members": [
+    "kwankaw"
+   ],
+   "confidence": 0.97,
+   "evidence": "title gives event, date 20/12/2026 and Kwankaw; Christmas costume matches",
+   "by": "opus",
+   "status": "approved"
   }
  ]
 }

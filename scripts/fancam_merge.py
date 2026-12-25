@@ -86,6 +86,18 @@ for r in cands:
 prev_p = WORK / "candidates.json"
 prev = {c["url"].split("&")[0]: c["cid"] for c in json.loads(prev_p.read_text(encoding="utf-8"))} if prev_p.exists() else {}
 next_n = max([int(c[1:]) for c in prev.values()] or [0]) + 1
+# a renamed TikTok handle gives a new URL for the same video: drop such new URLs, never a known cid
+vid = lambda u: u.split("/video/")[1].split("?")[0] if "/video/" in u else u
+seen_vids, kept = {vid(u) for u in prev}, []
+for r in cands:
+    key = r["url"].split("&")[0]
+    if key not in prev and vid(key) in seen_vids:
+        continue
+    seen_vids.add(vid(key))
+    kept.append(r)
+if len(kept) < len(cands):
+    print(f"same TikTok video under another handle, dropped: {len(cands) - len(kept)}")
+cands = kept
 for r in cands:
     key = r["url"].split("&")[0]
     if key in prev:
